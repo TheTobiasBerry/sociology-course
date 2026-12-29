@@ -1,0 +1,10 @@
+private/
+**/private/
+*.imscc
+*.qti
+*.zip
+*.docx
+*.env
+.env*
+.DS_Store
+__pycache__/
