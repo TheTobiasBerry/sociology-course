@@ -8,3 +8,4 @@ private/
 .env*
 .DS_Store
 __pycache__/
+Sociology_Passphrase*.txt
