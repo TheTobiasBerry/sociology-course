@@ -1,0 +1,974 @@
+[
+ {
+  "n": 1,
+  "k": "3A",
+  "img": "MAHfKemYbkE",
+  "t": "When is a shoe more than a shoe?",
+  "s": "The same sneakers sit in a store window, hang in a locker and rest beside flowers at a memorial. Nothing about the shoes has changed. What has?",
+  "q1": "WHAT THE SHOES MEAN IN EACH PLACE",
+  "q2": "AN OBJECT THAT MEANS MORE THAN IT COSTS",
+  "st": "Hold up a cheap object. Ask who would pay a hundred dollars for it, and why.",
+  "h": "Culture is a whole way of life.",
+  "c": [
+   [
+    "CULTURE",
+    "The shared beliefs, values, behaviors and objects that make up a people’s way of life."
+   ],
+   [
+    "MATERIAL CULTURE",
+    "Physical things people make, use and share, such as clothing, buildings and phones."
+   ],
+   [
+    "NONMATERIAL CULTURE",
+    "Ideas you cannot touch, such as beliefs, values, rules and language."
+   ],
+   [
+    "SYMBOL",
+    "Anything that carries a meaning shared by people in a culture, such as a flag or a gesture."
+   ]
+  ],
+  "r": "The same object can carry different meanings. The meaning comes from people, not from the object.",
+  "tk": "What would a stranger get wrong about our school if they saw only our objects?",
+  "lk": "A trophy case hides who felt left out. A mascot looks like a cartoon. Inside jokes and rules are invisible.",
+  "ah": "Can you touch it?",
+  "ai": "Drag each card. Then find one object and one idea that need each other.",
+  "b": [
+   [
+    "Material culture",
+    [
+     "A team jersey",
+     "A food truck",
+     "A phone case",
+     "A trophy"
+    ]
+   ],
+   [
+    "Nonmaterial culture",
+    [
+     "Team pride",
+     "“Wait your turn”",
+     "A belief in luck",
+     "Respect for elders"
+    ]
+   ]
+  ],
+  "v": [
+   "A family frames a torn concert ticket. What makes the ticket a symbol?",
+   "It is printed on paper.",
+   "It stands for a night they shared.",
+   "B"
+  ],
+  "w": "The ticket is a symbol because the family shares a meaning for it. The paper is material culture. The memory it stands for is nonmaterial culture.",
+  "mis": "Culture is not only museums and opera. Slang, food, gestures and phones all count.",
+  "pu": "Can an object lose its meaning? What would have to happen first?",
+  "pat": "An object becomes a symbol when…",
+  "x": "Which meaning changed while the shoe stayed the same?",
+  "ob": "Sort material and nonmaterial culture and explain what makes an object a symbol.",
+  "sx": "The shoes went from a product to a way to remember someone."
+ },
+ {
+  "n": 2,
+  "k": "3A",
+  "img": "MAHfKeUk3gY",
+  "t": "Does a word change what you notice?",
+  "s": "Two accounts post the same photo. One caption says “Fans gather for a show.” The other says “A mob takes over the park.” Same people. Same second.",
+  "q1": "WHAT EACH CAPTION MAKES YOU LOOK FOR",
+  "q2": "A WORD I USE THAT CARRIES A JUDGMENT",
+  "st": "Ask students to describe the same cafeteria twice, first as a fan and then as a critic.",
+  "h": "Language carries culture and steers attention.",
+  "c": [
+   [
+    "LANGUAGE",
+    "A shared system of words, signs and symbols. People use it to communicate and to pass on culture."
+   ],
+   [
+    "SAPIR-WHORF HYPOTHESIS",
+    "The idea that the language we use shapes what we notice and how we think. It is also called linguistic relativity."
+   ],
+   [
+    "LOADED WORD",
+    "A word that carries a judgment along with its meaning, such as “mob.”"
+   ],
+   [
+    "NEUTRAL WORD",
+    "A word that describes without judging, such as “crowd.”"
+   ]
+  ],
+  "r": "Language can shape attention. It does not trap thought. People can still question the words they are given.",
+  "tk": "What is one thing your friend group has a special word for? What does that word help you notice?",
+  "lk": "Slang often names small social differences. Ask what a person without the word might miss.",
+  "ah": "Loaded or neutral?",
+  "ai": "Drag each verb or noun. Then rewrite this in neutral words: “Rowdy teens invaded the store.”",
+  "b": [
+   [
+    "Loaded word",
+    [
+     "“swarmed”",
+     "“whined”",
+     "“scheme”",
+     "“obsessed”"
+    ]
+   ],
+   [
+    "Neutral word",
+    [
+     "“gathered”",
+     "“said”",
+     "“plan”",
+     "“interested”"
+    ]
+   ]
+  ],
+  "v": [
+   "Caption 1 says “Fans flood the gym.” Caption 2 says “Fans enter the gym.” What does the word “flood” do?",
+   "It points attention toward danger.",
+   "It makes readers unable to imagine a calm crowd.",
+   "A"
+  ],
+  "w": "“Flood” is a loaded word. It steers attention toward danger. Readers can still look at the photo, question the caption and picture a calm crowd.",
+  "mis": "The Sapir-Whorf hypothesis says language influences thought. It does not say people cannot think about things they have no word for.",
+  "pu": "Who gets to choose the words in a news alert? Who gets described by them?",
+  "pat": "A caption can change… but it cannot change…",
+  "x": "Rewrite one loaded caption so that it only describes.",
+  "ob": "Explain how loaded and neutral words steer what people notice.",
+  "sx": "“Fans enter the gym” tells what happened without a warning."
+ },
+ {
+  "n": 3,
+  "k": "3A · 3B",
+  "img": "MAHfKVsbO8I",
+  "t": "How serious is cutting in line?",
+  "s": "A line wraps around the block. Someone slides in beside a friend near the front. Nobody calls the police, yet the whole line goes tense.",
+  "q1": "WHAT YOU WOULD DO, AND WHY",
+  "q2": "A RULE PEOPLE ENFORCE WITHOUT THE POLICE",
+  "st": "Ask: What if the person cutting was late for a hospital visit? What if they were rude about it?",
+  "h": "Some rules are odd to break. Some are wrong to break.",
+  "c": [
+   [
+    "NORM",
+    "A shared rule for how people are expected to behave in a situation."
+   ],
+   [
+    "FOLKWAY",
+    "An everyday custom. Breaking one seems odd or rude, not evil."
+   ],
+   [
+    "MORE (MOR-AY)",
+    "A norm with moral weight. Breaking one seems wrong or harmful."
+   ],
+   [
+    "LAW",
+    "A written rule that the government enforces."
+   ],
+   [
+    "TABOO",
+    "A behavior so strongly forbidden that most people find it unthinkable."
+   ],
+   [
+    "OVERLAP",
+    "One act can break two kinds of norms. Theft breaks a more and a law."
+   ]
+  ],
+  "r": "Strong anger shows that a norm matters. It does not prove that a law was broken.",
+  "tk": "Which unwritten rule would you make into a law? Who would it help, and who would it hurt?",
+  "lk": "Students may pick phone manners or cutting. Push on who would enforce it and what the penalty would be.",
+  "ah": "Folkway, more or law?",
+  "ai": "Drag each case to the best fit. Be ready to defend one that could go in two boxes.",
+  "b": [
+   [
+    "Folkway",
+    [
+     "Facing the door in an elevator",
+     "Clapping after a song"
+    ]
+   ],
+   [
+    "More",
+    [
+     "Keeping a friend’s painful secret",
+     "Not mocking someone in grief"
+    ]
+   ],
+   [
+    "Law",
+    [
+     "Paying sales tax",
+     "Stopping at a red light"
+    ]
+   ]
+  ],
+  "v": [
+   "A friend posts your private secret. Everyone is furious. No legal rule covers it. Which norm was broken?",
+   "A more. It broke trust and seems morally wrong.",
+   "A law. Everyone was angry.",
+   "A"
+  ],
+  "w": "Breaking trust carries moral weight, so it breaks a more. Anger tells us the norm matters to people. A law needs a written rule that the government enforces.",
+  "mis": "The word more is not about amount. Laws and mores can also overlap, so ask what kind of rule it is and who enforces it.",
+  "pu": "Should every more become a law? What would daily life feel like?",
+  "pat": "A folkway becomes a more when…",
+  "x": "Why can’t outrage alone prove that something is illegal?",
+  "ob": "Tell folkways, mores and laws apart by what kind of rule was broken.",
+  "sx": "People can be furious about a betrayal that no law covers."
+ },
+ {
+  "n": 4,
+  "k": "3B",
+  "img": "MAHfKQUlni0",
+  "t": "Why does a crowd go silent?",
+  "s": "The gym is roaring. One person raises a hand, and two thousand people go quiet. Nobody announced a rule. Nobody read a sign.",
+  "q1": "WHAT THE RAISED HAND MIGHT MEAN",
+  "q2": "HOW A NEWCOMER WOULD FIND OUT",
+  "st": "Raise your own hand and wait. Ask what students felt they should do, and who taught them.",
+  "h": "Values, norms, symbols and sanctions work together.",
+  "c": [
+   [
+    "VALUE",
+    "A shared idea about what is good, right or important."
+   ],
+   [
+    "NORM",
+    "A shared rule that puts a value into action."
+   ],
+   [
+    "SYMBOL",
+    "A sign with a shared meaning. It can tell people which norm applies."
+   ],
+   [
+    "POSITIVE SANCTION",
+    "A reward for following a norm, such as praise or applause."
+   ],
+   [
+    "NEGATIVE SANCTION",
+    "A penalty for breaking a norm, such as a frown or a fine."
+   ],
+   [
+    "CORE AMERICAN VALUES",
+    "Freedom, equality, achievement, hard work and individualism are often listed."
+   ]
+  ],
+  "r": "Values explain why a norm exists. Symbols signal it. Sanctions reinforce it.",
+  "tk": "Which core American value shows up most at our school? Which one do we only talk about?",
+  "lk": "Achievement shows up in rankings and trophies. Equality may be claimed more than practiced. Ask for evidence.",
+  "ah": "Build the chain.",
+  "ai": "Put the moment of silence in order: value, norm, symbol, sanction.",
+  "o": [
+   "We respect people who have died.",
+   "Stay silent for one minute.",
+   "A captain raises one hand.",
+   "A neighbor frowns at a talker."
+  ],
+  "v": [
+   "Visiting fans keep talking. They respect the moment too, but nobody told them what the raised hand means. What is missing?",
+   "A shared symbol",
+   "A core value",
+   "A"
+  ],
+  "w": "The visitors already share the value of respect. They missed the signal. When people do not share a symbol, they can break a norm without meaning to.",
+  "mis": "A sanction can be positive. Applause is a sanction too. The word does not only mean punishment.",
+  "pu": "What happens to a norm if nobody ever reacts when it is broken?",
+  "pat": "When a symbol is not shared, people may…",
+  "x": "Predict one consequence if newcomers never learn the signal.",
+  "ob": "Connect a value to a norm, a symbol and a sanction.",
+  "sx": "Newcomers may talk, get frowned at and never learn why."
+ },
+ {
+  "n": 5,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "Material culture",
+    "A guitar"
+   ],
+   [
+    "Nonmaterial culture",
+    "The belief that practice pays off"
+   ],
+   [
+    "Folkway",
+    "Saying “bless you” after a sneeze"
+   ],
+   [
+    "More",
+    "Keeping a promise made to a dying relative"
+   ],
+   [
+    "Symbol",
+    "A wedding ring that shows commitment"
+   ],
+   [
+    "Positive sanction",
+    "A crowd applauds a solo"
+   ]
+  ],
+  "tk": "Which two terms are easiest to mix up? Write a trick for telling them apart."
+ },
+ {
+  "n": 6,
+  "k": "3C · 5A",
+  "img": "MAHfKTQkqAc",
+  "t": "What makes a group a subculture?",
+  "s": "Every Saturday the same people meet in the same lot. They trade parts, tell the same stories and tease anyone who shows up with a dirty engine.",
+  "q1": "CLUES THAT THIS IS MORE THAN A CROWD",
+  "q2": "A GROUP WITH ITS OWN SLANG OR RITUALS",
+  "st": "Ask: What would you get wrong on your first day with band, football, theater or an online game group?",
+  "h": "A subculture lives inside a larger culture.",
+  "c": [
+   [
+    "SUBCULTURE",
+    "A group with its own values, norms or practices that still belongs to the larger culture."
+   ],
+   [
+    "DOMINANT CULTURE",
+    "The culture whose values and norms have the most influence in a society."
+   ],
+   [
+    "JARGON",
+    "Special words that members of a group share."
+   ],
+   [
+    "RITUAL",
+    "A repeated action that has a shared meaning for the group."
+   ],
+   [
+    "COMPARING NORMS",
+    "Norms can differ by age, gender, ethnicity, national origin and income."
+   ],
+   [
+    "MANY MEMBERSHIPS",
+    "One person can belong to several subcultures at the same time."
+   ]
+  ],
+  "r": "Look for shared practices, norms, jargon and rituals. Clothing alone is weak evidence.",
+  "tk": "How might a rule about being on time or showing respect differ between teens and retirees in the same hobby?",
+  "lk": "Older members may expect greetings or titles. Teens may expect fast replies. Keep it to norms and avoid ranking groups.",
+  "ah": "Decode the group.",
+  "ai": "Drag each clue to the group it fits. Some clues fit both.",
+  "b": [
+   [
+    "Robotics team",
+    [
+     "“The end effector jammed again.”",
+     "Everyone signs the robot before a match"
+    ]
+   ],
+   [
+    "Running club",
+    [
+     "“I bonked at mile eighteen.”",
+     "Nobody leaves until the last runner is in"
+    ]
+   ],
+   [
+    "Both groups",
+    [
+     "Veterans coach the beginners",
+     "Newcomers have to learn the slang"
+    ]
+   ]
+  ],
+  "v": [
+   "Which evidence best shows that the running club is a subculture?",
+   "Members wear bright shoes.",
+   "Members share slang, rituals and a rule about waiting for everyone.",
+   "B"
+  ],
+  "w": "Shared slang, rituals and norms show a distinct way of life inside the larger culture. Bright shoes may only show what the store had on sale.",
+  "mis": "A subculture is not automatically strange or secret. Its members still go to school, pay taxes and follow most shared norms.",
+  "pu": "When does a hobby become a subculture? Where would you draw the line?",
+  "pat": "A group is a subculture when its members share…",
+  "x": "Name one piece of evidence that goes beyond clothing.",
+  "ob": "Use evidence other than clothing to identify a subculture.",
+  "sx": "They have a finish-line rule that every member follows."
+ },
+ {
+  "n": 7,
+  "k": "5B · 5C",
+  "img": "MAHfKVLwOi8",
+  "t": "Can one post represent a whole group?",
+  "s": "A gaming channel posts one cruel message. By lunch a headline says “Gamers are destroying the internet.” Three billion people play games.",
+  "q1": "WHAT THE HEADLINE LEAVES OUT",
+  "q2": "WHAT WE WOULD NEED TO KNOW",
+  "st": "Swap the group. Ask if one rude teacher or one rude driver would prove something about all of them.",
+  "h": "Study the problem without blaming everyone.",
+  "c": [
+   [
+    "STEREOTYPE",
+    "An oversimplified belief that all members of a group are alike."
+   ],
+   [
+    "SOCIAL PROBLEM",
+    "A condition that harms many people and that many people think should change."
+   ],
+   [
+    "EVIDENCE-BASED PATTERN",
+    "A claim about how common something is. It uses data and leaves room for exceptions."
+   ],
+   [
+    "TESTABLE QUESTION",
+    "A question that evidence can answer, such as how often, how many or under what conditions."
+   ]
+  ],
+  "r": "One post shows one person. A pattern needs evidence from many people.",
+  "tk": "Which groups get judged by their loudest member? Why do those stories spread so fast?",
+  "lk": "Fans, drivers, skaters, teens. Outrage gets clicks. Do not ask students to name stereotypes about their own identity.",
+  "ah": "Sweeping claim or testable question?",
+  "ai": "Drag each card. Then turn one sweeping claim into a question that data could answer.",
+  "b": [
+   [
+    "Sweeping claim",
+    [
+     "“All gamers are angry.”",
+     "“Skaters wreck everything.”",
+     "“Every player is a loner.”",
+     "“That whole scene is toxic.”"
+    ]
+   ],
+   [
+    "Testable question",
+    [
+     "How often do players report threats?",
+     "Do moderated chats get fewer reports?",
+     "How many skate parks report damage?",
+     "Do players make friends offline?"
+    ]
+   ]
+  ],
+  "v": [
+   "A writer has one cruel post and wants to explain online harassment. What should the writer do next?",
+   "Blame the culture of the whole group.",
+   "Find out how common harassment is and when it happens.",
+   "B"
+  ],
+  "w": "Harassment is a real social problem, so it deserves real evidence. Data on how often and when it happens can guide a fix. Blaming everyone is a stereotype.",
+  "mis": "Rejecting a stereotype does not mean ignoring the problem. We can study harm in a group without saying every member causes it.",
+  "pu": "Can a positive stereotype still do harm? Give an example that is not about anyone in this room.",
+  "pat": "A claim turns into a stereotype when…",
+  "x": "Replace a sweeping claim with a question that evidence can answer.",
+  "ob": "Replace a stereotype with a question that evidence can answer.",
+  "sx": "How many players in one league reported insults last month?"
+ },
+ {
+  "n": 8,
+  "k": "5D",
+  "img": "MAHfKS5mF5I",
+  "t": "When does difference become opposition?",
+  "s": "In the late 1960s and 1970s, thousands of young Americans left cities and jobs to grow food and share what they owned. They were not on vacation. They were saying no.",
+  "q1": "WHAT THEY WERE SAYING NO TO",
+  "q2": "SOMETHING FROM THE EDGE THAT IS NORMAL NOW",
+  "st": "Ask: What would you have to give up to live without buying anything new for a year?",
+  "h": "A counterculture pushes back on major values.",
+  "c": [
+   [
+    "COUNTERCULTURE",
+    "A group that rejects major values or norms of the dominant culture and tries to live another way."
+   ],
+   [
+    "HOW IT DIFFERS",
+    "A subculture is distinctive but fits inside the larger culture. A counterculture opposes important parts of it."
+   ],
+   [
+    "BACK-TO-THE-LAND MOVEMENT",
+    "Many members rejected consumer culture. They left cities, grew food and shared property."
+   ],
+   [
+    "IMPACT ON SOCIETY",
+    "Some practices spread. Food co-ops and organic food became familiar far beyond these groups."
+   ]
+  ],
+  "r": "Unusual taste is not opposition. Ask which major value the group rejects.",
+  "tk": "What would a counterculture reject today? What might the rest of us end up copying from it?",
+  "lk": "Constant phone use, fast fashion, nonstop work. Push for the value being rejected, not only the habit.",
+  "ah": "Different, or opposed?",
+  "ai": "Drag each group. Name the major value that each counterculture rejects.",
+  "b": [
+   [
+    "Subculture",
+    [
+     "An anime club",
+     "Car-show regulars",
+     "A marching band",
+     "Chess players in the park"
+    ]
+   ],
+   [
+    "Counterculture",
+    [
+     "A group that gives up all money",
+     "A commune with no private property",
+     "A group rejecting all state authority",
+     "A group that refuses consumer goods"
+    ]
+   ]
+  ],
+  "v": [
+   "A student band wears wild costumes. It performs at school events and follows school rules. Is it a counterculture?",
+   "Yes. Its style is unusual.",
+   "No. It does not reject a major value.",
+   "B"
+  ],
+  "w": "The band stands out, but it accepts the main rules and values around it. That makes it a subculture. A counterculture must oppose something important.",
+  "mis": "Counterculture does not mean criminal or violent. It means a group rejects major values or norms of the dominant culture.",
+  "pu": "If everyone copies a counterculture, is it still one?",
+  "pat": "I would call a group a counterculture only if…",
+  "x": "Name one practice that spread from a counterculture to everyone else.",
+  "ob": "Decide whether a group is a subculture or a counterculture.",
+  "sx": "Organic food moved from communes to ordinary grocery stores."
+ },
+ {
+  "n": 9,
+  "k": "2D · 3B",
+  "img": "MAHfKX0GeFc",
+  "t": "How do traditions travel?",
+  "s": "Pizza in Tokyo. Sushi at a Texas gas station. Tacos every Friday in Norway. Somebody carried each idea across an ocean, and somebody changed it.",
+  "q1": "A FOOD OR HABIT THAT CAME FROM SOMEWHERE ELSE",
+  "q2": "WHAT CHANGED ON THE WAY HERE",
+  "st": "Ask what would happen to a school lunch from this cafeteria if it moved to another country for fifty years.",
+  "h": "Culture changes, and some parts stay.",
+  "c": [
+   [
+    "CULTURAL CHANGE",
+    "A shift over time in a culture’s practices, objects, rules or ideas."
+   ],
+   [
+    "CONTINUITY",
+    "Something that stays the same over time, even while other things change."
+   ],
+   [
+    "CULTURAL DIFFUSION",
+    "The spread of ideas, objects or practices from one culture to another."
+   ],
+   [
+    "GLOBALIZATION",
+    "The growing connections among people, businesses and cultures around the world."
+   ],
+   [
+    "CULTURAL LAG",
+    "Technology changes first. Rules and ideas take longer to catch up."
+   ],
+   [
+    "THE LIMIT OF ONE CASE",
+    "One school or one family cannot represent a whole country."
+   ]
+  ],
+  "r": "Compare the same thing at two dates. Then name one change and one continuity.",
+  "tk": "If a student opened a time capsule from your lunch table in fifty years, what would confuse them?",
+  "lk": "Phones, energy drinks, seating patterns. Ask what would still make sense to them.",
+  "ah": "School lunch across time.",
+  "ai": "Drag each card. Use the third box when the evidence cannot support the claim.",
+  "b": [
+   [
+    "Change",
+    [
+     "Japan made rice a regular lunch food in 1976",
+     "U.S. rules added more whole grains in 2012"
+    ]
+   ],
+   [
+    "Continuity",
+    [
+     "Japanese classmates still share one meal",
+     "U.S. schools still serve lunch each school day"
+    ]
+   ],
+   [
+    "Not supported",
+    [
+     "“Every student in Japan loves school lunch.”",
+     "“All U.S. cafeterias serve the same food.”"
+    ]
+   ]
+  ],
+  "v": [
+   "A photo of lunch at one school in Osaka goes viral. The caption says “This is how Japan eats.” What is the problem?",
+   "One school cannot represent a whole country.",
+   "A photo can never be evidence.",
+   "A"
+  ],
+  "w": "The photo is evidence about one school on one day. A claim about a whole country needs many schools, places and dates.",
+  "mis": "Diffusion does not mean copying exactly. People change what they borrow so that it fits local tastes and rules.",
+  "pu": "Does globalization make cultures more alike, or give people more to mix?",
+  "pat": "As a tradition travels, people usually…",
+  "x": "Give one change and one continuity in how people eat at school.",
+  "ob": "Compare a tradition at two dates and limit a claim to the evidence.",
+  "sx": "The menu has changed, but we still eat in the same friend groups."
+ },
+ {
+  "n": 10,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "Subculture",
+    "Skydivers share safety slang and a first-jump tradition"
+   ],
+   [
+    "Counterculture",
+    "A group lives without money to protest a culture of buying"
+   ],
+   [
+    "Stereotype",
+    "“All cheerleaders are shallow.”"
+   ],
+   [
+    "Cultural diffusion",
+    "Yoga classes spread from India to towns across Texas"
+   ],
+   [
+    "Jargon",
+    "Nurses say “stat” and “NPO” and understand each other"
+   ],
+   [
+    "Continuity",
+    "A town has held the same parade for one hundred years"
+   ]
+  ],
+  "tk": "What one question would you ask to tell a subculture from a counterculture?"
+ },
+ {
+  "n": 11,
+  "k": "3B · 2D",
+  "img": "MAHfKX0GeFc",
+  "t": "Does everyone celebrate the same way?",
+  "s": "One family throws a sweet sixteen. Another holds a quinceañera. Another walks a teenager into the hills for a night alone. None of them compared notes.",
+  "q1": "WHAT THESE EVENTS HAVE IN COMMON",
+  "q2": "SOMETHING EVERY CULTURE SEEMS TO DO",
+  "st": "Ask: Could you invent a society with no music, no names and no rules about food? What would go wrong first?",
+  "h": "The need is shared. The form is local.",
+  "c": [
+   [
+    "CULTURAL UNIVERSAL",
+    "A kind of practice found in every known culture, such as language or family."
+   ],
+   [
+    "CULTURAL VARIATION",
+    "The different forms a universal takes from one culture to another."
+   ],
+   [
+    "LANGUAGE AND TEACHING",
+    "Every culture communicates and trains its young. Words, signs and lessons differ."
+   ],
+   [
+    "FAMILY AND FOOD",
+    "Every culture has family ties and food customs. Who counts as family and what is eaten differ."
+   ],
+   [
+    "RITUAL",
+    "Every culture marks important moments. The ceremony differs."
+   ],
+   [
+    "PLAY AND MUSIC",
+    "Every culture has games and music. The rules, instruments and songs differ."
+   ]
+  ],
+  "r": "A cultural universal names the category, such as celebrating. A birthday cake is only one form of it.",
+  "tk": "If you could swap one of our celebrations for one from another place, which would you trade? What need would the new one still meet?",
+  "lk": "Students may trade prom or birthdays. Push past fun to the need: belonging, thanks, growing up.",
+  "ah": "Which universal is it?",
+  "ai": "Drag one universal beside each example.",
+  "m": [
+   [
+    "Language",
+    "Sign language, texting and drum signals"
+   ],
+   [
+    "Family",
+    "Grandparents, aunts and cousins share one household"
+   ],
+   [
+    "Education",
+    "An elder shows children how to weave a net"
+   ],
+   [
+    "Ritual",
+    "A ceremony for a child’s first haircut"
+   ],
+   [
+    "Play",
+    "Kite battles on a rooftop"
+   ],
+   [
+    "Food customs",
+    "Flatbread shared from one plate"
+   ]
+  ],
+  "v": [
+   "One culture marks growing up with a feast. Another gives a first hunting knife. What is the cultural universal?",
+   "Marking the change from child to adult",
+   "Holding a feast",
+   "A"
+  ],
+  "w": "Both cultures mark growing up. That shared category is the universal. The feast and the knife are two local forms, which is cultural variation.",
+  "mis": "Universal does not mean identical. It means that every known culture has some version of the practice.",
+  "pu": "Is there anything people think is universal that might only be common?",
+  "pat": "A universal is the category. A variation is…",
+  "x": "Give two different forms of one cultural universal.",
+  "ob": "Name a cultural universal and two of its variations.",
+  "sx": "Greetings are universal. Some people bow and others shake hands."
+ },
+ {
+  "n": 12,
+  "k": "2D · 21B",
+  "img": "MAHfKR6ndTc",
+  "t": "Why did the greeting go wrong?",
+  "s": "On the first night of an exchange trip, a student goes in for a hug. The host parent steps back and bows. Both of them smile. Both of them feel awful.",
+  "q1": "WHAT EACH PERSON MIGHT BE THINKING",
+  "q2": "THE FIRST THING YOU WOULD SAY OR DO",
+  "st": "Act it out with a handshake and a fist bump. Ask what each person expected and how they learned it.",
+  "h": "Ask what it means here.",
+  "c": [
+   [
+    "ETHNOCENTRISM",
+    "Judging another culture by the standards of your own. It is often automatic, so people may not notice they are doing it."
+   ],
+   [
+    "CULTURAL RELATIVISM",
+    "Trying to understand a practice within its own culture. Understanding does not require approval."
+   ],
+   [
+    "CONTEXT",
+    "The local meaning, history and setting around a practice."
+   ],
+   [
+    "A CAREFUL DECISION",
+    "Name the choice. Gather information. List options. Predict consequences. Then act and check the result."
+   ]
+  ],
+  "r": "Ethnocentrism starts with a verdict. Cultural relativism starts with a question.",
+  "tk": "What is normal at your house that a guest might find strange? Share only what you want to share.",
+  "lk": "Shoes off, late dinners, loud games. Ask what the habit means to the family.",
+  "ah": "Verdict or question?",
+  "ai": "Drag each reaction. Then rewrite one verdict as a question.",
+  "b": [
+   [
+    "Ethnocentric reaction",
+    [
+     "“That greeting is rude.”",
+     "“Normal people use forks.”",
+     "“Their music is just noise.”",
+     "“Our way is the right way.”"
+    ]
+   ],
+   [
+    "Culturally relative question",
+    [
+     "“What does the bow show here?”",
+     "“When is this dish served?”",
+     "“Who sings this, and why?”",
+     "“What does it mean to say no?”"
+    ]
+   ]
+  ],
+  "v": [
+   "You are the student. The host just stepped back from your hug. Which first response fits a careful decision?",
+   "Decide that the host is cold.",
+   "Ask how people greet each other here.",
+   "B"
+  ],
+  "w": "You do not have enough information to judge yet. Asking gathers context, opens more options and lets you try again with a better greeting.",
+  "mis": "Cultural relativism does not mean everything is fine. You can understand a practice and still disagree with it or report real harm.",
+  "pu": "Can someone be ethnocentric about their own town, school or generation?",
+  "pat": "I can turn a verdict into a question by…",
+  "x": "Rewrite this as a question: “They eat dinner way too late.”",
+  "ob": "Replace an ethnocentric reaction with a culturally relative question.",
+  "sx": "When do they usually eat, and what makes that time work for them?"
+ },
+ {
+  "n": 13,
+  "k": "15C · 15D · 15E",
+  "img": "MAHfKcIxIN8",
+  "t": "What does a shared ritual do?",
+  "s": "After a flood, a mosque, a church and a community hall all open their doors. Strangers get soup, dry socks and a place to sit with people who understand.",
+  "q1": "WHAT PEOPLE GET BESIDES FOOD",
+  "q2": "A SHARED ROUTINE THAT BRINGS PEOPLE TOGETHER",
+  "st": "Move away from belief. Ask what happens when a team eats together before every game.",
+  "h": "Sociologists study what religion does.",
+  "c": [
+   [
+    "RELIGION",
+    "Shared beliefs and practices about sacred things that bring people into a community."
+   ],
+   [
+    "THE SOCIOLOGIST’S JOB",
+    "Study what religion does in social life. Do not decide which beliefs are true."
+   ],
+   [
+    "SACRED",
+    "Set apart and treated with special respect. An object, a place or a day can be sacred."
+   ],
+   [
+    "FOUR NEEDS RELIGION CAN MEET",
+    "Belonging, social support, shared values and meaning in hard times."
+   ],
+   [
+    "RELIGION IN THE UNITED STATES",
+    "There is no official national religion. People follow many faiths or none."
+   ],
+   [
+    "RELIGION IN OTHER SOCIETIES",
+    "Some countries support an official religion. Denmark has a national church."
+   ]
+  ],
+  "r": "Groups with different beliefs can meet the same social needs.",
+  "tk": "What gives people a sense of belonging in our town? What would be missing if it disappeared?",
+  "lk": "Teams, faith groups, clubs, family dinners. Never ask what a student believes. Let them talk about the town.",
+  "ah": "What need does it meet?",
+  "ai": "Drag each scene to the need it shows best.",
+  "b": [
+   [
+    "Belonging",
+    [
+     "Greeters learn each name",
+     "Everyone sings one song"
+    ]
+   ],
+   [
+    "Social support",
+    [
+     "Volunteers drop off meals",
+     "A fund pays a repair bill"
+    ]
+   ],
+   [
+    "Shared values",
+    [
+     "Elders teach honesty",
+     "A talk about being fair"
+    ]
+   ],
+   [
+    "Meaning in hard times",
+    [
+     "A service comforts mourners",
+     "A gathering after a storm"
+    ]
+   ]
+  ],
+  "v": [
+   "After a flood, a temple in one country and a church in another both serve free meals. What can a sociologist conclude?",
+   "Both offer social support.",
+   "Both teach the same beliefs.",
+   "A"
+  ],
+  "w": "The evidence shows help being given, which is social support. It tells us nothing about what each group believes.",
+  "mis": "Studying what religion does is not an argument for or against any faith. The question is about social life, not about truth.",
+  "pu": "Can something that is not a religion meet the same four needs? Where does the comparison break down?",
+  "pat": "A shared ritual can help people by…",
+  "x": "What did the flood example show about community support?",
+  "ob": "Explain needs that religion can meet without judging beliefs.",
+  "sx": "Three groups with different beliefs all gave practical support."
+ },
+ {
+  "n": 14,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "Ethnocentrism",
+    "“A wedding without dancing is just wrong.”"
+   ],
+   [
+    "Cultural relativism",
+    "“What does the silence mean to this family?”"
+   ],
+   [
+    "Cultural universal",
+    "Every known culture has some form of music"
+   ],
+   [
+    "Cultural variation",
+    "One town marks spring with a parade and another with a fast"
+   ],
+   [
+    "Sacred",
+    "Visitors remove their shoes before entering a holy place"
+   ],
+   [
+    "Social support",
+    "Neighbors from a mosque repair a damaged roof"
+   ]
+  ],
+  "tk": "What evidence could change your mind about a custom that seemed strange at first?"
+ },
+ {
+  "n": 15,
+  "k": "3A · 3B · 3C",
+  "img": "MAHfKWv22hs",
+  "t": "Could a visitor decode our school?",
+  "s": "Every October the lights go out and the whole school walks one hallway in silence, carrying blue paper lanterns. A new student from another state whispers, “What is happening?”",
+  "q1": "THREE THINGS THE NEW STUDENT DOES NOT KNOW",
+  "q2": "A TRADITION HERE THAT WOULD CONFUSE A VISITOR",
+  "st": "Have students explain the pep rally to someone who has never seen a football game.",
+  "h": "Culture works as a whole.",
+  "c": [
+   [
+    "CULTURE SHOCK",
+    "The confusion or stress people feel when the cues they know stop working."
+   ],
+   [
+    "THE PARTS CONNECT",
+    "Values, norms, symbols, sanctions and language work together. Change one part and the others may shift."
+   ],
+   [
+    "SCHOOL SUBCULTURES",
+    "Band, athletics and theater share one school culture. Each adds its own norms and jargon."
+   ],
+   [
+    "A GOOD DECODER",
+    "Explains the meaning behind a rule, so a visitor can predict what to do next."
+   ]
+  ],
+  "r": "An unfamiliar tradition makes sense once you connect its value, symbol and norm.",
+  "tk": "What is one rule at our school that nobody ever explains? How would you explain it kindly to a new student?",
+  "lk": "Seating, hallway sides, senior spots. Keep it about rules, not about people.",
+  "ah": "Decode the lantern walk.",
+  "ai": "Drag each card to the part of culture it shows.",
+  "b": [
+   [
+    "Value",
+    [
+     "Seniors deserve thanks",
+     "Every class belongs"
+    ]
+   ],
+   [
+    "Symbol",
+    [
+     "A blue paper lantern",
+     "The old brass bell"
+    ]
+   ],
+   [
+    "Norm",
+    [
+     "Walk on the left side",
+     "Stay silent until the bell"
+    ]
+   ],
+   [
+    "Sanction",
+    [
+     "Friends cheer the walkers",
+     "A frown for cutting in"
+    ]
+   ]
+  ],
+  "v": [
+   "A visitor claps during the silent part of the walk. Which note would help the next visitor most?",
+   "“No clapping.”",
+   "“We stay silent until the bell to honor the seniors.”",
+   "B"
+  ],
+  "w": "The second note links the norm to its value and symbol. A visitor who knows the meaning can figure out other moments, such as when to talk again.",
+  "mis": "Culture shock is not weakness or rudeness. It is what happens when familiar cues stop working.",
+  "pu": "If the school dropped the lanterns but kept the walk, would it be the same tradition?",
+  "pat": "To decode a tradition, connect…",
+  "x": "Name one value, one symbol and one norm from a tradition you know.",
+  "ob": "Decode an unfamiliar tradition by linking its value, symbol and norm.",
+  "sx": "Value: thanks. Symbol: a senior rose. Norm: seniors walk first."
+ }
+]

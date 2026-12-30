@@ -1,0 +1,1308 @@
+{
+ "Unit 2 Check 1 · Elements of culture": [
+  {
+   "stem": "Which is an example of nonmaterial culture?",
+   "options": [
+    "A pair of running shoes with a logo",
+    "A city library building",
+    "A kitchen table",
+    "A belief that hard work is rewarded"
+   ],
+   "key": "A belief that hard work is rewarded",
+   "rationale": "Beliefs cannot be touched, so they are nonmaterial culture.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "Ideas you cannot touch, such as beliefs, values, rules and language."
+    }
+   ]
+  },
+  {
+   "stem": "What is a folkway?",
+   "options": [
+    "An everyday custom that seems odd or rude to break",
+    "A written rule that officers of the government enforce",
+    "A behavior most people find unthinkable",
+    "A reward given for following a rule"
+   ],
+   "key": "An everyday custom that seems odd or rude to break",
+   "rationale": "Folkways are everyday customs. Breaking one seems odd or rude.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "An everyday custom. Breaking one seems odd or rude, not evil."
+    }
+   ]
+  },
+  {
+   "stem": "What does the Sapir-Whorf hypothesis say?",
+   "options": [
+    "Laws are stronger than customs",
+    "The language we use shapes what we notice and think",
+    "All languages have the same number of words and sounds",
+    "People cannot think without written words"
+   ],
+   "key": "The language we use shapes what we notice and think",
+   "rationale": "The hypothesis links language to attention and thought.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "The idea that the language we use shapes what we notice and how we think."
+    }
+   ]
+  },
+  {
+   "stem": "A headline calls a school meeting a “showdown.” Another calls it a “discussion.” What makes “showdown” a loaded word?",
+   "options": [
+    "It carries a judgment about the meeting",
+    "It describes the event without judging",
+    "It is used only by reporters",
+    "It is longer than the other word"
+   ],
+   "key": "It carries a judgment about the meeting",
+   "rationale": "A loaded word brings a judgment along with its meaning.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "A word that carries a judgment along with its meaning"
+    }
+   ]
+  },
+  {
+   "stem": "A swimmer keeps an old pair of goggles because they stand for her first win. What have the goggles become?",
+   "options": [
+    "A symbol",
+    "A law",
+    "A taboo",
+    "A sanction"
+   ],
+   "key": "A symbol",
+   "rationale": "The goggles carry a meaning for her and the people who share the story.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "Anything that carries a meaning shared by people in a culture"
+    }
+   ]
+  },
+  {
+   "stem": "A student tells a hurtful lie about a classmate. No law was broken, but most people say it was wrong. Which kind of norm was broken?",
+   "options": [
+    "A positive sanction",
+    "A tax law",
+    "A more",
+    "A folkway"
+   ],
+   "key": "A more",
+   "rationale": "The act seems wrong or harmful, so it breaks a norm with moral weight.",
+   "teks": [
+    "3A",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "A norm with moral weight. Breaking one seems wrong or harmful."
+    }
+   ]
+  },
+  {
+   "stem": "A choir director nods and smiles when singers arrive on time. What is the smile?",
+   "options": [
+    "A written law",
+    "A core value",
+    "A negative sanction",
+    "A positive sanction"
+   ],
+   "key": "A positive sanction",
+   "rationale": "A smile rewards people for following a norm.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A reward for following a norm, such as praise or applause."
+    }
+   ]
+  },
+  {
+   "stem": "A museum posts a picture of a finger pressed to lips. Visitors lower their voices. What does the picture do?",
+   "options": [
+    "It is a law that police enforce",
+    "It is a symbol that shows which norm applies",
+    "It is a penalty for being loud",
+    "It is a value that every visitor already holds"
+   ],
+   "key": "It is a symbol that shows which norm applies",
+   "rationale": "A symbol can signal the norm for a place.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A sign with a shared meaning. It can tell people which norm applies."
+    }
+   ]
+  },
+  {
+   "stem": "New students keep sitting in the senior section. They want to fit in, but nobody has told them what the painted line means. What is the best explanation?",
+   "options": [
+    "They were given a positive sanction",
+    "They reject the school’s values",
+    "They do not share the symbol",
+    "They are breaking a state law"
+   ],
+   "key": "They do not share the symbol",
+   "rationale": "They already want to follow the rules. They missed the signal.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 16,
+     "text": "When people do not share a symbol, they can break a norm without meaning to."
+    }
+   ]
+  },
+  {
+   "stem": "A town is furious that a man did not hold a door for an older neighbor. A resident says the anger proves he broke the law. What is wrong with that claim?",
+   "options": [
+    "Every folkway is also a law",
+    "Anger shows a norm matters, not that a law exists",
+    "Anger shows that nobody cares about the norm",
+    "Laws are never enforced by the government"
+   ],
+   "key": "Anger shows a norm matters, not that a law exists",
+   "rationale": "Strong reactions tell us a norm matters. Only a written, enforced rule is a law.",
+   "teks": [
+    "3A",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "Strong anger shows that a norm matters. It does not prove that a law was broken."
+    }
+   ]
+  }
+ ],
+ "Unit 2 Check 2 · Subcultures and cultural change": [
+  {
+   "stem": "What is a subculture?",
+   "options": [
+    "A culture that existed before written records",
+    "A group with its own practices that still belongs to the larger culture",
+    "A belief that all members of a group are alike",
+    "A group that rejects the major values of a society and lives apart from it"
+   ],
+   "key": "A group with its own practices that still belongs to the larger culture",
+   "rationale": "A subculture is distinct but fits inside the larger culture.",
+   "teks": [
+    "3C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "A group with its own values, norms or practices that still belongs to the larger culture."
+    }
+   ]
+  },
+  {
+   "stem": "What is cultural diffusion?",
+   "options": [
+    "A group’s refusal to accept outsiders",
+    "The spread of ideas or practices from one culture to another",
+    "A tradition that never changes",
+    "A gap between new technology and the older rules about it"
+   ],
+   "key": "The spread of ideas or practices from one culture to another",
+   "rationale": "Diffusion is the spread of ideas, objects or practices.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "The spread of ideas, objects or practices from one culture to another."
+    }
+   ]
+  },
+  {
+   "stem": "What is a stereotype?",
+   "options": [
+    "A claim about a group that uses data and allows for exceptions",
+    "A word that only group members understand",
+    "A repeated action with a shared meaning",
+    "An oversimplified belief that all members of a group are alike"
+   ],
+   "key": "An oversimplified belief that all members of a group are alike",
+   "rationale": "A stereotype treats every member as the same.",
+   "teks": [
+    "5B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 23,
+     "text": "An oversimplified belief that all members of a group are alike."
+    }
+   ]
+  },
+  {
+   "stem": "Climbers call a tip “beta” and a fall a “whipper.” What are these words an example of?",
+   "options": [
+    "Jargon",
+    "Cultural lag",
+    "Taboo",
+    "A sanction"
+   ],
+   "key": "Jargon",
+   "rationale": "Jargon is the special vocabulary that members share.",
+   "teks": [
+    "3C",
+    "5A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Special words that members of a group share."
+    }
+   ]
+  },
+  {
+   "stem": "A community gives away its money and refuses to buy anything new because it rejects a culture of buying. What is this community?",
+   "options": [
+    "A stereotype",
+    "A dominant culture",
+    "A counterculture",
+    "A cultural universal"
+   ],
+   "key": "A counterculture",
+   "rationale": "The group rejects a major value and lives another way.",
+   "teks": [
+    "5D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 27,
+     "text": "A group that rejects major values or norms of the dominant culture and tries to live another way."
+    }
+   ]
+  },
+  {
+   "stem": "A quilting club meets every week and has its own slang. Members follow school, work and town rules. How should a sociologist classify it?",
+   "options": [
+    "A subculture, because it fits inside the larger culture",
+    "A counterculture, because its slang is unusual to outsiders",
+    "A counterculture, because it meets often",
+    "A dominant culture, because it has rules"
+   ],
+   "key": "A subculture, because it fits inside the larger culture",
+   "rationale": "The club is distinctive, but it does not oppose major values.",
+   "teks": [
+    "3C",
+    "5D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 27,
+     "text": "A subculture is distinctive but fits inside the larger culture. A counterculture opposes important parts of it."
+    }
+   ]
+  },
+  {
+   "stem": "Drones become popular in one summer. The city takes three years to write rules about where they can fly. What does this show?",
+   "options": [
+    "Continuity",
+    "Jargon",
+    "Cultural lag",
+    "Counterculture"
+   ],
+   "key": "Cultural lag",
+   "rationale": "The technology arrived first. The rules came later.",
+   "teks": [
+    "2D",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "Technology changes first. Rules and ideas take longer to catch up."
+    }
+   ]
+  },
+  {
+   "stem": "A reporter wants to know whether threats are a problem in online chess rooms. Which question can evidence answer?",
+   "options": [
+    "Shouldn’t chess rooms be banned?",
+    "How many players reported threats last month?",
+    "Is chess a bad hobby?",
+    "Why are all online chess players so mean to others?"
+   ],
+   "key": "How many players reported threats last month?",
+   "rationale": "A testable question asks how often, how many or under what conditions.",
+   "teks": [
+    "5C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 23,
+     "text": "A question that evidence can answer, such as how often, how many or under what conditions."
+    }
+   ]
+  },
+  {
+   "stem": "One video shows a rude cyclist. A viewer says, “Cyclists are rude people.” What evidence would test that claim best?",
+   "options": [
+    "A comment from the viewer’s friend",
+    "The number of times the first video was shared online",
+    "A second video of the same cyclist",
+    "Counts of behavior from many cyclists in many places"
+   ],
+   "key": "Counts of behavior from many cyclists in many places",
+   "rationale": "One post shows one person. A pattern needs evidence from many people.",
+   "teks": [
+    "5B",
+    "5C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 23,
+     "text": "One post shows one person. A pattern needs evidence from many people."
+    }
+   ]
+  },
+  {
+   "stem": "A student compares a town festival in 1970 and 2020. The music and food are new, but the parade still honors farmers. What is the best conclusion?",
+   "options": [
+    "The festival shows both change and continuity",
+    "The festival shows change and no continuity",
+    "One festival represents the whole country",
+    "The festival shows continuity and no change"
+   ],
+   "key": "The festival shows both change and continuity",
+   "rationale": "The student compared two dates and can name one thing that changed and one that stayed.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "Compare the same thing at two dates. Then name one change and one continuity."
+    }
+   ]
+  }
+ ],
+ "Unit 2 Check 3 · Universals and cultural context": [
+  {
+   "stem": "What is a cultural universal?",
+   "options": [
+    "A custom found in only one place",
+    "A rule written by world leaders",
+    "A practice found in every known culture",
+    "A practice done exactly the same way everywhere"
+   ],
+   "key": "A practice found in every known culture",
+   "rationale": "A universal is a kind of practice found in every known culture.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 36,
+     "text": "A kind of practice found in every known culture, such as language or family."
+    }
+   ]
+  },
+  {
+   "stem": "What is ethnocentrism?",
+   "options": [
+    "Studying what religion does in social life",
+    "Judging another culture by the standards of your own",
+    "Spreading ideas from one culture to another",
+    "Trying to understand a practice within its own culture"
+   ],
+   "key": "Judging another culture by the standards of your own",
+   "rationale": "Ethnocentrism uses your own culture as the measuring stick.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Judging another culture by the standards of your own."
+    }
+   ]
+  },
+  {
+   "stem": "What does a sociologist study about religion?",
+   "options": [
+    "Whether prayers are answered",
+    "What religion does in social life",
+    "Which religion is correct",
+    "How to become a religious leader"
+   ],
+   "key": "What religion does in social life",
+   "rationale": "Sociologists study social life. They do not decide which beliefs are true.",
+   "teks": [
+    "15C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Study what religion does in social life. Do not decide which beliefs are true."
+    }
+   ]
+  },
+  {
+   "stem": "A traveler sees people eating with their hands and says, “That is the wrong way to eat.” What does this reaction show?",
+   "options": [
+    "Ethnocentrism",
+    "Social support",
+    "Cultural relativism",
+    "A cultural universal"
+   ],
+   "key": "Ethnocentrism",
+   "rationale": "The traveler starts with a verdict based on their own customs.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Ethnocentrism starts with a verdict."
+    }
+   ]
+  },
+  {
+   "stem": "Two countries mark a wedding. One uses a feast and dancing. The other uses a quiet tea ceremony. What do the two ceremonies show?",
+   "options": [
+    "Two unrelated cultural universals",
+    "Proof that one country has no customs",
+    "A lack of ritual in one country",
+    "Cultural variation in one universal"
+   ],
+   "key": "Cultural variation in one universal",
+   "rationale": "Marking a wedding is shared. The form differs.",
+   "teks": [
+    "2D",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 36,
+     "text": "The different forms a universal takes from one culture to another."
+    }
+   ]
+  },
+  {
+   "stem": "A congregation organizes rides to medical appointments for sick neighbors. Which need is being met most directly?",
+   "options": [
+    "Technological change",
+    "Official recognition",
+    "Cultural lag",
+    "Social support"
+   ],
+   "key": "Social support",
+   "rationale": "Rides are practical help, which is social support.",
+   "teks": [
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Belonging, social support, shared values and meaning in hard times."
+    }
+   ]
+  },
+  {
+   "stem": "Which statement correctly compares religion in the United States and Denmark?",
+   "options": [
+    "Denmark has a national church. The United States has no official religion.",
+    "Neither country has any religious groups.",
+    "Both countries have the same national church.",
+    "The United States has a national church. Denmark has no official religion."
+   ],
+   "key": "Denmark has a national church. The United States has no official religion.",
+   "rationale": "The United States has no official national religion. Denmark has a national church.",
+   "teks": [
+    "15E"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "There is no official national religion."
+    },
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Some countries support an official religion. Denmark has a national church."
+    }
+   ]
+  },
+  {
+   "stem": "You are invited to a dinner with customs you do not know. What should you do first in a careful decision, after naming the choice?",
+   "options": [
+    "Check the result",
+    "Act before thinking about results",
+    "Gather information about the customs",
+    "Decide that the customs are strange"
+   ],
+   "key": "Gather information about the customs",
+   "rationale": "After naming the choice, gather information. Then list options and predict consequences.",
+   "teks": [
+    "21B",
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Name the choice. Gather information. List options. Predict consequences. Then act and check the result."
+    }
+   ]
+  },
+  {
+   "stem": "A guest thinks a host was rude for serving no food until sunset. Which fact would be most likely to change that judgment?",
+   "options": [
+    "The host has a large kitchen",
+    "The family was fasting that day",
+    "The house is on a busy street",
+    "The guest had eaten a late lunch"
+   ],
+   "key": "The family was fasting that day",
+   "rationale": "Local meaning and setting explain the practice.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "The local meaning, history and setting around a practice."
+    }
+   ]
+  },
+  {
+   "stem": "A mosque and a church each run a food bank. A student says, “This proves they teach the same beliefs.” What is the best response?",
+   "options": [
+    "The evidence shows shared social support, not shared beliefs",
+    "The evidence shows that neither group has beliefs",
+    "The evidence shows that both groups reject the larger society",
+    "The evidence shows that one group copied the other"
+   ],
+   "key": "The evidence shows shared social support, not shared beliefs",
+   "rationale": "Groups with different beliefs can meet the same need.",
+   "teks": [
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Groups with different beliefs can meet the same social needs."
+    }
+   ]
+  }
+ ],
+ "Unit 2 exam · The Culture Code": [
+  {
+   "stem": "Which item is part of material culture?",
+   "options": [
+    "A fishing net",
+    "A sense of honor",
+    "A rule about sharing",
+    "A belief in fairness"
+   ],
+   "key": "A fishing net",
+   "rationale": "Material culture is made of physical things.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "Physical things people make, use and share, such as clothing, buildings and phones."
+    }
+   ]
+  },
+  {
+   "stem": "Which statement best defines a taboo?",
+   "options": [
+    "A reward for following a rule",
+    "An everyday custom that seems a little odd or rude to break",
+    "An idea about what is important",
+    "A behavior so forbidden that most people find it unthinkable"
+   ],
+   "key": "A behavior so forbidden that most people find it unthinkable",
+   "rationale": "A taboo is the most strongly forbidden behavior.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "A behavior so strongly forbidden that most people find it unthinkable."
+    }
+   ]
+  },
+  {
+   "stem": "One friend group has six different words for being tired. Which idea suggests that these words shape what the group notices?",
+   "options": [
+    "Ethnocentrism",
+    "The Sapir-Whorf hypothesis",
+    "The idea of cultural universals",
+    "Globalization"
+   ],
+   "key": "The Sapir-Whorf hypothesis",
+   "rationale": "The hypothesis says language shapes what we notice and how we think.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "The idea that the language we use shapes what we notice and how we think."
+    }
+   ]
+  },
+  {
+   "stem": "A reporter must describe a crowd without judging it. Which sentence uses neutral words?",
+   "options": [
+    "A crowd gathered outside city hall.",
+    "A mob invaded city hall.",
+    "A gang swarmed city hall.",
+    "A wild horde trashed city hall."
+   ],
+   "key": "A crowd gathered outside city hall.",
+   "rationale": "A neutral word describes without judging, such as “crowd.”",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "A word that describes without judging, such as “crowd.”"
+    }
+   ]
+  },
+  {
+   "stem": "A shopper steals a bicycle. Neighbors say it was wrong, and the shopper is charged by the police. Which statement fits?",
+   "options": [
+    "The act broke only a folkway",
+    "The act was only a positive sanction",
+    "The act broke no norm",
+    "The act broke both a more and a law"
+   ],
+   "key": "The act broke both a more and a law",
+   "rationale": "Theft carries moral weight and breaks a written rule.",
+   "teks": [
+    "3A",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "One act can break two kinds of norms. Theft breaks a more and a law."
+    }
+   ]
+  },
+  {
+   "stem": "A team believes that everyone deserves a chance. The coach makes a rule that each player gets time on the field. How are the two connected?",
+   "options": [
+    "The rule is a norm that puts a value into action",
+    "The value is a law that creates the team",
+    "The value is a sanction for breaking the rule",
+    "The rule is a symbol that replaces the value"
+   ],
+   "key": "The rule is a norm that puts a value into action",
+   "rationale": "A norm turns a shared idea about what is good into a rule.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A shared rule that puts a value into action."
+    }
+   ]
+  },
+  {
+   "stem": "A classmate cuts to the front of the lunch line. Others groan and stare. What are the groans?",
+   "options": [
+    "A core value",
+    "A negative sanction",
+    "Material culture",
+    "A positive sanction"
+   ],
+   "key": "A negative sanction",
+   "rationale": "A groan is a penalty for breaking a norm.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A penalty for breaking a norm, such as a frown or a fine."
+    }
+   ]
+  },
+  {
+   "stem": "A flag hangs at a stadium, on a uniform and at a funeral. People react differently each time. What explains the difference?",
+   "options": [
+    "The meaning comes from people, not from the object",
+    "Symbols work only in one country",
+    "Objects have only one meaning",
+    "The meaning is printed on the cloth by the maker"
+   ],
+   "key": "The meaning comes from people, not from the object",
+   "rationale": "The same object can carry different meanings in different settings.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "The same object can carry different meanings. The meaning comes from people, not from the object."
+    }
+   ]
+  },
+  {
+   "stem": "A school wants students to pick up litter. It has a rule, but nobody knows why the rule exists or notices who follows it. Based on how culture works together, what would help most?",
+   "options": [
+    "Remove the rule and the trash cans",
+    "Keep the rule secret so that new students can discover it alone",
+    "Use a loaded word to describe students",
+    "Explain the value behind the rule and praise people who follow it"
+   ],
+   "key": "Explain the value behind the rule and praise people who follow it",
+   "rationale": "Values explain why a norm exists. Sanctions reinforce it.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "Values explain why a norm exists. Symbols signal it. Sanctions reinforce it."
+    }
+   ]
+  },
+  {
+   "stem": "What is the dominant culture?",
+   "options": [
+    "The culture with the most influence in a society",
+    "The culture that rejects a society’s major values",
+    "The smallest group in a city",
+    "The oldest culture in a region"
+   ],
+   "key": "The culture with the most influence in a society",
+   "rationale": "Its values and norms have the most influence.",
+   "teks": [
+    "3C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "The culture whose values and norms have the most influence in a society."
+    }
+   ]
+  },
+  {
+   "stem": "What does globalization mean?",
+   "options": [
+    "A rule that applies to one town",
+    "A tradition in one place that stays the same for many centuries",
+    "Growing connections among people and cultures around the world",
+    "A rejection of all outside ideas"
+   ],
+   "key": "Growing connections among people and cultures around the world",
+   "rationale": "Globalization is the growing set of worldwide connections.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "The growing connections among people, businesses and cultures around the world."
+    }
+   ]
+  },
+  {
+   "stem": "Which evidence best shows that a skateboarding crew is a subculture?",
+   "options": [
+    "Members share tricks, slang and a rule about taking turns",
+    "Members bought the same brand of shoes at the same store",
+    "Members live in the same state",
+    "Members are about the same height"
+   ],
+   "key": "Members share tricks, slang and a rule about taking turns",
+   "rationale": "Shared practices, norms and jargon are strong evidence. Clothing alone is weak.",
+   "teks": [
+    "3C",
+    "5A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Look for shared practices, norms, jargon and rituals. Clothing alone is weak evidence."
+    }
+   ]
+  },
+  {
+   "stem": "Teens in a gaming group think a late reply is normal. Retirees in a card group think a late reply is rude. What does this comparison show?",
+   "options": [
+    "Retirees have no norms",
+    "Norms can differ by age",
+    "Gaming is a counterculture",
+    "All groups share the same norms"
+   ],
+   "key": "Norms can differ by age",
+   "rationale": "The two groups differ in age and in the norm about replying.",
+   "teks": [
+    "5A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Norms can differ by age, gender, ethnicity, national origin and income."
+    }
+   ]
+  },
+  {
+   "stem": "The back-to-the-land movement grew food and shared property. How did it affect the wider society?",
+   "options": [
+    "Most Americans gave up private property and moved to farms",
+    "Food co-ops and organic food became familiar to many people",
+    "All stores stopped selling clothes",
+    "Cities across the country emptied"
+   ],
+   "key": "Food co-ops and organic food became familiar to many people",
+   "rationale": "Some of its practices spread far beyond the group.",
+   "teks": [
+    "5D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 27,
+     "text": "Some practices spread. Food co-ops and organic food became familiar far beyond these groups."
+    }
+   ]
+  },
+  {
+   "stem": "Tacos from Mexico become a common lunch in Korea, where cooks add local flavors. What does this show?",
+   "options": [
+    "A taboo",
+    "A counterculture",
+    "Cultural diffusion",
+    "Cultural lag"
+   ],
+   "key": "Cultural diffusion",
+   "rationale": "A food practice spread from one culture to another and was changed to fit.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "The spread of ideas, objects or practices from one culture to another."
+    },
+    {
+     "deck": 4,
+     "page": 33,
+     "text": "People change what they borrow so that it fits local tastes and rules."
+    }
+   ]
+  },
+  {
+   "stem": "A city studies fights at a skate park. Which report treats the problem fairly?",
+   "options": [
+    "“One video proves that the whole park is dangerous.”",
+    "“Skaters are violent.”",
+    "“Fights happened on 3 of 90 days, mostly after dark.”",
+    "“Everyone knows skaters cause trouble.”"
+   ],
+   "key": "“Fights happened on 3 of 90 days, mostly after dark.”",
+   "rationale": "An evidence-based pattern uses data and leaves room for exceptions.",
+   "teks": [
+    "5B",
+    "5C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 23,
+     "text": "A claim about how common something is. It uses data and leaves room for exceptions."
+    }
+   ]
+  },
+  {
+   "stem": "A student reads about one family in Brazil that eats dinner at 9 p.m. The student writes, “Brazilians eat at 9 p.m.” How could the student fix the claim?",
+   "options": [
+    "Limit it to one family or study many families",
+    "Write it in stronger words",
+    "Ask a friend to agree",
+    "Add a clear photo of the same family dinner"
+   ],
+   "key": "Limit it to one family or study many families",
+   "rationale": "One family cannot represent a whole country.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "One school or one family cannot represent a whole country."
+    }
+   ]
+  },
+  {
+   "stem": "What is cultural relativism?",
+   "options": [
+    "Agreeing with every practice",
+    "Refusing to study other cultures",
+    "Judging a practice by the standards of your own culture",
+    "Trying to understand a practice within its own culture"
+   ],
+   "key": "Trying to understand a practice within its own culture",
+   "rationale": "Cultural relativism seeks to understand first. It does not require approval.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Trying to understand a practice within its own culture. Understanding does not require approval."
+    }
+   ]
+  },
+  {
+   "stem": "What does “sacred” mean?",
+   "options": [
+    "Owned by the government",
+    "Popular with young people",
+    "Set apart and treated with special respect",
+    "Used every day without any special thought"
+   ],
+   "key": "Set apart and treated with special respect",
+   "rationale": "Sacred things are set apart and respected.",
+   "teks": [
+    "15C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Set apart and treated with special respect."
+    }
+   ]
+  },
+  {
+   "stem": "Every known culture trains its young. One uses schools and another uses lessons beside a parent at work. Which pair of terms fits?",
+   "options": [
+    "Both methods are taboos.",
+    "Schools are the universal. Education is a variation of them.",
+    "Neither method is part of culture.",
+    "Education is the universal. The two methods are variations."
+   ],
+   "key": "Education is the universal. The two methods are variations.",
+   "rationale": "The shared category is the universal. The local forms are variations.",
+   "teks": [
+    "3B",
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 36,
+     "text": "Every culture communicates and trains its young."
+    },
+    {
+     "deck": 4,
+     "page": 36,
+     "text": "A cultural universal names the category"
+    }
+   ]
+  },
+  {
+   "stem": "An exchange student feels stressed because greetings, meal times and jokes no longer make sense. What is the student feeling?",
+   "options": [
+    "Cultural lag",
+    "Culture shock",
+    "A sanction",
+    "Ethnocentrism"
+   ],
+   "key": "Culture shock",
+   "rationale": "Culture shock comes when familiar cues stop working.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 49,
+     "text": "The confusion or stress people feel when the cues they know stop working."
+    }
+   ]
+  },
+  {
+   "stem": "A temple holds a yearly gathering for families who lost someone. Which need does it meet most directly?",
+   "options": [
+    "Cultural diffusion",
+    "Material wealth",
+    "Meaning in hard times",
+    "A national law"
+   ],
+   "key": "Meaning in hard times",
+   "rationale": "The gathering helps people find meaning after a loss.",
+   "teks": [
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Belonging, social support, shared values and meaning in hard times."
+    }
+   ]
+  },
+  {
+   "stem": "A student says every country handles religion the way the United States does. Which fact shows the claim is wrong?",
+   "options": [
+    "People in many countries eat together",
+    "Every culture has music",
+    "Denmark has a national church",
+    "The United States has many faiths"
+   ],
+   "key": "Denmark has a national church",
+   "rationale": "The United States has no official religion, but some countries support one.",
+   "teks": [
+    "15E"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Some countries support an official religion. Denmark has a national church."
+    }
+   ]
+  },
+  {
+   "stem": "A visitor sees students bow to a teacher and is about to laugh. Which step best follows a careful decision?",
+   "options": [
+    "Laugh and explain later",
+    "Tell the students to stop",
+    "Decide that the bow is silly and move on",
+    "Ask what the bow means before reacting"
+   ],
+   "key": "Ask what the bow means before reacting",
+   "rationale": "Gathering information comes before acting. A question opens the way to understanding.",
+   "teks": [
+    "2D",
+    "21B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Ethnocentrism starts with a verdict. Cultural relativism starts with a question."
+    },
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Name the choice. Gather information."
+    }
+   ]
+  },
+  {
+   "stem": "A school ends its candle night to save money. The next year fewer students say they feel part of the school. Which idea best explains the link?",
+   "options": [
+    "Culture is made only of objects",
+    "The parts of culture connect, so changing one can shift others",
+    "A folkway always becomes a law",
+    "Symbols and rituals never affect how people feel about a group"
+   ],
+   "key": "The parts of culture connect, so changing one can shift others",
+   "rationale": "When one part changes, the others may shift.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 49,
+     "text": "Values, norms, symbols, sanctions and language work together. Change one part and the others may shift."
+    }
+   ]
+  }
+ ]
+}

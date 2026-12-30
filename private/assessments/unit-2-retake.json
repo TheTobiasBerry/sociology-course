@@ -1,0 +1,594 @@
+{
+ "Unit 2 retake · The Culture Code": [
+  {
+   "stem": "Which list contains only nonmaterial culture?",
+   "options": [
+    "A song, a drum and a stage",
+    "Buildings, roads and signs",
+    "Beliefs, values and rules",
+    "Phones, shoes and maps"
+   ],
+   "key": "Beliefs, values and rules",
+   "rationale": "Nonmaterial culture is made of ideas you cannot touch.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "Ideas you cannot touch, such as beliefs, values, rules and language."
+    }
+   ]
+  },
+  {
+   "stem": "What is a law?",
+   "options": [
+    "A private opinion about good manners at home",
+    "A written rule that the government enforces",
+    "A symbol that a team shares",
+    "A custom that friends follow"
+   ],
+   "key": "A written rule that the government enforces",
+   "rationale": "A law is written and enforced by the government.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "A written rule that the government enforces."
+    }
+   ]
+  },
+  {
+   "stem": "A ski town has many words for snow. A new resident learns them and starts to see differences they had missed. Which idea fits?",
+   "options": [
+    "Symbols have no real meaning",
+    "Language traps thought",
+    "Language can shape attention",
+    "Laws create language"
+   ],
+   "key": "Language can shape attention",
+   "rationale": "The new words shaped what the resident notices.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "Language can shape attention. It does not trap thought."
+    }
+   ]
+  },
+  {
+   "stem": "Which pair shows a neutral word and then a loaded word for the same action?",
+   "options": [
+    "Large, big",
+    "Ran, jogged",
+    "Asked, demanded",
+    "Replied, answered"
+   ],
+   "key": "Asked, demanded",
+   "rationale": "“Asked” describes. “Demanded” carries a judgment.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "A word that carries a judgment along with its meaning"
+    },
+    {
+     "deck": 4,
+     "page": 6,
+     "text": "A word that describes without judging"
+    }
+   ]
+  },
+  {
+   "stem": "At a formal dinner, a guest talks with a full mouth. People think it is rude but not evil. Which kind of norm did the guest break?",
+   "options": [
+    "A taboo",
+    "A law",
+    "A more",
+    "A folkway"
+   ],
+   "key": "A folkway",
+   "rationale": "Breaking a folkway seems odd or rude, not evil.",
+   "teks": [
+    "3A",
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 10,
+     "text": "An everyday custom. Breaking one seems odd or rude, not evil."
+    }
+   ]
+  },
+  {
+   "stem": "A coach says, “We put safety first.” The team rule is to wear a helmet at every practice. Which part is the value?",
+   "options": [
+    "The practice schedule",
+    "The rule about wearing helmets",
+    "The idea that safety is important",
+    "The helmet"
+   ],
+   "key": "The idea that safety is important",
+   "rationale": "A value is a shared idea about what is good, right or important.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A shared idea about what is good, right or important."
+    }
+   ]
+  },
+  {
+   "stem": "A teacher writes “great teamwork” on a group’s project. What has the group received?",
+   "options": [
+    "A negative sanction",
+    "A cultural universal",
+    "A taboo",
+    "A positive sanction"
+   ],
+   "key": "A positive sanction",
+   "rationale": "Praise rewards people for following a norm.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "A reward for following a norm, such as praise or applause."
+    }
+   ]
+  },
+  {
+   "stem": "A plain wooden spoon hangs framed on a kitchen wall because a grandparent carved it. A guest sees only a spoon. Why do they see it differently?",
+   "options": [
+    "Wooden objects always have only one real meaning",
+    "The guest is breaking a law",
+    "The spoon is no longer an object",
+    "The family shares a meaning that the guest does not"
+   ],
+   "key": "The family shares a meaning that the guest does not",
+   "rationale": "The meaning comes from the people who share it.",
+   "teks": [
+    "3A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 2,
+     "text": "The same object can carry different meanings. The meaning comes from people, not from the object."
+    }
+   ]
+  },
+  {
+   "stem": "A theater wants phones put away. Ushers already thank people who do it, and everyone agrees that respect matters. Latecomers still use phones because they do not know the rule applies. What is missing?",
+   "options": [
+    "A counterculture",
+    "A clear symbol that signals the norm",
+    "A positive sanction",
+    "A core value about showing respect"
+   ],
+   "key": "A clear symbol that signals the norm",
+   "rationale": "The value and the sanction are present. Nothing signals the norm.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 14,
+     "text": "Values explain why a norm exists. Symbols signal it. Sanctions reinforce it."
+    }
+   ]
+  },
+  {
+   "stem": "What is jargon?",
+   "options": [
+    "A penalty for breaking a rule",
+    "Special words that group members share",
+    "A belief that all members are alike",
+    "A repeated action with a shared meaning"
+   ],
+   "key": "Special words that group members share",
+   "rationale": "Jargon is a group’s special vocabulary.",
+   "teks": [
+    "3C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Special words that members of a group share."
+    }
+   ]
+  },
+  {
+   "stem": "What is continuity?",
+   "options": [
+    "Something that stays the same over time",
+    "The spread of goods between countries",
+    "A group that opposes major values",
+    "A sudden shift in technology"
+   ],
+   "key": "Something that stays the same over time",
+   "rationale": "Continuity is what stays while other things change.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "Something that stays the same over time, even while other things change."
+    }
+   ]
+  },
+  {
+   "stem": "Which fact is the weakest evidence that a dance crew is a subculture?",
+   "options": [
+    "They wore matching jackets once",
+    "They have a rule about helping new dancers",
+    "They share a warm-up ritual",
+    "They use terms outsiders do not know"
+   ],
+   "key": "They wore matching jackets once",
+   "rationale": "Clothing alone is weak evidence.",
+   "teks": [
+    "3C",
+    "5A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Look for shared practices, norms, jargon and rituals. Clothing alone is weak evidence."
+    }
+   ]
+  },
+  {
+   "stem": "Two running clubs meet in one city. In one, new immigrants greet with a kiss on the cheek. In the other, most members shake hands. What does this comparison show?",
+   "options": [
+    "Subcultures have no norms",
+    "Norms can differ by national origin",
+    "One of the clubs is a counterculture",
+    "Greetings are written laws"
+   ],
+   "key": "Norms can differ by national origin",
+   "rationale": "The groups differ in national origin and in a greeting norm.",
+   "teks": [
+    "5A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 19,
+     "text": "Norms can differ by age, gender, ethnicity, national origin and income."
+    }
+   ]
+  },
+  {
+   "stem": "What major value did many members of the back-to-the-land movement reject?",
+   "options": [
+    "Growing food",
+    "Sharing with others",
+    "Living near farms",
+    "Consumer culture"
+   ],
+   "key": "Consumer culture",
+   "rationale": "Many members rejected consumer culture and left cities.",
+   "teks": [
+    "5D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 27,
+     "text": "Many members rejected consumer culture. They left cities, grew food and shared property."
+    }
+   ]
+  },
+  {
+   "stem": "A board game invented in Germany becomes popular in the United States, and players add their own house rules. What does this show?",
+   "options": [
+    "A stereotype",
+    "Cultural diffusion",
+    "Cultural lag",
+    "Ethnocentrism"
+   ],
+   "key": "Cultural diffusion",
+   "rationale": "The game spread to another culture, where people changed it.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "The spread of ideas, objects or practices from one culture to another."
+    },
+    {
+     "deck": 4,
+     "page": 33,
+     "text": "People change what they borrow so that it fits local tastes and rules."
+    }
+   ]
+  },
+  {
+   "stem": "Which claim about a fan group could be tested with evidence and leaves room for exceptions?",
+   "options": [
+    "“Real fans never complain.”",
+    "“Every single fan of that team is cruel to visitors.”",
+    "“That group ruins every game.”",
+    "“About 1 in 20 fans reported an insult last season.”"
+   ],
+   "key": "“About 1 in 20 fans reported an insult last season.”",
+   "rationale": "The claim gives a rate and does not blame every member.",
+   "teks": [
+    "5B",
+    "5C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 23,
+     "text": "A claim about how common something is. It uses data and leaves room for exceptions."
+    }
+   ]
+  },
+  {
+   "stem": "A blogger visits one school in Kenya and writes, “Kenyan students wear green.” Which evidence would test the claim best?",
+   "options": [
+    "Observations from many schools across Kenya",
+    "Votes from the blogger’s readers",
+    "A second and longer visit to the same school",
+    "A longer post with more photos"
+   ],
+   "key": "Observations from many schools across Kenya",
+   "rationale": "One school cannot represent a whole country.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 31,
+     "text": "One school or one family cannot represent a whole country."
+    }
+   ]
+  },
+  {
+   "stem": "Which person is being ethnocentric?",
+   "options": [
+    "One who calls another culture’s music “just wrong”",
+    "One who listens to two different versions of a song",
+    "One who asks when a song is played",
+    "One who learns the history of a song"
+   ],
+   "key": "One who calls another culture’s music “just wrong”",
+   "rationale": "Ethnocentrism judges another culture by your own standards.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Judging another culture by the standards of your own."
+    }
+   ]
+  },
+  {
+   "stem": "How do sociologists describe religion?",
+   "options": [
+    "A contest to find the one true belief",
+    "A set of written laws about holy days that every government in the world must pass",
+    "A private hobby with no social effects",
+    "Shared beliefs and practices about sacred things that bring people together"
+   ],
+   "key": "Shared beliefs and practices about sacred things that bring people together",
+   "rationale": "The sociological definition stresses shared beliefs, practices and community.",
+   "teks": [
+    "15C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Shared beliefs and practices about sacred things that bring people into a community."
+    }
+   ]
+  },
+  {
+   "stem": "Every known culture has games. Children in one place race boats and in another play tag. What is the cultural universal?",
+   "options": [
+    "Play",
+    "Boats",
+    "Winning",
+    "Tag"
+   ],
+   "key": "Play",
+   "rationale": "The category is universal. Boats and tag are local forms.",
+   "teks": [
+    "3B",
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 36,
+     "text": "Every culture has games and music. The rules, instruments and songs differ."
+    }
+   ]
+  },
+  {
+   "stem": "A new student is confused because classmates stand when a guest enters. What would a good decoder tell the student?",
+   "options": [
+    "Why the class stands and what to expect next",
+    "That there is no reason for the rule",
+    "That the rule is strange",
+    "That the new student should already know"
+   ],
+   "key": "Why the class stands and what to expect next",
+   "rationale": "A good decoder explains the meaning so a visitor can predict what to do.",
+   "teks": [
+    "2D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 49,
+     "text": "Explains the meaning behind a rule, so a visitor can predict what to do next."
+    }
+   ]
+  },
+  {
+   "stem": "Members of a synagogue greet every newcomer by name and save them a seat. Which need does this meet most directly?",
+   "options": [
+    "A written law",
+    "Political power",
+    "Belonging",
+    "Cultural lag"
+   ],
+   "key": "Belonging",
+   "rationale": "Greeting newcomers helps them feel they belong.",
+   "teks": [
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "Belonging, social support, shared values and meaning in hard times."
+    }
+   ]
+  },
+  {
+   "stem": "Which statement about religion in the United States is accurate?",
+   "options": [
+    "There is one official national church",
+    "Only one faith is allowed",
+    "There is no official national religion",
+    "No one follows a religion"
+   ],
+   "key": "There is no official national religion",
+   "rationale": "The United States has no official national religion. People follow many faiths or none.",
+   "teks": [
+    "15E"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 44,
+     "text": "There is no official national religion. People follow many faiths or none."
+    }
+   ]
+  },
+  {
+   "stem": "A student wants to skip a host family’s long tea ceremony. Which plan best fits a careful decision?",
+   "options": [
+    "Leave quietly in the middle of the ceremony and hope that nobody notices",
+    "Learn what it means, list choices and predict how each will affect the host",
+    "Tell the family that tea is boring",
+    "Copy what a movie character did"
+   ],
+   "key": "Learn what it means, list choices and predict how each will affect the host",
+   "rationale": "The plan gathers information, lists options and predicts consequences.",
+   "teks": [
+    "2D",
+    "21B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 40,
+     "text": "Name the choice. Gather information. List options. Predict consequences. Then act and check the result."
+    }
+   ]
+  },
+  {
+   "stem": "A band stops using its secret handshake. Older members say practice feels less friendly and fewer people stay to help. What does this suggest?",
+   "options": [
+    "Changing one part of culture can shift other parts",
+    "The band has become the dominant culture of the town",
+    "Handshakes are written laws",
+    "Rituals have no link to values"
+   ],
+   "key": "Changing one part of culture can shift other parts",
+   "rationale": "A change in one part of the group’s culture affected the others.",
+   "teks": [
+    "3B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 4,
+     "page": 49,
+     "text": "Values, norms, symbols, sanctions and language work together. Change one part and the others may shift."
+    }
+   ]
+  }
+ ]
+}

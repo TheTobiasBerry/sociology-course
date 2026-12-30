@@ -1,4 +1,4 @@
-"""Build an importable Canvas quiz ZIP and printable pages from a retake JSON file.
+"""Build an importable Canvas quiz ZIP and printable pages from a quiz or retake JSON file.
 
 Usage: python3 tools/build_retake.py private/assessments/unit-1-retake.json
 Output includes answer keys. Never give these files to students.
@@ -28,13 +28,10 @@ def item_xml(title, n, q, points):
         + '<respcondition continue="No"><conditionvar><varequal respident="response1">%s</varequal></conditionvar><setvar action="Set" varname="SCORE">100</setvar></respcondition></resprocessing>' % ids[q["options"].index(q["key"])]
         + '<itemfeedback ident="general_fb"><flow_mat><material><mattext texttype="text/html">%s</mattext></material></flow_mat></itemfeedback></item>' % para(q["rationale"]))
 
-def build(source):
-    source = Path(source)
-    (title, items), = json.loads(source.read_text(encoding="utf-8")).items()
-    points = 100 // len(items)
-    assert points * len(items) == 100
-    quiz, manifest = uid(title, "quiz"), uid(title, "manifest")
-    head = '<?xml version="1.0" encoding="UTF-8"?>\n'
+def quiz_xml(title, items):
+    """Return (id, questions XML, settings XML) for one Canvas quiz."""
+    points = 100 // len(items); assert points * len(items) == 100
+    quiz = uid(title, "quiz"); head = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xsi = 'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"'
     qti = (head + '<questestinterop xmlns="http://www.imsglobal.org/xsd/ims_qtiasiv1p2" %s xsi:schemaLocation="http://www.imsglobal.org/xsd/ims_qtiasiv1p2 http://www.imsglobal.org/xsd/ims_qtiasiv1p2p1.xsd">' % xsi
         + '<assessment ident="%s" title="%s"><qtimetadata>%s</qtimetadata><section ident="root_section">' % (quiz, escape(title), field("cc_maxattempts", 1))
@@ -44,20 +41,37 @@ def build(source):
         + "<shuffle_answers>true</shuffle_answers><scoring_policy>keep_highest</scoring_policy><hide_results>always</hide_results><quiz_type>assignment</quiz_type>"
         + "<points_possible>100</points_possible><show_correct_answers>false</show_correct_answers><allowed_attempts>1</allowed_attempts>"
         + "<one_question_at_a_time>false</one_question_at_a_time><could_be_locked>false</could_be_locked><available>false</available></quiz>")
-    man = (head + '<manifest identifier="%s" xmlns="http://www.imsglobal.org/xsd/imsccv1p1/imscp_v1p1"><metadata><schema>IMS Content</schema><schemaversion>1.1.3</schemaversion></metadata><organizations/><resources>' % manifest
-        + '<resource identifier="{0}" type="imsqti_xmlv1p2"><file href="{0}/{0}.xml"/><dependency identifierref="{0}_m"/></resource>'.format(quiz)
-        + '<resource identifier="{0}_m" type="associatedcontent/imscc_xmlv1p1/learning-application-resource" href="{0}/assessment_meta.xml"><file href="{0}/assessment_meta.xml"/></resource></resources></manifest>'.format(quiz))
-    target = source.with_name(source.stem + "-QTI.zip")
+    return quiz, qti, meta
+
+def quiz_files(banks, target):
+    """Write every quiz in banks to one Canvas-importable ZIP."""
+    manifest = uid(*banks, "manifest"); res = ""; files = []
+    for title, items in banks.items():
+        quiz, qti, meta = quiz_xml(title, items)
+        res += ('<resource identifier="{0}" type="imsqti_xmlv1p2"><file href="{0}/{0}.xml"/><dependency identifierref="{0}_m"/></resource>'
+                '<resource identifier="{0}_m" type="associatedcontent/imscc_xmlv1p1/learning-application-resource" href="{0}/assessment_meta.xml"><file href="{0}/assessment_meta.xml"/></resource>').format(quiz)
+        files += [("%s/%s.xml" % (quiz, quiz), qti), ("%s/assessment_meta.xml" % quiz, meta)]
+    man = ('<?xml version="1.0" encoding="UTF-8"?>\n<manifest identifier="%s" xmlns="http://www.imsglobal.org/xsd/imsccv1p1/imscp_v1p1"><metadata><schema>IMS Content</schema><schemaversion>1.1.3</schemaversion></metadata><organizations/><resources>%s</resources></manifest>' % (manifest, res))
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("imsmanifest.xml", man)
-        z.writestr("%s/%s.xml" % (quiz, quiz), qti)
-        z.writestr("%s/assessment_meta.xml" % quiz, meta)
-    e = html.escape
-    body = "".join('<section><p class="q"><b>%d.</b> %s</p>%s</section>' % (n, e(q["stem"]), "".join("<p class=o>%s. %s</p>" % (l, e(o)) for l, o in zip("ABCD", q["options"]))) for n, q in enumerate(items, 1))
-    rows = "".join("<tr><td>%d<td>%s<td>%s<td>%s<td>%s</tr>" % (n, "ABCD"[q["options"].index(q["key"])], ", ".join(q["teks"]), e(q["rationale"]), "; ".join(dict.fromkeys("Deck %d, page %d" % (t["deck"], t["page"]) for t in q["taught"]))) for n, q in enumerate(items, 1))
-    style = "@page{size:letter;margin:.7in}body{font:12.5pt/1.4 'DejaVu Sans',Verdana,sans-serif;color:#102d35}h1{font-size:20pt;margin:0 0 6pt}section{break-inside:avoid;margin:0 0 15pt}p{margin:0 0 4pt}.o{margin-left:22pt}.key{break-before:page}table{border-collapse:collapse;font-size:9.5pt}td,th{border-bottom:1px solid #aaa;padding:4pt 6pt;text-align:left;vertical-align:top}tr{break-inside:avoid}"
-    page = "<!doctype html><html lang=en><meta charset=utf-8><title>%s</title><style>%s</style><h1>%s</h1><p>Name ______________________________ &nbsp; Period ______</p><p>Choose the best answer to each question. 4 points each.</p><br>%s<div class=key><h1>Teacher key</h1><p>Remove these pages before copying.</p><table><tr><th>#<th>Key<th>TEKS<th>Why<th>Taught on</tr>%s</table></div></html>" % (e(title), style, e(title), body, rows)
-    source.with_name(source.stem + "-print.html").write_text(page, encoding="utf-8")
+        for name, text in [("imsmanifest.xml", man)] + files:
+            z.writestr(zipfile.ZipInfo(name, (2027, 1, 1, 0, 0, 0)), text, zipfile.ZIP_DEFLATED)
+
+def print_html(banks):
+    """Return printable quizzes, then one key per quiz at the end."""
+    e = html.escape; quizzes = keys = ""
+    for title, items in banks.items():
+        points = 100 // len(items)
+        body = "".join('<section><p class="q"><b>%d.</b> %s</p>%s</section>' % (n, e(q["stem"]), "".join("<p class=o>%s. %s</p>" % (l, e(o)) for l, o in zip("ABCD", q["options"]))) for n, q in enumerate(items, 1))
+        rows = "".join("<tr><td>%d<td>%s<td>%s<td>%s<td>%s</tr>" % (n, "ABCD"[q["options"].index(q["key"])], ", ".join(q["teks"]), e(q["rationale"]), "; ".join(dict.fromkeys("Deck %d, page %d" % (t["deck"], t["page"]) for t in q["taught"]))) for n, q in enumerate(items, 1))
+        quizzes += "<div class=quiz><h1>%s</h1><p>Name ______________________________ &nbsp; Period ______</p><p>Choose the best answer to each question. %d points each.</p><br>%s</div>" % (e(title), points, body)
+        keys += "<div class=key><h1>Teacher key · %s</h1><p>Remove these pages before copying.</p><table><tr><th>#<th>Key<th>TEKS<th>Why<th>Taught on</tr>%s</table></div>" % (e(title), rows)
+    style = "@page{size:letter;margin:.7in}body{font:12.5pt/1.4 'DejaVu Sans',Verdana,sans-serif;color:#102d35}h1{font-size:20pt;margin:0 0 6pt}section{break-inside:avoid;margin:0 0 15pt}p{margin:0 0 4pt}.o{margin-left:22pt}.key,.quiz+.quiz{break-before:page}table{border-collapse:collapse;font-size:9.5pt}td,th{border-bottom:1px solid #aaa;padding:4pt 6pt;text-align:left;vertical-align:top}tr{break-inside:avoid}"
+    return "<!doctype html><html lang=en><meta charset=utf-8><title>%s</title><style>%s</style>%s%s</html>" % (e(" / ".join(banks)), style, quizzes, keys)
+
+def build(source):
+    source = Path(source); banks = json.loads(source.read_text(encoding="utf-8"))
+    target = source.with_name(source.stem + "-QTI.zip"); quiz_files(banks, target)
+    source.with_name(source.stem + "-print.html").write_text(print_html(banks), encoding="utf-8")
     return target
 
 if __name__ == "__main__":
