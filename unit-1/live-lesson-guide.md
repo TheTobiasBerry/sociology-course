@@ -27,7 +27,7 @@ TEKS 1A, 2C, 19B
 - **Talk:** Your family moves from a farm to a factory city, or from another country to that city. What do you keep from home? What do you change to fit in? Who decides?
 - **Push back:** Did the city change the newcomers, or did the newcomers change the city?
 - **If it stalls:** What would happen to your week if every phone alarm in town broke?
-- **Student copy:** Drag arrows from FACTORY to HOME, SCHOOL and TRANSPORT. Label one effect on each. Add one custom a newcomer brings.
+- **Student copy:** Drag the 1ST, 2ND and 3RD arrows beside HOME, SCHOOL and TRANSPORT to show who feels the whistle first. No single order is right, so ask for reasons. Type one effect on each, one custom a newcomer might bring and one link they challenged.
 - **On the slide:** Page 6 defines assimilation for TEKS 2C.
 
 ## Day 3 · One student is late. Then 18 are late.
@@ -36,7 +36,7 @@ TEKS 2A, 2B, 19B, 19C
 - **Talk:** Name something people call a personal failure that might be a shared problem.
 - **Push back:** When is it fair to hold the individual responsible anyway?
 - **If it stalls:** Half the team misses practice on the same day. What do you ask first?
-- **Student copy:** Drag five workers to foraging, herding, farming, factory or information. Circle the route that needs a closer look.
+- **Student copy:** Drag five jobs to foraging, pastoral, agrarian, industrial or postindustrial. Drag LOOK CLOSER onto the route that needs a second look. On the last page, drag START HERE to the test they would use first and type why.
 
 ## Day 5 · Who gets counted?
 TEKS 1B, 1C, 19C
