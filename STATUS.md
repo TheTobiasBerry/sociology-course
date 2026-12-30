@@ -26,7 +26,8 @@ All edited decks are new copies in the teacher's Canva account. The three origin
 6. TEKS 20B, standard grammar and punctuation, is not assigned to any day in course/semester.json. Attach it to typed exit responses.
 7. Units 2–5. Build the drag-and-drop slides in private/canva/drag-activities.md. Tag each question and give it a slide reference. Build an exam and a retake for each unit.
 8. Test dragging in one student account and lock the fixed pieces by hand in the student originals.
-9. Decide how a retake score counts, using campus policy.
+9. The teacher chose that a retake replaces the exam score. In Canvas, set the retake not to count toward the final grade, then enter its score over the exam score. Test this in the sandbox before using it with Skyward.
+   The teacher also approved a private repository and adding the retake files. This session cannot change GitHub settings, so the teacher must switch it. Confirm it is private, then remove the retake line from .gitignore and add the files.
 10. Mobile and student view tests, New Quizzes compatibility, grade passback and campus signoff.
 
 ## Standards tagging
