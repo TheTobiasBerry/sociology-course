@@ -14,7 +14,14 @@
         "3A",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 2,
+          "text": "A shared expectation for how to act."
+        }
+      ]
     },
     {
       "stem": "What does urbanization describe?",
@@ -30,7 +37,14 @@
         "2C",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "A growing share of people live in towns and cities."
+        }
+      ]
     },
     {
       "stem": "What does the sociological imagination connect?",
@@ -46,7 +60,14 @@
         "1A",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 10,
+          "text": "linking personal experience to wider social conditions"
+        }
+      ]
     },
     {
       "stem": "Which study focuses most directly on a social pattern?",
@@ -62,7 +83,14 @@
         "19B",
         "1A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 2,
+          "text": "It compares choices across groups of people."
+        }
+      ]
     },
     {
       "stem": "A community earns most of its living moving herds to seasonal pasture. Which description fits?",
@@ -77,7 +105,14 @@
       "teks": [
         "2A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 10,
+          "text": "Raise animals and move herds to pasture."
+        }
+      ]
     },
     {
       "stem": "A town replaces home weaving with mills. Which change shows an effect on another institution?",
@@ -93,7 +128,14 @@
         "2C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "When one institution changes, others adjust."
+        }
+      ]
     },
     {
       "stem": "Students lower their voices in the library without seeing a sign. What best explains their coordination?",
@@ -109,7 +151,14 @@
         "3A",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 2,
+          "text": "We follow an informal norm even when no sign or written rule tells us to."
+        }
+      ]
     },
     {
       "stem": "A student wonders whether a missed shift reflects a wider issue. Which step uses sociological imagination?",
@@ -125,7 +174,14 @@
         "1A",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 10,
+          "text": "check whether the same thing is happening to many people after the same change"
+        }
+      ]
     },
     {
       "stem": "Late arrivals rise from 5 to 15 among 50 riders on a changed route and stay at 5 among 50 on another. Which conclusion is strongest?",
@@ -141,7 +197,14 @@
         "19C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "The schedule is a possible factor, not proof yet."
+        }
+      ]
     },
     {
       "stem": "A claim says factory schedules changed household routines. Which evidence best tests it?",
@@ -157,7 +220,14 @@
         "2C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "Then compare with a similar place where nothing changed."
+        }
+      ]
     }
   ],
   "Check 2 · Theorists": [
@@ -175,7 +245,14 @@
         "1B",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Social integration: the bonds that link people to a group."
+        }
+      ]
     },
     {
       "stem": "Who promoted positivism as an approach to society?",
@@ -190,7 +267,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
+        }
+      ]
     },
     {
       "stem": "In Marx’s account, who are the proletariat?",
@@ -206,7 +290,14 @@
         "1B",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "The proletariat sell their labor for wages."
+        }
+      ]
     },
     {
       "stem": "A researcher compares a city’s promise of equality with whom its clubs actually admit. Whose approach is most directly illustrated?",
@@ -221,7 +312,14 @@
       "teks": [
         "1C"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Compared a society’s stated ideals with what people actually experience."
+        }
+      ]
     },
     {
       "stem": "A shipping strike stalls stores and restaurants. Which model emphasizes their dependence on specialized parts?",
@@ -236,7 +334,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "The organism analogy: institutions are specialized parts, like organs in a body."
+        }
+      ]
     },
     {
       "stem": "Which inquiry most closely follows Du Bois’s neighborhood research?",
@@ -251,7 +356,14 @@
       "teks": [
         "1C"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 14,
+          "text": "He combined maps, local records and interviews to investigate racial barriers."
+        }
+      ]
     },
     {
       "stem": "A club replaces personal invitations with ranked application scores. Which process does this illustrate?",
@@ -266,7 +378,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Rationalization: scores, rules and set steps replace personal choice."
+        }
+      ]
     },
     {
       "stem": "Owners increase dividends while refusing wage increases. Which question best follows Marx?",
@@ -281,7 +400,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "Marx asked: who controls the gains?"
+        }
+      ]
     },
     {
       "stem": "Two groups both average 12 minutes of travel. One has times of 12, 12, 12 and the other 4, 4, 28. What is lost by reporting only means?",
@@ -296,7 +422,14 @@
       "teks": [
         "19C"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 14,
+          "text": "Two groups can share a mean and have very different ranges."
+        }
+      ]
     },
     {
       "stem": "A team adds a bonding dinner and a formal ranking system. Which evidence best separates the purposes of the two changes?",
@@ -312,7 +445,19 @@
         "1B",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Integration: do people feel they belong?"
+        },
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Rationalization: do different judges reach the same score?"
+        }
+      ]
     }
   ],
   "Check 3 · Perspectives and methods": [
@@ -330,7 +475,14 @@
         "15A",
         "20A"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "Symbolic interactionism studies the shared meanings people build in everyday interactions."
+        }
+      ]
     },
     {
       "stem": "What is a manifest function?",
@@ -346,7 +498,14 @@
         "15A",
         "20A"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 6,
+          "text": "An intended consequence."
+        }
+      ]
     },
     {
       "stem": "Which condition makes a survey anonymous to the researcher?",
@@ -362,7 +521,14 @@
         "16A",
         "20A"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
+        }
+      ]
     },
     {
       "stem": "A dance brings new students into friendship groups. Which question best fits functionalism?",
@@ -377,7 +543,19 @@
       "teks": [
         "15A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "asks how each part helps the whole stay stable and connected"
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "How does this strengthen ties or keep the school running?"
+        }
+      ]
     },
     {
       "stem": "Two clubs compete for one practice room. Which evidence best serves a conflict theorist?",
@@ -393,7 +571,19 @@
         "15A",
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "Conflict theory examines unequal power and resources."
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "Who controls the money, the space or the schedule?"
+        }
+      ]
     },
     {
       "stem": "Which method best measures how many riders actually use the rear door?",
@@ -408,7 +598,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Watches and counts what people actually do."
+        }
+      ]
     },
     {
       "stem": "A coach wants to learn why players avoid optional practice. Which method best allows follow-up questions?",
@@ -423,7 +620,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Explores a person’s reasons and allows follow-up questions."
+        }
+      ]
     },
     {
       "stem": "Which procedure best protects voluntary participation?",
@@ -439,7 +643,14 @@
         "16A",
         "21B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Offer an equal alternative so saying no costs nothing."
+        }
+      ]
     },
     {
       "stem": "A club polls only members using “Do you support our excellent program?” Which change addresses both main problems?",
@@ -455,7 +666,19 @@
         "19B",
         "19C"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Everyone on the full list has a chance to be picked."
+        },
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "The question does not hint at an answer."
+        }
+      ]
     },
     {
       "stem": "Volunteers who attend tutoring earn higher grades. Why is a causal claim premature?",
@@ -470,7 +693,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 12,
+          "text": "A third factor may drive both. Rule it out before you make a causal claim."
+        }
+      ]
     }
   ],
   "Unit 1 exam · The Social Lab": [
@@ -488,7 +718,14 @@
         "2C",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "Work shifts from making goods by hand to making them with machines in factories."
+        }
+      ]
     },
     {
       "stem": "What is a social institution?",
@@ -504,7 +741,14 @@
         "20A",
         "2C"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "A lasting set of roles and practices that organizes social life, such as family, school or the economy."
+        }
+      ]
     },
     {
       "stem": "A region relies mainly on software services and information work. Which type best fits?",
@@ -519,7 +763,14 @@
       "teks": [
         "2A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 10,
+          "text": "Provide services and work with information."
+        }
+      ]
     },
     {
       "stem": "A worker loses a job after an industry relocates. Which finding best supports a structural explanation?",
@@ -535,7 +786,14 @@
         "2C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "When many people face the same change at once, look for a structural cause"
+        }
+      ]
     },
     {
       "stem": "A new port opens and rents rise. Which evidence most weakens the claim that the port started the increase?",
@@ -550,7 +808,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "If the trend began before the change, the change did not start it."
+        }
+      ]
     },
     {
       "stem": "A school reports twice as many late students after enrollment doubles. What should be compared before claiming lateness became more common?",
@@ -566,7 +831,14 @@
         "19C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "compare the rate: the percentage, or the number per 100 people"
+        }
+      ]
     },
     {
       "stem": "Which term did Marx use for owners of productive capital?",
@@ -582,7 +854,14 @@
         "1B",
         "20A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "The bourgeoisie own productive capital, such as factories."
+        }
+      ]
     },
     {
       "stem": "Which thinker used an organism analogy to describe society?",
@@ -597,7 +876,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "The organism analogy: institutions are specialized parts, like organs in a body."
+        }
+      ]
     },
     {
       "stem": "A town wants a study grounded in observation. Which proposal best reflects Comte’s positivism?",
@@ -613,7 +899,14 @@
         "1B",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
+        }
+      ]
     },
     {
       "stem": "A researcher studies how a memorial ceremony builds bonds among strangers. Which concept leads the inquiry?",
@@ -628,7 +921,19 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Social integration: the bonds that link people to a group."
+        },
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Shared rituals can make strangers feel they belong."
+        }
+      ]
     },
     {
       "stem": "A city replaces personal favors with written permit rules and a chain of offices. Which theorist most directly explains this shift?",
@@ -643,7 +948,14 @@
       "teks": [
         "1B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Bureaucracy: formal roles, written rules and a chain of offices."
+        }
+      ]
     },
     {
       "stem": "A city invites everyone to meetings held only during work hours. Which comparison best follows Martineau?",
@@ -658,7 +970,14 @@
       "teks": [
         "1C"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Compared a society’s stated ideals with what people actually experience."
+        }
+      ]
     },
     {
       "stem": "A researcher maps unequal access to loans by race. Which next step best extends the inquiry in the tradition of Du Bois?",
@@ -674,7 +993,14 @@
         "1C",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 14,
+          "text": "He combined maps, local records and interviews to investigate racial barriers."
+        }
+      ]
     },
     {
       "stem": "A bakery dispute concerns pay, but a flour shortage also stops nearby restaurants. Which pairing best explains both observations?",
@@ -690,7 +1016,19 @@
         "1B",
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "A fight over pay, profit or control points to Marx."
+        },
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "A breakdown that spreads points to Spencer."
+        }
+      ]
     },
     {
       "stem": "Which method deliberately changes a condition and compares outcomes?",
@@ -706,7 +1044,14 @@
         "20A",
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Changes one condition on purpose and compares the outcomes."
+        }
+      ]
     },
     {
       "stem": "What is a latent function?",
@@ -722,7 +1067,14 @@
         "15A",
         "20A"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 6,
+          "text": "An unintended consequence."
+        }
+      ]
     },
     {
       "stem": "A school breakfast program unexpectedly creates friendships across grades. Which lens asks how this helps school stability?",
@@ -737,7 +1089,19 @@
       "teks": [
         "15A"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "asks how each part helps the whole stay stable and connected"
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "How does this strengthen ties or keep the school running?"
+        }
+      ]
     },
     {
       "stem": "Fans learn that three taps signal respect. Which question uses symbolic interactionism?",
@@ -753,7 +1117,19 @@
         "15A",
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "Symbolic interactionism studies the shared meanings people build in everyday interactions."
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "What does this sign mean here, and how did people learn it?"
+        }
+      ]
     },
     {
       "stem": "Which sample best estimates preferences across a district?",
@@ -769,7 +1145,14 @@
         "19B",
         "19C"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Everyone on the full list has a chance to be picked."
+        }
+      ]
     },
     {
       "stem": "Students want comparable answers from hundreds of riders about preferred routes. Which method best fits?",
@@ -784,7 +1167,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Asks many people the same standardized questions, so answers can be compared."
+        }
+      ]
     },
     {
       "stem": "A research team keeps a secure code linking responses to names. Which description is accurate?",
@@ -800,7 +1190,14 @@
         "16A",
         "20A"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "The team can still link answers to names, often through a code, but keeps the link protected."
+        }
+      ]
     },
     {
       "stem": "A study asks volunteers to choose between two imaginary schedules. What belongs in informed consent?",
@@ -816,7 +1213,14 @@
         "16A",
         "21B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Explain the tasks, the risks and the right to stop."
+        }
+      ]
     },
     {
       "stem": "A hallway study needs opinions about crowding without collecting identities. Which plan best fits?",
@@ -832,7 +1236,14 @@
         "16A",
         "21B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
+        }
+      ]
     },
     {
       "stem": "Two classes try different music while studying. One meets at dawn and one at noon. What most improves the test of music’s effect?",
@@ -847,7 +1258,14 @@
       "teks": [
         "19B"
       ],
-      "teks_fit": "direct"
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Chance decides who gets which condition. Keep everything else the same, such as time, place and age."
+        }
+      ]
     },
     {
       "stem": "A committee says a new club fund benefits everyone equally. Four voting clubs get 80% of the money. What would best test whether decision power explains the result?",
@@ -863,7 +1281,14 @@
         "15A",
         "19B"
       ],
-      "teks_fit": "supporting"
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 8,
+          "text": "Compare groups with similar needs, some with a vote and some without."
+        }
+      ]
     }
   ]
 }

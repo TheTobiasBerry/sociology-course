@@ -28,7 +28,7 @@ TEKS 1A, 2C, 19B
 - **Push back:** Did the city change the newcomers, or did the newcomers change the city?
 - **If it stalls:** What would happen to your week if every phone alarm in town broke?
 - **Student copy:** Drag arrows from FACTORY to HOME, SCHOOL and TRANSPORT. Label one effect on each. Add one custom a newcomer brings.
-- **New here:** The immigrant assimilation part of TEKS 2C is not taught in the current slides. This question adds it.
+- **On the slide:** Page 6 defines assimilation for TEKS 2C.
 
 ## Day 3 · One student is late. Then 18 are late.
 TEKS 2A, 2B, 19B, 19C
@@ -93,7 +93,7 @@ TEKS 19B, 19C
 - **Push back:** Is a small careful poll better than a huge sloppy one?
 - **If it stalls:** Ask the gym at 6 a.m. whether people like exercise. What happens?
 - **Student copy:** Fix a loaded question. Drag each source to QUANTITATIVE or QUALITATIVE.
-- **New here:** The district overview lists quantitative data, qualitative data and empirical study. The slides do not use those words yet.
+- **New here:** The district overview lists quantitative data, qualitative data and empirical study. These words are in the teacher notes only and are not tested.
 
 ## Day 13 · Would you approve this study?
 TEKS 16A, 21B
