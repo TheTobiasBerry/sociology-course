@@ -1,0 +1,590 @@
+{
+  "Unit 1 retake · The Social Lab": [
+    {
+      "stem": "What does industrialization describe?",
+      "options": [
+        "A shift from hand production to factory machines",
+        "A shift from city living to farm living",
+        "A shift from written rules to personal favors",
+        "A shift from paid work to volunteer work"
+      ],
+      "key": "A shift from hand production to factory machines",
+      "rationale": "Industrialization changes how goods are made.",
+      "teks": [
+        "2C",
+        "20A"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "Work shifts from making goods by hand to making them with machines in factories."
+        }
+      ]
+    },
+    {
+      "stem": "Which example is best described as a social institution?",
+      "options": [
+        "A crowd waiting for a delayed train",
+        "A student’s habit of studying at night",
+        "The system of public education",
+        "A new gym built beside a school"
+      ],
+      "key": "The system of public education",
+      "rationale": "Education is an enduring arrangement of roles and practices. A building or a crowd is not.",
+      "teks": [
+        "20A",
+        "2C"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 6,
+          "text": "A lasting set of roles and practices that organizes social life, such as family, school or the economy."
+        }
+      ]
+    },
+    {
+      "stem": "Most families in a region plow and plant the same fields each year. Which type of society best fits?",
+      "options": [
+        "Pastoral",
+        "Agrarian",
+        "Industrial",
+        "Postindustrial"
+      ],
+      "key": "Agrarian",
+      "rationale": "Settled farming is the main livelihood.",
+      "teks": [
+        "2A"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 10,
+          "text": "Plow the land and plant crops."
+        }
+      ]
+    },
+    {
+      "stem": "A cashier’s hours are cut after a store chain moves sales online. Which finding best supports a structural explanation?",
+      "options": [
+        "The cashier often forgets to check the schedule.",
+        "A coworker prefers to work weekends.",
+        "The manager writes the cashier a kind review.",
+        "Hours fall at the chain’s stores across the whole region."
+      ],
+      "key": "Hours fall at the chain’s stores across the whole region.",
+      "rationale": "A shared change across many stores links one loss to a wider shift.",
+      "teks": [
+        "2C",
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "When many people face the same change at once, look for a structural cause"
+        }
+      ]
+    },
+    {
+      "stem": "A city opens a skate park and thefts fall. Which evidence most weakens the claim that the park caused the drop?",
+      "options": [
+        "More teens used the park during its second month.",
+        "Thefts were already falling before the park opened.",
+        "Police received fewer theft reports after it opened.",
+        "Nearby shops stayed open later after it opened."
+      ],
+      "key": "Thefts were already falling before the park opened.",
+      "rationale": "A trend that began earlier challenges the park as the starting point.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "If the trend began before the change, the change did not start it."
+        }
+      ]
+    },
+    {
+      "stem": "A league reports three times as many injuries after its number of players triples. What should be compared before claiming the game became more dangerous?",
+      "options": [
+        "The most serious injury in each season",
+        "The number of coaches in each season",
+        "The injuries per 100 players in each season",
+        "The length of the longest game in each season"
+      ],
+      "key": "The injuries per 100 players in each season",
+      "rationale": "More players can raise the count even when the rate stays the same.",
+      "teks": [
+        "19C",
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 1,
+          "page": 12,
+          "text": "compare the rate: the percentage, or the number per 100 people"
+        }
+      ]
+    },
+    {
+      "stem": "Which term did Marx use for people who sell their labor for wages?",
+      "options": [
+        "Proletariat",
+        "Bourgeoisie",
+        "Bureaucracy",
+        "Institution"
+      ],
+      "key": "Proletariat",
+      "rationale": "The proletariat depend on wages because they do not own productive capital.",
+      "teks": [
+        "1B",
+        "20A"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "The proletariat sell their labor for wages."
+        }
+      ]
+    },
+    {
+      "stem": "Which thinker studied how social integration bonds people to a group?",
+      "options": [
+        "Karl Marx",
+        "Herbert Spencer",
+        "Auguste Comte",
+        "Émile Durkheim"
+      ],
+      "key": "Émile Durkheim",
+      "rationale": "Durkheim studied the bonds linking people to groups.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Social integration: the bonds that link people to a group."
+        }
+      ]
+    },
+    {
+      "stem": "A principal wants a positivist study of hallway crowding. Which plan best reflects Comte’s approach?",
+      "options": [
+        "Ask one hall monitor for a general impression.",
+        "Repeat a popular saying about teenagers.",
+        "Count students at set points using the same steps each day.",
+        "Assume the busiest day represents every day."
+      ],
+      "key": "Count students at set points using the same steps each day.",
+      "rationale": "Consistent observation allows patterns to be checked.",
+      "teks": [
+        "1B",
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
+        }
+      ]
+    },
+    {
+      "stem": "New residents who join a weekly block dinner say they feel part of the neighborhood. Which concept leads an inquiry into this change?",
+      "options": [
+        "Durkheim’s integration",
+        "Marx’s class conflict",
+        "Weber’s bureaucracy",
+        "Comte’s positivism"
+      ],
+      "key": "Durkheim’s integration",
+      "rationale": "The change concerns attachment to a group.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Social integration: the bonds that link people to a group."
+        },
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Shared rituals can make strangers feel they belong."
+        }
+      ]
+    },
+    {
+      "stem": "A hospital once promoted staff through friendships. It now uses job descriptions, written steps and formal reviews. Which theorist most directly explains the shift?",
+      "options": [
+        "Harriet Martineau",
+        "Max Weber",
+        "W. E. B. Du Bois",
+        "Herbert Spencer"
+      ],
+      "key": "Max Weber",
+      "rationale": "Formal roles and calculated procedures reflect rationalization.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 10,
+          "text": "Bureaucracy: formal roles, written rules and a chain of offices."
+        }
+      ]
+    },
+    {
+      "stem": "A library says it serves everyone but requires proof of a home address for a card. Which comparison best follows Martineau?",
+      "options": [
+        "The number of books and the number of shelves",
+        "The cost of printing and the cost of heating",
+        "The age of the building and the age of the staff",
+        "The promise of service and who can actually get a card"
+      ],
+      "key": "The promise of service and who can actually get a card",
+      "rationale": "The comparison tests a stated ideal against lived access.",
+      "teks": [
+        "1C"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 2,
+          "text": "Compared a society’s stated ideals with what people actually experience."
+        }
+      ]
+    },
+    {
+      "stem": "A researcher maps unequal asthma rates by race and neighborhood. Which next step best extends the inquiry in the tradition of Du Bois?",
+      "options": [
+        "Use the citywide rate to predict each resident’s health.",
+        "Combine housing inspection records with interviews across neighborhoods.",
+        "Replace the map with one doctor’s opinion.",
+        "Assume personal habits explain every difference."
+      ],
+      "key": "Combine housing inspection records with interviews across neighborhoods.",
+      "rationale": "Several local sources help examine the conditions behind the mapped pattern.",
+      "teks": [
+        "1C",
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 14,
+          "text": "He combined maps, local records and interviews to investigate racial barriers."
+        }
+      ]
+    },
+    {
+      "stem": "Warehouse workers strike over overtime pay. Separately, a closed bridge leaves stores in three towns without stock. Which pairing best explains both events?",
+      "options": [
+        "Durkheim for the strike and Weber for the empty shelves",
+        "Spencer for the strike and Marx for the empty shelves",
+        "Marx for the strike and Spencer for the empty shelves",
+        "Comte for the strike and Martineau for the empty shelves"
+      ],
+      "key": "Marx for the strike and Spencer for the empty shelves",
+      "rationale": "The strike shows competing interests. The empty shelves show parts that depend on each other.",
+      "teks": [
+        "1B",
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "A fight over pay, profit or control points to Marx."
+        },
+        {
+          "deck": 2,
+          "page": 6,
+          "text": "A breakdown that spreads points to Spencer."
+        }
+      ]
+    },
+    {
+      "stem": "Which method asks many people the same set of standardized questions?",
+      "options": [
+        "Survey",
+        "Experiment",
+        "Naturalistic observation",
+        "Open conversation"
+      ],
+      "key": "Survey",
+      "rationale": "Identical questions make responses comparable.",
+      "teks": [
+        "20A",
+        "19B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Asks many people the same standardized questions, so answers can be compared."
+        }
+      ]
+    },
+    {
+      "stem": "What is a dysfunction?",
+      "options": [
+        "An intended result of a practice",
+        "A promise to protect a person’s identity",
+        "A shared meaning for a gesture",
+        "A consequence that disrupts a social system"
+      ],
+      "key": "A consequence that disrupts a social system",
+      "rationale": "Dysfunctions interfere with how a system works.",
+      "teks": [
+        "15A",
+        "20A"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 6,
+          "text": "A consequence that disrupts the system."
+        }
+      ]
+    },
+    {
+      "stem": "A school starts a daily homeroom. Which lens asks how the routine helps the school run smoothly and hold together?",
+      "options": [
+        "Conflict theory",
+        "Functionalism",
+        "Symbolic interactionism",
+        "Class struggle"
+      ],
+      "key": "Functionalism",
+      "rationale": "Functionalism asks how a part supports the stability of the whole.",
+      "teks": [
+        "15A"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "asks how each part helps the whole stay stable and connected"
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "How does this strengthen ties or keep the school running?"
+        }
+      ]
+    },
+    {
+      "stem": "At one school, sitting on the front steps signals that a student is a senior. Which question uses symbolic interactionism?",
+      "options": [
+        "Who paid to repair the steps?",
+        "How many students can the steps hold?",
+        "How did students come to read the steps as a senior spot?",
+        "Which grade receives the largest activity budget?"
+      ],
+      "key": "How did students come to read the steps as a senior spot?",
+      "rationale": "The question asks how people build a shared meaning.",
+      "teks": [
+        "15A",
+        "19B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "Symbolic interactionism studies the shared meanings people build in everyday interactions."
+        },
+        {
+          "deck": 3,
+          "page": 2,
+          "text": "What does this sign mean here, and how did people learn it?"
+        }
+      ]
+    },
+    {
+      "stem": "A city wants to estimate how its high school students view a curfew. Which sample fits best?",
+      "options": [
+        "Students who skate at the park closest to downtown",
+        "Teenagers who follow the mayor’s social media account",
+        "Members of the largest high school’s student council",
+        "Random names from every high school’s full roster"
+      ],
+      "key": "Random names from every high school’s full roster",
+      "rationale": "Full rosters give students across the city a chance of selection.",
+      "teks": [
+        "19B",
+        "19C"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Everyone on the full list has a chance to be picked."
+        }
+      ]
+    },
+    {
+      "stem": "A district wants to compare how 800 families rate three possible start times. Which method best fits?",
+      "options": [
+        "A short survey with the same choices for all",
+        "A two-hour interview with one family",
+        "A tally of cars in one school parking lot",
+        "A review of one student’s daily planner"
+      ],
+      "key": "A short survey with the same choices for all",
+      "rationale": "The same choices allow comparison across a large group.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Asks many people the same standardized questions, so answers can be compared."
+        }
+      ]
+    },
+    {
+      "stem": "An online survey records no names, accounts or codes. Even the research team cannot trace an answer to a person. Which term fits?",
+      "options": [
+        "Confidential",
+        "Anonymous",
+        "Coerced",
+        "Representative"
+      ],
+      "key": "Anonymous",
+      "rationale": "Anonymous answers cannot be linked to a person by anyone, including researchers.",
+      "teks": [
+        "16A",
+        "20A"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
+        }
+      ]
+    },
+    {
+      "stem": "A study asks volunteers to try a new homework app for a week. What should they learn before agreeing?",
+      "options": [
+        "Which friends have already joined",
+        "Which result the researcher hopes to find",
+        "What they will do, what the risks are and how to stop",
+        "Why leaving early would disappoint the team"
+      ],
+      "key": "What they will do, what the risks are and how to stop",
+      "rationale": "Informed consent requires clear information and a real way to say no.",
+      "teks": [
+        "16A",
+        "21B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Explain the tasks, the risks and the right to stop."
+        }
+      ]
+    },
+    {
+      "stem": "A team wants opinions about cafeteria noise and must not be able to identify anyone. Which plan best fits?",
+      "options": [
+        "Record a group interview and store the video safely.",
+        "Email a form that saves each student’s address.",
+        "Give each student a numbered form matched to a class list.",
+        "Offer optional checkbox slips with no names and one shared drop box."
+      ],
+      "key": "Offer optional checkbox slips with no names and one shared drop box.",
+      "rationale": "Unlinked slips leave no path from an answer to a person.",
+      "teks": [
+        "16A",
+        "21B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 14,
+          "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
+        }
+      ]
+    },
+    {
+      "stem": "One group of seniors tries a phone-free study plan. A group of freshmen studies as usual. What most improves the test of the plan’s effect?",
+      "options": [
+        "Randomly assign students from both grades to each plan.",
+        "Add more seniors to the phone-free group.",
+        "Ask the freshmen to guess which plan works.",
+        "Run the same comparison for another month."
+      ],
+      "key": "Randomly assign students from both grades to each plan.",
+      "rationale": "Grade level is mixed with the study plan in the original comparison.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "direct",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 10,
+          "text": "Chance decides who gets which condition. Keep everything else the same, such as time, place and age."
+        }
+      ]
+    },
+    {
+      "stem": "A district says tutoring slots go to the schools with the greatest need. Schools tied to a board member get twice as many slots. What would best test whether influence explains the gap?",
+      "options": [
+        "Ask students across the district whether they enjoy tutoring.",
+        "Compare slots at similar-need schools with and without a board tie.",
+        "Count the tutoring posters hanging at each of the schools.",
+        "Measure the total number of slots across the whole district."
+      ],
+      "key": "Compare slots at similar-need schools with and without a board tie.",
+      "rationale": "Matching schools on need helps separate influence from need.",
+      "teks": [
+        "15A",
+        "19B"
+      ],
+      "teks_fit": "supporting",
+      "taught": [
+        {
+          "deck": 3,
+          "page": 8,
+          "text": "Compare groups with similar needs, some with a vote and some without."
+        }
+      ]
+    }
+  ]
+}

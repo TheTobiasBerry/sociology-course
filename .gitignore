@@ -3,5 +3,3 @@ __pycache__/
 .DS_Store
 *Passphrase*.txt
 *.gpg
-# Retake tests and keys stay out of Git while the repository is public.
-private/assessments/*retake*

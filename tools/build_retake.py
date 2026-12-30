@@ -1,7 +1,7 @@
 """Build an importable Canvas quiz ZIP and printable pages from a retake JSON file.
 
 Usage: python3 tools/build_retake.py private/assessments/unit-1-retake.json
-Retake files contain keys and stay out of Git while the repository is public.
+Output includes answer keys. Never give these files to students.
 Standard library only.
 """
 import hashlib, html, json, sys, zipfile

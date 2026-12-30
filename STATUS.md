@@ -11,7 +11,7 @@
 | Unit 1 teacher decks 1–3, taught ideas added for every test question | Yes | Yes, saved text read back and matched to 80 questions | Not presented in class | No |
 | Five drag-and-drop slides, days 3, 9, 10, 13 and 14 | Yes | Slides reviewed as images | Dragging not tested | No |
 | Student copies of those five slides, no keys or notes | Yes | Notes confirmed empty | Student account not tested | No |
-| Unit 1 retake, 25 questions, Canvas quiz ZIP and printable PDF. Kept outside this public repository | Yes | Keys, format, TEKS and slide coverage checked | Not imported | No |
+| Unit 1 retake, 25 questions, Canvas quiz ZIP and printable PDF in private/assessments | Yes | Keys, format, TEKS and slide coverage checked | Not imported | No |
 | Unit 1 live lesson guide, 12 lessons | Yes | TEKS codes checked | Not applicable | No |
 
 All edited decks are new copies in the teacher's Canva account. The three original decks are unchanged. Edit links stay out of this repository.
@@ -27,7 +27,7 @@ All edited decks are new copies in the teacher's Canva account. The three origin
 7. Units 2–5. Build the drag-and-drop slides in private/canva/drag-activities.md. Tag each question and give it a slide reference. Build an exam and a retake for each unit.
 8. Test dragging in one student account and lock the fixed pieces by hand in the student originals.
 9. The teacher chose that a retake replaces the exam score. In Canvas, set the retake not to count toward the final grade, then enter its score over the exam score. Test this in the sandbox before using it with Skyward.
-   The teacher also approved a private repository and adding the retake files. This session cannot change GitHub settings, so the teacher must switch it. Confirm it is private, then remove the retake line from .gitignore and add the files.
+   The teacher approved adding the retake files on December 30. GitHub still reported the repository as public at that time. The teacher wants it private and must change that in GitHub settings.
 10. Mobile and student view tests, New Quizzes compatibility, grade passback and campus signoff.
 
 ## Standards tagging
