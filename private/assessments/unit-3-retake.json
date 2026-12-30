@@ -1,0 +1,611 @@
+{
+ "Unit 3 retake · Becoming You": [
+  {
+   "stem": "What does it mean to say that socialization is shaped by culture?",
+   "options": [
+    "People stop learning norms once they reach adulthood",
+    "What people learn depends on where and when they live",
+    "People are born already knowing the rules of their culture",
+    "What people learn is the same in every place and time"
+   ],
+   "key": "What people learn depends on where and when they live",
+   "rationale": "Culture sets the lesson. A different place or time teaches different things.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "What people learn depends on where and when they live."
+    }
+   ]
+  },
+  {
+   "stem": "Which is a total institution?",
+   "options": [
+    "A club that meets twice a month",
+    "A bakery that opens early each morning",
+    "A high school that ends at four o’clock",
+    "A boot camp that controls nearly the whole day"
+   ],
+   "key": "A boot camp that controls nearly the whole day",
+   "rationale": "A total institution is cut off from outside life and controls nearly the whole day.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "A place cut off from outside life that controls nearly the whole day, such as boot camp or prison."
+    }
+   ]
+  },
+  {
+   "stem": "Which situation shows socializing but not socialization?",
+   "options": [
+    "A child learns to say “excuse me” from an aunt",
+    "A new player learns where the team lines up",
+    "Two friends laugh together over an ice cream",
+    "A visitor learns which side of the hall to walk on"
+   ],
+   "key": "Two friends laugh together over an ice cream",
+   "rationale": "Socializing is spending time with people. The others all show someone learning a rule.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "Socialization is learning the rules of social life. Socializing is spending time with people."
+    }
+   ]
+  },
+  {
+   "stem": "A two-year-old puts on her mother’s shoes and copies the way she says “hello” on the phone. Which stage does this show?",
+   "options": [
+    "Resocialization",
+    "Playing one role",
+    "Imitation",
+    "Games with many roles"
+   ],
+   "key": "Imitation",
+   "rationale": "Copying comes first. Children imitate before they play roles.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "Children imitate. Then they play one role. Then they play games with many roles."
+    }
+   ]
+  },
+  {
+   "stem": "A player wants to throw her racket after a bad call. She shouts before she thinks. Which part of the self acted?",
+   "options": [
+    "The generalized other",
+    "The “I”",
+    "The “me”",
+    "The hidden curriculum"
+   ],
+   "key": "The “I”",
+   "rationale": "The “I” is the part of the self that acts on impulse.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "The part of the self that acts on impulse."
+    }
+   ]
+  },
+  {
+   "stem": "A girl lives with one parent and one brother. A classmate says that is “not a real family.” What would a sociologist say?",
+   "options": [
+    "A home needs grandparents to count as a family",
+    "Only a family with two parents can teach norms",
+    "A home must have a shared weekly dinner to count as a family",
+    "Single-parent families are common and can care for children"
+   ],
+   "key": "Single-parent families are common and can care for children",
+   "rationale": "There are many family patterns. Sociologists ask what the family provides.",
+   "teks": [
+    "13A",
+    "6B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 18,
+     "text": "Single-parent, blended, foster and adoptive families are also common."
+    },
+    {
+     "deck": 5,
+     "page": 20,
+     "text": "A family does not need two parents to do its job. Sociologists ask what the family provides."
+    }
+   ]
+  },
+  {
+   "stem": "A new worker writes, “My boss closed her door as I walked by. She is angry with me.” Which revision keeps only the observation?",
+   "options": [
+    "My boss closed her door because she is angry",
+    "My boss closed her door as I walked by",
+    "My boss does not like new workers",
+    "My boss wanted me to see her close the door"
+   ],
+   "key": "My boss closed her door as I walked by",
+   "rationale": "Closing the door was seen. The reason for it is an inference.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "An observation is what you saw or heard. An inference is what you decided it means."
+    }
+   ]
+  },
+  {
+   "stem": "One teen shadows a nurse for a week. Another person enters a recovery program and gives up his old routines, friends and schedule. How do the two cases differ?",
+   "options": [
+    "Both cases show a person adding a new skill to old habits",
+    "Both cases show a person acting only on impulse",
+    "The first prepares for a role and the second replaces an old life",
+    "The first replaces an old life and the second adds a small skill"
+   ],
+   "key": "The first prepares for a role and the second replaces an old life",
+   "rationale": "Anticipatory socialization prepares. Resocialization replaces.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "Resocialization replaces. New learning adds. Anticipatory socialization prepares."
+    }
+   ]
+  },
+  {
+   "stem": "Which medium became common most recently?",
+   "options": [
+    "Social media",
+    "Television",
+    "Newspapers",
+    "Radio"
+   ],
+   "key": "Social media",
+   "rationale": "Newspapers came first, then radio and television. The internet and social media came later.",
+   "teks": [
+    "16B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Newspapers came first. Then came radio, television and later the internet and social media."
+    }
+   ]
+  },
+  {
+   "stem": "Which is an achieved status?",
+   "options": [
+    "Winning an election as team captain",
+    "Being born in a certain country",
+    "Being someone’s granddaughter",
+    "Being born the youngest child"
+   ],
+   "key": "Winning an election as team captain",
+   "rationale": "An achieved status is earned or chosen.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "An ascribed status is given, often at birth. An achieved status is earned or chosen."
+    }
+   ]
+  },
+  {
+   "stem": "A school posts class rankings in the hall every month. Teachers never talk about it, but students learn that beating others matters. What taught this lesson?",
+   "options": [
+    "A juvenile court",
+    "The formal curriculum",
+    "A family ritual",
+    "The hidden curriculum"
+   ],
+   "key": "The hidden curriculum",
+   "rationale": "The lesson came from a routine, not from a stated subject.",
+   "teks": [
+    "15A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 25,
+     "text": "Hidden does not mean secret or bad. It means the lesson comes from a routine, not from a stated subject."
+    }
+   ]
+  },
+  {
+   "stem": "During a flood, radio and phone alerts tell a whole county where to find shelter. Which view of media does this case support?",
+   "options": [
+    "The conflict view, because the alerts sell advertising",
+    "The functionalist view, because media inform people",
+    "The functionalist view, because media hide the facts",
+    "The conflict view, because owners protect their profit"
+   ],
+   "key": "The functionalist view, because media inform people",
+   "rationale": "The alerts inform people. That is a useful function for society.",
+   "teks": [
+    "16C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Media inform people and give a society shared stories."
+    }
+   ]
+  },
+  {
+   "stem": "In one year, Theo tries skateboarding, a drama club and three different hairstyles. He wants to know who he is. Which characteristic of adolescence is this?",
+   "options": [
+    "Undefined status",
+    "Biological growth",
+    "The search for self",
+    "Increased pressure"
+   ],
+   "key": "The search for self",
+   "rationale": "Trying out styles and groups is part of finding an identity.",
+   "teks": [
+    "7A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 32,
+     "text": "Trying three styles of music and dress in one year"
+    },
+    {
+     "deck": 5,
+     "page": 31,
+     "text": "Body growth, unclear status, more decisions, more pressure and the search for self."
+    }
+   ]
+  },
+  {
+   "stem": "A friend posts that he does not want to be alive. What should you do?",
+   "options": [
+    "Contact a trusted adult or 988 right away",
+    "Reply with a joke to cheer him up",
+    "Keep it private so that he is not embarrassed",
+    "Wait until school on Monday to ask about it"
+   ],
+   "key": "Contact a trusted adult or 988 right away",
+   "rationale": "Someone may be in danger. That means getting help right away.",
+   "teks": [
+    "7C",
+    "7D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 35,
+     "text": "Trusted adults, counselors and hotlines. Tell an adult right away if someone may be in danger."
+    },
+    {
+     "deck": 5,
+     "page": 35,
+     "text": "Getting help for someone in danger is not telling on them. In the U.S., call or text 988 in a crisis."
+    }
+   ]
+  },
+  {
+   "stem": "Four friends have talked every day since second grade and tell each other everything. What kind of group is this?",
+   "options": [
+    "A reference group",
+    "A secondary group",
+    "A primary group",
+    "A total institution"
+   ],
+   "key": "A primary group",
+   "rationale": "The group is small, close and lasting.",
+   "teks": [
+    "4A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "Primary groups are small, close and lasting. Secondary groups form for a goal."
+    }
+   ]
+  },
+  {
+   "stem": "A news site drops a story about unsafe toys one hour after the toy company buys advertising. Which question would help test the conflict view of this choice?",
+   "options": [
+    "Did the owner earn money by dropping the story?",
+    "Did the site use more photographs than a newspaper?",
+    "Did viewers enjoy other stories on the site that day?",
+    "Did the story have any spelling mistakes in it?"
+   ],
+   "key": "Did the owner earn money by dropping the story?",
+   "rationale": "The conflict view asks how owners and advertisers use media to protect power and profit.",
+   "teks": [
+    "16C",
+    "16D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Owners and advertisers use media to protect their power and profit."
+    },
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Ask who made it, who chose to show it and who earns money from it."
+    }
+   ]
+  },
+  {
+   "stem": "Two people say they are “in a group.” One group has close friends and no written rules. The other has members, dues and a rule book. Which comparison is supported?",
+   "options": [
+    "Both groups are e-communities because they are groups",
+    "The first is informal and the second is formal",
+    "The first is formal and the second is informal",
+    "Both groups are formal because they have members"
+   ],
+   "key": "The first is informal and the second is formal",
+   "rationale": "Written rules decide whether a group is formal.",
+   "teks": [
+    "4A",
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "Formal groups have written rules. Informal groups do not. An e-community meets online."
+    }
+   ]
+  },
+  {
+   "stem": "What is a social institution?",
+   "options": [
+    "A short meeting where people vote on one problem",
+    "A single person who leads a group for many years",
+    "A large public building where many people work or study each day",
+    "A lasting system of roles and rules that meets a basic need"
+   ],
+   "key": "A lasting system of roles and rules that meets a basic need",
+   "rationale": "An institution is a system of roles and rules, not a building.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 60,
+     "text": "A lasting system of roles and rules that meets a basic need of society."
+    }
+   ]
+  },
+  {
+   "stem": "What is socialism?",
+   "options": [
+    "A system where one person holds all political power",
+    "A system where citizens elect leaders to make laws",
+    "A system where private owners compete to earn profit",
+    "A system where the public or government owns major industries"
+   ],
+   "key": "A system where the public or government owns major industries",
+   "rationale": "Socialism is an economic system. It aims to share goods more evenly.",
+   "teks": [
+    "14A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "The government or public owns major industries and aims to share goods more evenly."
+    }
+   ]
+  },
+  {
+   "stem": "A coach has practice at the same time as her night class. Which is a way to resolve this role conflict?",
+   "options": [
+    "Ask an assistant to run practice on class nights",
+    "Keep both at the same time and hope it works",
+    "Tell the players that she has no other statuses",
+    "Add a second practice on the same night"
+   ],
+   "key": "Ask an assistant to run practice on class nights",
+   "rationale": "Sharing the work is one way to resolve role conflict.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Set priorities, ask for a change, share the work or step out of a role."
+    }
+   ]
+  },
+  {
+   "stem": "At 22, Eli signs his first lease and starts his first full-time job. Which stage of life does this best fit?",
+   "options": [
+    "Early adulthood",
+    "Middle adulthood",
+    "Late adulthood",
+    "Childhood"
+   ],
+   "key": "Early adulthood",
+   "rationale": "People in early adulthood often start work and live on their own.",
+   "teks": [
+    "8A",
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 48,
+     "text": "About 18 to 39. People often start work, form relationships and live on their own."
+    }
+   ]
+  },
+  {
+   "stem": "A storm destroys a family’s house and they move in with relatives two states away. What does this move show?",
+   "options": [
+    "Anticipatory socialization",
+    "Free enterprise",
+    "Family disruption",
+    "Role-taking"
+   ],
+   "key": "Family disruption",
+   "rationale": "A move is one kind of disruption that can change family life.",
+   "teks": [
+    "13D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "Divorce, death, job loss, illness, a move or violence can change family life."
+    }
+   ]
+  },
+  {
+   "stem": "A small group of generals takes over a country. It ends elections and bans protests. What kind of political system is this?",
+   "options": [
+    "Representative democracy",
+    "Autocracy",
+    "Free enterprise",
+    "Socialism"
+   ],
+   "key": "Autocracy",
+   "rationale": "A small group holds power and citizens have little say.",
+   "teks": [
+    "14B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "One person or a small group holds power. Citizens have little say."
+    }
+   ]
+  },
+  {
+   "stem": "A county studies its future. The number of children is falling and the number of people over 75 is rising. Which plan fits this evidence best?",
+   "options": [
+    "Expect no change because only ages are changing",
+    "Add classrooms and expect fewer home aides",
+    "Close clinics because there will be fewer children",
+    "Add home aides and expect fewer new classrooms"
+   ],
+   "key": "Add home aides and expect fewer new classrooms",
+   "rationale": "An aging society needs more care. Fewer children means less need for new schools.",
+   "teks": [
+    "12B",
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 54,
+     "text": "An older population needs more health and home care. Fewer children would lower the need for new elementary schools."
+    }
+   ]
+  },
+  {
+   "stem": "A bus company is privately owned. A neighbor says, “Then the city council has no right to set safety rules for it.” What does the neighbor confuse?",
+   "options": [
+    "Who owns a business and who makes the rules",
+    "Role strain and role conflict in one status",
+    "Formal groups and informal groups in a city",
+    "Who drives the bus and who rides the bus"
+   ],
+   "key": "Who owns a business and who makes the rules",
+   "rationale": "Ownership is economic. The power to set rules is political.",
+   "teks": [
+    "14A",
+    "14B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "Economic systems decide who owns. Political systems decide who rules."
+    },
+    {
+     "deck": 5,
+     "page": 57,
+     "text": "Ownership is economic. The council’s power is political."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1381 @@
+{
+ "Unit 3 Check 1 · Learning the self": [
+  {
+   "stem": "What is socialization?",
+   "options": [
+    "The enjoyable experience of spending free time with friends after school ends",
+    "The set of physical traits a person inherits at birth",
+    "A ceremony that marks a move to a new status",
+    "The lifelong process of learning the norms, values and skills of a culture"
+   ],
+   "key": "The lifelong process of learning the norms, values and skills of a culture",
+   "rationale": "Socialization is learning the rules of social life. It continues for life.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "The lifelong process of learning the norms, values and skills of a culture."
+    }
+   ]
+  },
+  {
+   "stem": "Who described the looking-glass self?",
+   "options": [
+    "Anna and Isabelle",
+    "The generalized other",
+    "Charles Horton Cooley",
+    "George Herbert Mead"
+   ],
+   "key": "Charles Horton Cooley",
+   "rationale": "Cooley said we see ourselves by imagining how others see us.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "Charles Horton Cooley’s idea that we see ourselves by imagining how others see us."
+    }
+   ]
+  },
+  {
+   "stem": "Which home is a nuclear family?",
+   "options": [
+    "A child, a grandmother and an uncle",
+    "Coworkers who share an apartment",
+    "Grandparents, an aunt and two cousins",
+    "Two parents and their children"
+   ],
+   "key": "Two parents and their children",
+   "rationale": "A nuclear family is one or two parents and their children in one home.",
+   "teks": [
+    "13A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 18,
+     "text": "One or two parents and their children in one home."
+    }
+   ]
+  },
+  {
+   "stem": "A student gives a speech, pictures the class laughing at him and feels ashamed. Nobody laughed. Which idea explains his shame?",
+   "options": [
+    "A family ritual",
+    "The looking-glass self",
+    "Resocialization",
+    "New learning"
+   ],
+   "key": "The looking-glass self",
+   "rationale": "He imagined a judgment and formed a feeling about himself. The imagined judgment was wrong.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "Imagine how you appear. Imagine how others judge you. Form a feeling about yourself."
+    },
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "The mirror is in your mind. The judgment you imagine may be wrong."
+    }
+   ]
+  },
+  {
+   "stem": "A goalie wants to argue a call but thinks, “Players in this league are expected to respect the referee.” What is guiding her?",
+   "options": [
+    "The generalized other",
+    "A nuclear family",
+    "The “I”",
+    "An inherited trait"
+   ],
+   "key": "The generalized other",
+   "rationale": "She is thinking about what the whole league expects.",
+   "teks": [
+    "6A",
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "The expectations of society as a whole, such as what the whole league expects."
+    }
+   ]
+  },
+  {
+   "stem": "A new prison inmate gives up his own clothes, schedule and privacy and must learn a new way to live. What is this?",
+   "options": [
+    "Socializing with friends",
+    "Resocialization",
+    "Anticipatory socialization",
+    "New learning"
+   ],
+   "key": "Resocialization",
+   "rationale": "Old norms are being replaced with new ones for a very different life.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "Replacing old norms and behaviors with new ones for a very different life."
+    }
+   ]
+  },
+  {
+   "stem": "A high school senior who wants to be a teacher spends a week helping in a third-grade class. What is she doing?",
+   "options": [
+    "Anticipatory socialization",
+    "Resocialization",
+    "Acting only on the “I”",
+    "Joining a total institution"
+   ],
+   "key": "Anticipatory socialization",
+   "rationale": "She is learning the norms of a role before she takes it on.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "Learning the norms of a role before you take it on, such as shadowing a nurse."
+    }
+   ]
+  },
+  {
+   "stem": "Every Friday a family eats together and each person thanks someone at the table. Which norm does this ritual most clearly teach?",
+   "options": [
+    "Obeying orders in boot camp",
+    "Waiting for a bell to ring",
+    "Showing gratitude to others",
+    "Competing for the highest class rank"
+   ],
+   "key": "Showing gratitude to others",
+   "rationale": "A repeated practice with meaning can teach a norm. This one teaches thanks.",
+   "teks": [
+    "13B",
+    "6B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 18,
+     "text": "A repeated practice with meaning, such as a weekly dinner or a birthday song."
+    },
+    {
+     "deck": 5,
+     "page": 19,
+     "text": "Everyone thanks the cook"
+    }
+   ]
+  },
+  {
+   "stem": "A comedian tells a joke. She notices two people checking their phones and decides, “They think I’m awful.” Which part is an observation?",
+   "options": [
+    "The joke was a failure",
+    "Two people checked their phones",
+    "The audience thinks she is awful",
+    "The two people were bored"
+   ],
+   "key": "Two people checked their phones",
+   "rationale": "Anyone in the room could see the phones. The rest is what she decided it means.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "An observation is what you saw or heard. An inference is what you decided it means."
+    }
+   ]
+  },
+  {
+   "stem": "Anna and Isabelle were kept almost alone and lacked basic skills until people taught them. Which claim does this best support?",
+   "options": [
+    "People need social contact to develop basic skills",
+    "Socialization ends when childhood is over",
+    "Biology decides everything that people become",
+    "People are born knowing the norms of their culture"
+   ],
+   "key": "People need social contact to develop basic skills",
+   "rationale": "The missing piece was contact with other people. The skills came after people taught them.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "Anna and Isabelle were kept almost alone as children. They lacked basic skills until people taught them."
+    }
+   ]
+  }
+ ],
+ "Unit 3 Check 2 · Agents, adolescence and groups": [
+  {
+   "stem": "What is the hidden curriculum?",
+   "options": [
+    "Lessons taught by routines, such as being on time",
+    "Lessons students teach themselves at home",
+    "A list of rules that teachers keep secret",
+    "The subjects a school openly teaches, such as algebra"
+   ],
+   "key": "Lessons taught by routines, such as being on time",
+   "rationale": "The hidden curriculum is in the routine, not in a stated subject.",
+   "teks": [
+    "15A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 23,
+     "text": "Lessons taught by routines, such as being on time, waiting and obeying authority."
+    }
+   ]
+  },
+  {
+   "stem": "What is a role?",
+   "options": [
+    "A position that a person is given at birth",
+    "A group a person compares himself to",
+    "The behavior expected of someone who holds a status",
+    "The rules that a court uses for teenagers"
+   ],
+   "key": "The behavior expected of someone who holds a status",
+   "rationale": "A status is the position. A role is the behavior expected with it.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "The behavior expected of someone who holds a status."
+    }
+   ]
+  },
+  {
+   "stem": "What does the undefined status of teens mean?",
+   "options": [
+    "Having no friends in the same age group",
+    "Being expected to follow no rules at all",
+    "Having a part-time job that pays less than an adult job",
+    "Being too old for some rules and too young for others"
+   ],
+   "key": "Being too old for some rules and too young for others",
+   "rationale": "Expectations for teens are unclear because they are between childhood and adulthood.",
+   "teks": [
+    "7A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 31,
+     "text": "Too old for some rules and too young for others. Expectations are unclear."
+    }
+   ]
+  },
+  {
+   "stem": "A sports channel refuses to report a story that would embarrass its biggest advertiser. Which view of media explains this best?",
+   "options": [
+    "The functionalist view, because the story informs people",
+    "The conflict view, because the channel protects its profit",
+    "The formal curriculum, because viewers are being taught",
+    "The functionalist view, because viewers share a story"
+   ],
+   "key": "The conflict view, because the channel protects its profit",
+   "rationale": "The conflict view looks at how owners and advertisers use media to protect power and profit.",
+   "teks": [
+    "16C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Owners and advertisers use media to protect their power and profit."
+    }
+   ]
+  },
+  {
+   "stem": "Lena reads game reviews every week and dreams of being like a famous team she has never met. What is that team to Lena?",
+   "options": [
+    "A formal curriculum",
+    "A reference group",
+    "A secondary group",
+    "A primary group"
+   ],
+   "key": "A reference group",
+   "rationale": "She compares herself to the team even though she is not in it.",
+   "teks": [
+    "4A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "A group you compare yourself to, even if you are not in it."
+    }
+   ]
+  },
+  {
+   "stem": "Omar was elected class president. He is also a younger brother. Which is his ascribed status?",
+   "options": [
+    "Younger brother",
+    "Student who voted",
+    "Class president",
+    "Elected leader"
+   ],
+   "key": "Younger brother",
+   "rationale": "He did not earn or choose his birth order. He earned the office.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "An ascribed status is given, often at birth. An achieved status is earned or chosen."
+    }
+   ]
+  },
+  {
+   "stem": "Friends tease anyone who shows up early to class, so more students start to arrive late. Which agent of socialization is changing the routine?",
+   "options": [
+    "The extended family",
+    "The peer group",
+    "The mass media",
+    "The juvenile court"
+   ],
+   "key": "The peer group",
+   "rationale": "People of similar age are pushing against a school rule.",
+   "teks": [
+    "6B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 23,
+     "text": "People of similar age and status. Peers can support a rule or push against it."
+    }
+   ]
+  },
+  {
+   "stem": "A friend shares a rumor about a classmate and wants you to repost it. According to the decision steps, what should you do first?",
+   "options": [
+    "Predict what each option would cause",
+    "List three things you could do",
+    "Stop before you reply",
+    "Repost it and see what happens"
+   ],
+   "key": "Stop before you reply",
+   "rationale": "The first step is to stop. Naming the goal, listing options and predicting come after.",
+   "teks": [
+    "7D",
+    "21B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 35,
+     "text": "Stop. Name the goal. List options. Predict consequences. Choose, then review."
+    }
+   ]
+  },
+  {
+   "stem": "Teens at one school copy a dance from a video feed. At another school the same video appears, but nobody copies it because friends there call it silly. What does this comparison suggest?",
+   "options": [
+    "The feed showed a different video at each school",
+    "Peers have no influence when a video is popular",
+    "A platform always has more power than peers",
+    "Peers can change how much influence a platform has"
+   ],
+   "key": "Peers can change how much influence a platform has",
+   "rationale": "The video was the same in both places. The peer response was different.",
+   "teks": [
+    "6B",
+    "16D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 23,
+     "text": "People of similar age and status. Peers can support a rule or push against it."
+    },
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "A person or system that decides what an audience sees, such as an editor or a feed."
+    }
+   ]
+  },
+  {
+   "stem": "In 1900 many fourteen-year-olds worked in mills. Today most attend school. Which conclusion is best supported?",
+   "options": [
+    "Laws and schools changed what being fourteen means",
+    "Adolescence is caused only by hormones",
+    "Teen bodies now develop into adult bodies faster",
+    "Fourteen-year-olds today are less responsible people"
+   ],
+   "key": "Laws and schools changed what being fourteen means",
+   "rationale": "The age stayed the same. The institutions changed.",
+   "teks": [
+    "7B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 31,
+     "text": "Age alone does not create adolescence. Schools, work rules and courts helped shape it."
+    },
+    {
+     "deck": 5,
+     "page": 31,
+     "text": "Child labor laws kept most young people out of full-time work."
+    }
+   ]
+  }
+ ],
+ "Unit 3 Check 3 · Roles, life stages and institutions": [
+  {
+   "stem": "What is role strain?",
+   "options": [
+    "A clash between two statuses",
+    "An argument between two people",
+    "A change from one job to another",
+    "Stress inside one status"
+   ],
+   "key": "Stress inside one status",
+   "rationale": "Role strain comes from demands within one status.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Stress inside one status. A captain must push teammates and also comfort them."
+    }
+   ]
+  },
+  {
+   "stem": "What is legitimacy?",
+   "options": [
+    "A ceremony for new citizens",
+    "Power that people accept as rightful",
+    "Power that rests only on fear",
+    "Private ownership of a business"
+   ],
+   "key": "Power that people accept as rightful",
+   "rationale": "Legitimate power is accepted. It may rest on law, tradition or a leader’s appeal.",
+   "teks": [
+    "14C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "Power that people accept as rightful. It may rest on law, tradition or a leader’s appeal."
+    }
+   ]
+  },
+  {
+   "stem": "What is common in late adulthood?",
+   "options": [
+    "Unclear rules about driving and voting",
+    "Retirement and changes in health",
+    "Running a department and raising teens",
+    "A first full-time job and a first lease"
+   ],
+   "key": "Retirement and changes in health",
+   "rationale": "Late adulthood begins at about 65. Retirement, health changes and loss are common.",
+   "teks": [
+    "8B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 48,
+     "text": "About 65 and older. Retirement, health changes and loss are common."
+    }
+   ]
+  },
+  {
+   "stem": "A nurse is scheduled to work on the night of her daughter’s play. What is she facing?",
+   "options": [
+    "Role strain, because one status makes two demands",
+    "A rite of passage, because a ceremony marks her status",
+    "Role conflict, because two statuses make demands",
+    "A master status, because everyone notices her job"
+   ],
+   "key": "Role conflict, because two statuses make demands",
+   "rationale": "Nurse and mother are two statuses. Two or more is conflict.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Two statuses demand different things. A captain has practice during a work shift."
+    },
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Count the statuses. One status is strain. Two or more is conflict."
+    }
+   ]
+  },
+  {
+   "stem": "A manager has to encourage a worker and also write a warning about that same worker’s mistakes. What is this?",
+   "options": [
+    "Role strain",
+    "Role conflict",
+    "A ripple effect",
+    "Autocracy"
+   ],
+   "key": "Role strain",
+   "rationale": "Both demands come from one status, manager.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Stress inside one status. A captain must push teammates and also comfort them."
+    },
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Count the statuses. One status is strain. Two or more is conflict."
+    }
+   ]
+  },
+  {
+   "stem": "Marcus, 48, drives his son to practice and takes his mother to her doctor each week. Which term describes Marcus?",
+   "options": [
+    "A member of the sandwich generation",
+    "A person with one ascribed status",
+    "A resident of a total institution",
+    "An adult in late adulthood"
+   ],
+   "key": "A member of the sandwich generation",
+   "rationale": "He cares for a child and an aging parent at the same time.",
+   "teks": [
+    "8A",
+    "13C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "Adults who care for their children and their aging parents at the same time."
+    }
+   ]
+  },
+  {
+   "stem": "In one country, private owners run the stores and one ruler makes every law without elections. How should this country be described?",
+   "options": [
+    "Socialism and representative democracy",
+    "Free enterprise and autocracy",
+    "Socialism and autocracy",
+    "Free enterprise and representative democracy"
+   ],
+   "key": "Free enterprise and autocracy",
+   "rationale": "Private owners means free enterprise. One ruler with little say for citizens means autocracy.",
+   "teks": [
+    "14A",
+    "14B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "Private owners make and sell goods for profit. Competition guides prices."
+    },
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "One person or a small group holds power. Citizens have little say."
+    }
+   ]
+  },
+  {
+   "stem": "A county’s share of residents over 70 doubles in ten years. Which request is the county most likely to receive more often?",
+   "options": [
+    "More home health aides",
+    "More driving courses for new drivers",
+    "More summer camps for teens",
+    "More kindergarten classrooms"
+   ],
+   "key": "More home health aides",
+   "rationale": "An aging society has more demand for health care and home care.",
+   "teks": [
+    "12B",
+    "13D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "More demand for health care, home care and Social Security, with fewer workers per retiree."
+    }
+   ]
+  },
+  {
+   "stem": "School starts two hours later. Teens cannot work at 4 p.m., so a diner hires adults. Which chain shows the effect moving across two institutions?",
+   "options": [
+    "The economy changes, then education closes",
+    "Religion changes, then government adjusts",
+    "Family changes, then religion adjusts",
+    "Education changes, then the economy adjusts"
+   ],
+   "key": "Education changes, then the economy adjusts",
+   "rationale": "The start time is a change in education. The diner’s hiring is in the economy.",
+   "teks": [
+    "4B",
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 60,
+     "text": "A change in one institution causes changes in others."
+    },
+    {
+     "deck": 5,
+     "page": 60,
+     "text": "First name the direct effect. Then ask which institution feels it next."
+    }
+   ]
+  },
+  {
+   "stem": "A father is injured. He misses work, his daughter drives the younger children, and later the county hires more home aides. Which is the indirect consequence that reaches government?",
+   "options": [
+    "The father misses work",
+    "The daughter drives the children",
+    "The county hires more home aides",
+    "The father is injured"
+   ],
+   "key": "The county hires more home aides",
+   "rationale": "The injury and the new home routine come first. The county’s hiring is a later effect in another institution.",
+   "teks": [
+    "13C",
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "A change at home can travel to schools, clinics and workplaces."
+    },
+    {
+     "deck": 5,
+     "page": 53,
+     "text": "The county hires more aides as requests grow."
+    }
+   ]
+  }
+ ],
+ "Unit 3 exam · Becoming You": [
+  {
+   "stem": "Which statement about nature and nurture is correct?",
+   "options": [
+    "Nature is learned and nurture is inherited",
+    "Nature and nurture are both only inherited",
+    "Nature shapes people and nurture does not",
+    "Nature is inherited and nurture is learned"
+   ],
+   "key": "Nature is inherited and nurture is learned",
+   "rationale": "Nature is what you inherit. Nurture is what you learn.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "Nature is what you inherit. Nurture is what you learn. Both shape who you become."
+    }
+   ]
+  },
+  {
+   "stem": "What is a total institution?",
+   "options": [
+    "A family with many relatives in one home",
+    "A public place where large groups of strangers meet for one afternoon",
+    "A group that meets only online",
+    "A place cut off from outside life that controls nearly the whole day"
+   ],
+   "key": "A place cut off from outside life that controls nearly the whole day",
+   "rationale": "Boot camp and prison are examples of total institutions.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "A place cut off from outside life that controls nearly the whole day, such as boot camp or prison."
+    }
+   ]
+  },
+  {
+   "stem": "Which situation shows socialization rather than socializing?",
+   "options": [
+    "A group of neighbors chats at a bus stop",
+    "Three friends share a large pizza and tell jokes after a long game",
+    "A new worker learns by watching that people knock before entering",
+    "Two cousins play a video game all afternoon"
+   ],
+   "key": "A new worker learns by watching that people knock before entering",
+   "rationale": "The worker is learning a rule of social life.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 2,
+     "text": "Socialization is learning the rules of social life. Socializing is spending time with people."
+    }
+   ]
+  },
+  {
+   "stem": "A child who used to copy her father’s cooking noises now plays soccer and keeps track of what every teammate should do. What has she moved to in Mead’s stages?",
+   "options": [
+    "One role at a time",
+    "Games with many roles",
+    "Resocialization",
+    "The imitation stage"
+   ],
+   "key": "Games with many roles",
+   "rationale": "Children imitate first, then play one role, then play games with many roles.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "Children imitate. Then they play one role. Then they play games with many roles."
+    }
+   ]
+  },
+  {
+   "stem": "A driver feels a sudden urge to honk at a slow car, then thinks about what others expect and waits. Which part of the self made her wait?",
+   "options": [
+    "The “I”",
+    "The self-concept",
+    "The significant other",
+    "The “me”"
+   ],
+   "key": "The “me”",
+   "rationale": "The “me” thinks about what others expect. The “I” acts on impulse.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "The part of the self that thinks about what others expect."
+    },
+    {
+     "deck": 5,
+     "page": 10,
+     "text": "The part of the self that acts on impulse."
+    }
+   ]
+  },
+  {
+   "stem": "A boy is raised by his grandparents in a home with two aunts and a cousin. Which statement is accurate?",
+   "options": [
+    "He lives in an extended family that can care for him and teach norms",
+    "He cannot learn norms until he goes to school",
+    "He lives in a nuclear family because he has relatives",
+    "He does not have a real family because his parents live somewhere else"
+   ],
+   "key": "He lives in an extended family that can care for him and teach norms",
+   "rationale": "Relatives beyond parents and children make an extended family. A family’s job can be done in many patterns.",
+   "teks": [
+    "13A",
+    "6B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 18,
+     "text": "Relatives beyond parents and children, such as grandparents, aunts and cousins."
+    },
+    {
+     "deck": 5,
+     "page": 20,
+     "text": "A family does not need two parents to do its job. Sociologists ask what the family provides."
+    }
+   ]
+  },
+  {
+   "stem": "A singer says, “They hated me.” A friend says, “They were quiet for three seconds, then they clapped.” Why is the friend’s statement stronger evidence?",
+   "options": [
+    "It agrees with how the singer felt",
+    "It reports what anyone could see and hear",
+    "It explains what the crowd was thinking",
+    "It is kinder to the singer"
+   ],
+   "key": "It reports what anyone could see and hear",
+   "rationale": "The friend reports an observation. The singer gives an inference about what people thought.",
+   "teks": [
+    "6A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 6,
+     "text": "An observation is what you saw or heard. An inference is what you decided it means."
+    }
+   ]
+  },
+  {
+   "stem": "Two people join the army. One learns to read maps and keeps her old habits at home. The other gives up first names, privacy and his old schedule. Why does only the second case show resocialization?",
+   "options": [
+    "Old norms are replaced instead of a skill being added",
+    "The first person did not learn anything new",
+    "Resocialization only happens to people who are forced",
+    "Learning to read maps is harder than changing a schedule"
+   ],
+   "key": "Old norms are replaced instead of a skill being added",
+   "rationale": "Resocialization replaces. New learning adds.",
+   "teks": [
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 14,
+     "text": "Resocialization replaces. New learning adds. Anticipatory socialization prepares."
+    }
+   ]
+  },
+  {
+   "stem": "Which list puts mass media in the order they developed?",
+   "options": [
+    "Internet, television, radio, newspapers",
+    "Radio, newspapers, internet, television",
+    "Newspapers, radio, television, internet",
+    "Television, radio, newspapers, internet"
+   ],
+   "key": "Newspapers, radio, television, internet",
+   "rationale": "Newspapers came first, then radio, television and later the internet.",
+   "teks": [
+    "16B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Newspapers came first. Then came radio, television and later the internet and social media."
+    }
+   ]
+  },
+  {
+   "stem": "What is a master status?",
+   "options": [
+    "The leader of a formal group",
+    "The status that shapes how others see you most",
+    "The status that a person receives from a parent at birth",
+    "The highest-paid job in a town"
+   ],
+   "key": "The status that shapes how others see you most",
+   "rationale": "A master status shapes how others see a person more than any other status.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "The status that shapes how others see you more than any other."
+    }
+   ]
+  },
+  {
+   "stem": "Students learn to raise a hand, wait and move when a bell rings. No teacher lists these as a subject. What are they learning from?",
+   "options": [
+    "The formal curriculum",
+    "The juvenile justice system",
+    "A reference group",
+    "The hidden curriculum"
+   ],
+   "key": "The hidden curriculum",
+   "rationale": "The lesson comes from the routine of school.",
+   "teks": [
+    "15A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 23,
+     "text": "The formal curriculum is on the schedule. The hidden curriculum is in the routine."
+    }
+   ]
+  },
+  {
+   "stem": "Millions of people watch the same moon landing and talk about it for years. How would a functionalist explain the role of media here?",
+   "options": [
+    "Media kept news away from the public",
+    "Media replaced families as the first agent",
+    "Media gave a society a shared story",
+    "Media protected the profit of owners"
+   ],
+   "key": "Media gave a society a shared story",
+   "rationale": "The functionalist view says media inform people and give a society shared stories.",
+   "teks": [
+    "16C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Media inform people and give a society shared stories."
+    }
+   ]
+  },
+  {
+   "stem": "Sixteen-year-old Priya must choose her classes, a summer job and how to get to work. Which characteristic of adolescence does this show?",
+   "options": [
+    "Late adulthood",
+    "Undefined status",
+    "Biological growth",
+    "Increased decision making"
+   ],
+   "key": "Increased decision making",
+   "rationale": "Adolescents face more decisions than children do.",
+   "teks": [
+    "7A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 32,
+     "text": "Choosing classes, a job and a ride home"
+    },
+    {
+     "deck": 5,
+     "page": 31,
+     "text": "Body growth, unclear status, more decisions, more pressure and the search for self."
+    }
+   ]
+  },
+  {
+   "stem": "A friend tells you she does not feel safe with the person she is dating. What is the most responsible choice?",
+   "options": [
+    "Tell a trusted adult right away",
+    "Wait to see if it happens again",
+    "Ask the group chat what they think",
+    "Promise to keep it a secret"
+   ],
+   "key": "Tell a trusted adult right away",
+   "rationale": "Support includes trusted adults, counselors and hotlines. Danger means telling an adult right away.",
+   "teks": [
+    "7C",
+    "7D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 35,
+     "text": "Trusted adults, counselors and hotlines. Tell an adult right away if someone may be in danger."
+    },
+    {
+     "deck": 5,
+     "page": 35,
+     "text": "Getting help for someone in danger is not telling on them. In the U.S., call or text 988 in a crisis."
+    }
+   ]
+  },
+  {
+   "stem": "Five strangers work together on one group project, turn it in and never meet again. What kind of group is this?",
+   "options": [
+    "A primary group",
+    "A reference group",
+    "An extended family",
+    "A secondary group"
+   ],
+   "key": "A secondary group",
+   "rationale": "It formed for a goal. It was not close or lasting.",
+   "teks": [
+    "4A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "Primary groups are small, close and lasting. Secondary groups form for a goal."
+    }
+   ]
+  },
+  {
+   "stem": "An app shows upsetting videos first. The company says, “We only inform people.” Records show it earns more money the longer people stay. Which conclusion fits the evidence best?",
+   "options": [
+    "The app is neutral because a computer picks the posts",
+    "The order of posts serves the company’s profit",
+    "The app exists to teach the formal curriculum",
+    "The order of posts is random and has no purpose"
+   ],
+   "key": "The order of posts serves the company’s profit",
+   "rationale": "The records connect the choice of posts to money. That supports the conflict view.",
+   "teks": [
+    "16C",
+    "16D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 27,
+     "text": "Owners and advertisers use media to protect their power and profit."
+    },
+    {
+     "deck": 5,
+     "page": 29,
+     "text": "An app is not neutral just because a computer picks the posts. People set the goal the computer follows."
+    }
+   ]
+  },
+  {
+   "stem": "A teammate says, “Our team can’t be a primary group because it has written rules.” What is wrong with this reasoning?",
+   "options": [
+    "A close, lasting group can also have written rules",
+    "Written rules make every group a reference group",
+    "Primary groups must be made up of relatives",
+    "A team can never have any written rules"
+   ],
+   "key": "A close, lasting group can also have written rules",
+   "rationale": "Close and lasting makes a group primary. Written rules make it formal. A group can be both.",
+   "teks": [
+    "4A",
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "Primary groups are small, close and lasting. Secondary groups form for a goal."
+    },
+    {
+     "deck": 5,
+     "page": 39,
+     "text": "Formal groups have written rules. Informal groups do not. An e-community meets online."
+    }
+   ]
+  },
+  {
+   "stem": "Which list names the five basic social institutions?",
+   "options": [
+    "Family, education, religion, government and the economy",
+    "Status, role, group, norm and value",
+    "Family, friends, sports teams, social clubs and the workplace",
+    "Schools, stores, churches, parks and hospitals"
+   ],
+   "key": "Family, education, religion, government and the economy",
+   "rationale": "These five lasting systems meet basic needs of society.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 60,
+     "text": "Family, education, religion, government and the economy."
+    }
+   ]
+  },
+  {
+   "stem": "What is free enterprise?",
+   "options": [
+    "An economic system where government owns industries",
+    "A political system where one person holds power",
+    "An economic system where private owners sell for profit",
+    "A political system where citizens elect their leaders"
+   ],
+   "key": "An economic system where private owners sell for profit",
+   "rationale": "In free enterprise, private owners make and sell goods for profit.",
+   "teks": [
+    "14A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "Private owners make and sell goods for profit. Competition guides prices."
+    }
+   ]
+  },
+  {
+   "stem": "A student council member has a meeting during his cousin’s wedding. Which change would turn this role conflict into no conflict at all?",
+   "options": [
+    "Moving the meeting to another day",
+    "Inviting more people to the wedding",
+    "Giving him a second task at the meeting",
+    "Asking him to lead the meeting"
+   ],
+   "key": "Moving the meeting to another day",
+   "rationale": "The two statuses would no longer demand different things at the same time.",
+   "teks": [
+    "4B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Set priorities, ask for a change, share the work or step out of a role."
+    },
+    {
+     "deck": 5,
+     "page": 44,
+     "text": "Two statuses demand different things. A captain has practice during a work shift."
+    }
+   ]
+  },
+  {
+   "stem": "At 45, Dana becomes a department head. She has to learn how to lead people who used to be her equals. What does this show?",
+   "options": [
+    "Adults only learn new roles when they retire",
+    "Socialization continues in middle adulthood",
+    "Late adulthood begins at age 45",
+    "Socialization is finished by age eighteen"
+   ],
+   "key": "Socialization continues in middle adulthood",
+   "rationale": "Each stage of life brings new roles to learn.",
+   "teks": [
+    "8A",
+    "6C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 48,
+     "text": "About 40 to 64. People may lead at work and care for children and parents."
+    },
+    {
+     "deck": 5,
+     "page": 48,
+     "text": "Socialization is lifelong. Each stage brings new roles to learn."
+    }
+   ]
+  },
+  {
+   "stem": "A factory closes and both parents in a home lose their jobs. Which term best fits what this family faces?",
+   "options": [
+    "Role-taking",
+    "Family ritual",
+    "Family disruption",
+    "Rite of passage"
+   ],
+   "key": "Family disruption",
+   "rationale": "Job loss is one kind of disruption that can change family life.",
+   "teks": [
+    "13D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "Divorce, death, job loss, illness, a move or violence can change family life."
+    }
+   ]
+  },
+  {
+   "stem": "Citizens vote for a city council. The council then writes the bus rules. Which political idea does this show?",
+   "options": [
+    "Autocracy",
+    "Socialism",
+    "Representative democracy",
+    "Free enterprise"
+   ],
+   "key": "Representative democracy",
+   "rationale": "Citizens elect leaders who make decisions for them.",
+   "teks": [
+    "14B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 56,
+     "text": "Citizens elect leaders, who make decisions for them."
+    }
+   ]
+  },
+  {
+   "stem": "A town has more retired people and fewer workers each year. Clinics are full and the town collects less in work taxes. Which statement explains the pattern best?",
+   "options": [
+    "The town’s clinics caused people to retire",
+    "A change in population reached two institutions",
+    "A change in schools reached the population",
+    "Two people had different opinions about aging"
+   ],
+   "key": "A change in population reached two institutions",
+   "rationale": "Aging raises demand for care and leaves fewer workers. That reaches health care and government.",
+   "teks": [
+    "12B",
+    "15D"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 52,
+     "text": "More demand for health care, home care and Social Security, with fewer workers per retiree."
+    },
+    {
+     "deck": 5,
+     "page": 60,
+     "text": "A change in one institution causes changes in others."
+    }
+   ]
+  },
+  {
+   "stem": "A student claims, “If companies are privately owned, the country must be a democracy.” Which example shows the claim is wrong?",
+   "options": [
+    "A country with private companies and one ruler nobody elected",
+    "A country with no companies and an elected council",
+    "A country with private companies and an elected council",
+    "A country with elected leaders and public buses"
+   ],
+   "key": "A country with private companies and one ruler nobody elected",
+   "rationale": "Private ownership can exist without elections. The two systems answer different questions.",
+   "teks": [
+    "14A",
+    "14B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 5,
+     "page": 58,
+     "text": "Free enterprise and democracy are not the same thing. One is an economic system. The other is a political system."
+    }
+   ]
+  }
+ ]
+}
