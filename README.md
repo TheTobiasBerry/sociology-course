@@ -1,19 +1,23 @@
-# Sociology · The Unwritten Rules
+# The Unwritten Rules
 
-This repository contains the complete 33-file Claude Code handoff for the Spring 2027 course. The archive is encrypted because it includes district materials, assessments, keys and teacher links. The teacher holds the passphrase separately.
+High school Sociology · Spring 2027 · Grades 10–11 · 35 minutes daily
 
-## Open the course
+Start with [CLAUDE.md](CLAUDE.md) for the working agreement and next task. See [STATUS.md](STATUS.md) for the build and test record.
 
-Clone the repository. Keep the passphrase file outside the clone. With Python 3 and GnuPG installed, run this command from the repository root.
+| Unit | Window | Slots | Status |
+|---|---|---:|---|
+| 1 · The Social Lab | Jan 5–27 | 16 | Lessons, cases, assessments and teacher notes built. Canva interactions pending. |
+| 2 · The Culture Code | Jan 28–Feb 22 | 16 | Hub, three practice cases and pacing |
+| 3 · Becoming You | Feb 23–Mar 31 | 20 | Hub, three practice cases and pacing |
+| 4 · Unequal Ground | Apr 1–29 | 21 | Hub, three practice cases and pacing |
+| 5 · The Tipping Point | May 1–21 | 18 | Hub, three practice cases and pacing. Compress to 15 weekdays. |
 
-```sh
-python3 open_course.py
-```
+## Working files
 
-Enter the passphrase at the local prompt. The script verifies the encrypted file, decrypts it, unpacks the bundle into `private/course` and checks the course structure. It refuses to overwrite an existing workspace. Alternatively, extract the teacher's original ZIP directly into `private/course`.
+- [Semester plan](course/semester.json) contains daily prompts, selected TEKS, practice, exit questions and grade blueprints. The HTML map is a historical planning reference for teachers only.
+- [Canvas page source](course/pages.json) contains the 77 native Canvas pages keyed by cartridge path. These are Canvas records with import tokens. Do not deploy a website.
+- [Unit 1 activity sheets](unit-1/Social_Lab_Activities.pdf) cover the 12 non-assessment lessons.
+- [Canva interaction plan](unit-1/canva-interactions.json) pairs each practice question with its exact slide, responses, reasoning and exit prompt.
+- Run `python3 tools/check.py` from the repository root. The assessment files enable additional checks.
 
-## Continue in Claude Code
-
-Read the instructions in CLAUDE.md. Open `private/course/START_HERE.md` after extraction. The saved design links open in Canva with appropriate account access. Course files include a 91-slot plan, five hubs, the first unit's lessons, assessments, teacher materials, print backups, and snapshots of three decks.
-
-Never publish the unlocked folder, student information, passphrase or teacher links. Git ignores decrypted work here. Back up changes privately. The encrypted archive is a snapshot and will not update automatically.
+Use only one cumulative Canvas import in an empty test course. The full package and teacher files contain keyed assessments. The private/ directory is publicly readable. This package contains answer keys. Teacher Canva edit links and district Google document destinations have been omitted. No password or extraction is required.

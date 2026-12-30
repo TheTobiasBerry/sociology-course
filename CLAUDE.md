@@ -1,4 +1,26 @@
-# Claude Code
-Use README.md for setup. If private/course is absent, have the teacher unlock it locally or supply the original ZIP in a private workspace. Never request a passphrase in source code, a commit, a command argument or a GitHub issue.
+# Claude Code handoff
 
-Once unlocked, read private/course/START_HERE.md, CLAUDE.md, STATUS.md and private/README.md inside that course folder. Work there and run python3 tools/check.py there. Continue the Unit 1 interactive Canva repair first. Check student click paths before expanding to Units 2–5. Canva and Canvas are approved. No standalone HTML sites or PowerPoint. Preserve original files, keep answer keys private, and do not publish or transfer grades.
+Continue the teacher’s Sociology course, The Unwritten Rules. Read README.md and STATUS.md first. Inspect the local files and git status before changing anything. Use one backlog in STATUS.md. Mark built, locally checked, Canvas-tested and teacher-approved work separately. Avoid recreating existing materials.
+
+## First task
+
+Finish Unit 1 Canva interactions before cloning the design for Unit 2. Use unit-1/canva-interactions.json and the saved deck texts under private/canva when available. Inspect the current Canva originals. Preserve the 4-page sequence for each teaching day so teacher page references stay accurate. First demonstrate one complete choice slide. Show both answers, give students an opportunity to decide, then use Canva’s internal slide destinations. For slide N route the answer needing revision to N−1 for a clue and the strongest answer to N+1 for reasoning. Include a clear retry or return control and a manual page number fallback. Avoid clues from color or button emphasis. Use presentation mode to verify both routes, return navigation, legibility and view-only account access. Do not assume a URL fragment opens a specific slide. Canva may omit interactive features requested in prompts. Never claim verification based on extracted text alone.
+
+If Canva editing is unavailable, prepare precise changes from the JSON and record what remains. Keep Canvas-native choice feedback working. Do not produce standalone HTML sites or PowerPoint. The teacher explicitly allows Canva accounts for BOTH student and teacher use. Keep edit URLs out of student materials. The History course America in Motion is a reference for polish, module navigation and private assessment separation. No History content or STAAR prep belongs here.
+
+## Instruction
+
+- Daily 35 minutes. Typical lesson includes 4 minutes predicting, 12 teaching, 14 applying and 5 debriefing. Checks use 4 retrieval, 10 modeling, 16 testing, 5 feedback. Exams use 3 setup, 30 testing, 2 submission. Adapt for accommodations.
+- Make it enjoyable and challenging. Use fictional dilemmas, data, anonymous polls, sports, social media, current events, ethical simulations, debates and criminal justice cases. No movie or documentary clips, projects or separate absence tracks. Keep discussions voluntary and avoid collecting sensitive personal data.
+- Include objectives, preparation, timed plan, concise talking points, explanations, examples, likely responses, misconceptions and exit prompts together in each private teacher lesson. Provide printable backups. Use large high-contrast Verdana or Open Sans, left alignment and strong headings.
+- Maintain distinct visual themes. Unit 1 uses teal investigation scenes. Unit 2 uses terracotta street culture. Unit 3 uses violet layered portraits. Unit 4 uses burgundy institutional imagery. Unit 5 uses green crowds and networks.
+- Three grades on recent learning per unit. Each includes 3 foundational, 5 application and 2 analysis questions. One unit-wide exam has 6 foundational, 13 application and 6 analysis. Single-answer multiple choice only. Checks are 10 × 10 points and exams 25 × 4. Across five units this means 20 grades and 275 items. Other practice stays ungraded. No assumed category weights or due dates.
+- Use Canvas to deliver assessments and support Skyward grade passback. School settings control category mapping and sync. Verify with a sandbox and one authorized test before claiming success. Do not publish, contact students or transfer live grades during development.
+
+## Source priority and next milestones
+
+Use the teacher’s latest decisions over earlier notes. Follow the district screenshot for windows, the five DOCX overviews for content, then the semester map. Unit 3 and 5 overview lengths differ from the guide. Keep 20 and 18 planned slots. In May combine day 4 with 3 and treat days 16 and 17 as optional. Keep day 18 as exam. Protect checks around March 10 and April 13/20 disruptions. Confirm actual campus dates before setting deadlines.
+
+Verify §113.46(c) for 2026–27 before final alignment. The overviews reuse codes inconsistently. Unit 1 perspectives are applied through education 15A, while 2A concerns society types. 3A/B covers culture. Preserve research methods and ethics as district content and use appropriate supporting skills. Do not treat preliminary links as a full standards audit.
+
+After Unit 1, complete Units 2 through 5 in order. Each needs daily Canvas activities, interactive Canva, printable student and teacher PDFs, 4 private quizzes and cumulative package checks. Then audit coverage, item quality, accessibility, broken links, scoring and visibility. Finish with a sandbox import and handoff instructions. This checkout is already unlocked. The private/ directory is publicly readable. Keep previous releases recoverable. Never commit tokens, credentials or student data.

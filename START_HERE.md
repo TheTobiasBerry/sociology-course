@@ -1,7 +1,7 @@
-# Sociology course handoff
+# Start here, Claude
 
-Claude Code should read CLAUDE.md and STATUS.md from the private course bundle before editing lessons. If those files are missing, unpack Sociology_Claude_Handoff.zip in a private workspace first. Run python3 tools/check.py from its root. Never put the bundle, teacher files, grade data or quiz exports in a public repository.
+Read CLAUDE.md, STATUS.md and README.md, then private/README.md if present. Run python3 tools/check.py. The teacher wants you to continue development directly. Do not restart the course or ask for decisions already recorded.
 
-Use Canva for student and teacher presentations. Keep student assignments and grading in Canvas. Preserve printable backups. Standalone HTML websites and PowerPoint presentations are outside the course design.
+First repair interactive choices in the three Unit 1 Canva presentations. Reference unit-1/canva-interactions.json for exact prompts and the private/canva snapshots for the slide text and view links. Work from current live designs when accessible. Check a full click path in presentation mode before scaling. Use the existing native Canvas activities when a Canva feature cannot be verified. Preserve both student and teacher Canva access. Only standalone HTML sites were rejected.
 
-Continue with Unit 1 Canva interactions before extending the remaining units. Check both answer paths and student viewing permissions. Keep the existing course recoverable and verify imports in a sandbox.
+Next complete Units 2–5 in the established format. Use the district inputs and maintain a single cumulative Canvas package, private tests, teacher guides and printable backups. Update STATUS.md as you finish each milestone and identify anything requiring a district account. Do not publish to students or transfer grades.

@@ -1,0 +1,158 @@
+[
+  {
+    "day": 1,
+    "deck": 1,
+    "slide": 3,
+    "question": "Which question tests a group pattern?",
+    "choices": [
+      "A · How anxious did one rider feel?",
+      "B · How often do riders sit beside a stranger versus a teammate?"
+    ],
+    "correct": "B",
+    "feedback": "The comparison measures a repeated choice across relationships. Anxiety is relevant, but one feeling cannot establish that pattern.",
+    "exit": "Turn “I like quiet” into a question about riders."
+  },
+  {
+    "day": 2,
+    "deck": 1,
+    "slide": 7,
+    "question": "What is the best evidence of institutional change?",
+    "choices": [
+      "A · Many households rearrange care around factory shifts.",
+      "B · One worker says the new whistle is annoying."
+    ],
+    "correct": "A",
+    "feedback": "Coordinated changes across households show work routines reaching into family life. One reaction could start an interview.",
+    "exit": "What two records could test whether factory work changed school attendance?"
+  },
+  {
+    "day": 3,
+    "deck": 1,
+    "slide": 11,
+    "question": "What should investigators check first?",
+    "choices": [
+      "A · Whether every rider has the same bedtime",
+      "B · Whether the new route creates a delay before the bell"
+    ],
+    "correct": "B",
+    "feedback": "The increase is concentrated on the changed route. Check actual arrival times before concluding the schedule caused lateness.",
+    "exit": "What result would weaken the route explanation?"
+  },
+  {
+    "day": 5,
+    "deck": 2,
+    "slide": 3,
+    "question": "Which question most clearly reflects Martineau’s comparison?",
+    "choices": [
+      "A · How does the promise of access match the travel barriers families report?",
+      "B · How many days are in the school year?"
+    ],
+    "correct": "A",
+    "feedback": "The first question directly compares a public promise with lived conditions. Counting days alone leaves the promise untested.",
+    "exit": "What would you observe next?"
+  },
+  {
+    "day": 6,
+    "deck": 2,
+    "slide": 7,
+    "question": "Which clue most directly supports Marx’s analysis?",
+    "choices": [
+      "A · Packing stops when deliveries fail.",
+      "B · Owners alone set how much of the gain workers receive."
+    ],
+    "correct": "B",
+    "feedback": "Control over the surplus shows an ownership relationship. A broken supply chain better illustrates interdependence.",
+    "exit": "Give one observation for each theorist."
+  },
+  {
+    "day": 7,
+    "deck": 2,
+    "slide": 11,
+    "question": "Which change most clearly illustrates rationalization?",
+    "choices": [
+      "A · All judges use the same published scoring formula.",
+      "B · Fans begin sharing a victory song."
+    ],
+    "correct": "A",
+    "feedback": "A formula makes selection more calculable. A shared song can build integration by expressing membership.",
+    "exit": "How could a ritual weaken integration for some members?"
+  },
+  {
+    "day": 8,
+    "deck": 2,
+    "slide": 15,
+    "question": "Which conclusion is supported?",
+    "choices": [
+      "A · A resident’s neighborhood tells us their exact trip time.",
+      "B · Equal means can hide unequal travel burdens."
+    ],
+    "correct": "B",
+    "feedback": "Both means are 20. Only North contains a 40-minute trip. Interviews can investigate the bus clue without assuming the answer.",
+    "exit": "What is one respectful interview question?"
+  },
+  {
+    "day": 10,
+    "deck": 3,
+    "slide": 3,
+    "question": "Which question best fits symbolic interactionism?",
+    "choices": [
+      "A · How do newcomers learn what the gesture means?",
+      "B · Which clubs control the equipment budget?"
+    ],
+    "correct": "A",
+    "feedback": "Shared meanings emerge through interaction. Access to money points more directly to a conflict question.",
+    "exit": "Give two lenses for the same mascot."
+  },
+  {
+    "day": 11,
+    "deck": 3,
+    "slide": 7,
+    "question": "What evidence tests a conflict explanation most directly?",
+    "choices": [
+      "A · The number of minutes spent in line",
+      "B · Who helped write the rule and whose requests were granted"
+    ],
+    "correct": "B",
+    "feedback": "Decision power and access show which interests shape the result. Wait time would help test an efficiency claim.",
+    "exit": "What result would challenge the claim that one club controls lunch access?"
+  },
+  {
+    "day": 12,
+    "deck": 3,
+    "slide": 11,
+    "question": "Which revision best improves schoolwide representation?",
+    "choices": [
+      "A · Randomly invite students from the full school roster.",
+      "B · Collect another 500 replies from that fan account."
+    ],
+    "correct": "A",
+    "feedback": "More replies from the same narrow pool can preserve bias. A random invitation gives others a chance, though nonresponse can still distort results.",
+    "exit": "Write a neutral poll with balanced options."
+  },
+  {
+    "day": 13,
+    "deck": 3,
+    "slide": 15,
+    "question": "Which change best reduces pressure to take part?",
+    "choices": [
+      "A · Tell students that only participants earn points.",
+      "B · Offer an equivalent choice without penalty and allow withdrawal."
+    ],
+    "correct": "B",
+    "feedback": "A meaningful alternative reduces pressure. A reward tied only to participation can make refusal costly.",
+    "exit": "What privacy risk remains after removing names?"
+  },
+  {
+    "day": 15,
+    "deck": 3,
+    "slide": 19,
+    "question": "What would best test the role of the sign itself?",
+    "choices": [
+      "A · Randomly assign volunteers to identical fictional maps with or without the sign.",
+      "B · Compare a crowded morning bus with an empty evening bus."
+    ],
+    "correct": "A",
+    "feedback": "Random assignment and otherwise identical maps isolate the sign more effectively. Hypothetical choices still may differ from behavior on a real bus.",
+    "exit": "Give a theory, method and limit."
+  }
+]
