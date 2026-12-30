@@ -26,13 +26,13 @@
   {
    "stem": "Who described the looking-glass self?",
    "options": [
-    "Anna and Isabelle",
-    "The generalized other",
+    "Émile Durkheim",
+    "Harriet Martineau",
     "Charles Horton Cooley",
     "George Herbert Mead"
    ],
    "key": "Charles Horton Cooley",
-   "rationale": "Cooley said we see ourselves by imagining how others see us.",
+   "rationale": "Cooley called the self we form by imagining how others see us the looking-glass self.",
    "teks": [
     "6A"
    ],
@@ -197,15 +197,15 @@
    ]
   },
   {
-   "stem": "A comedian tells a joke. She notices two people checking their phones and decides, “They think I’m awful.” Which part is an observation?",
+   "stem": "During a joke, two audience members check their phones and six laugh. The comedian thinks, “They all hate my act.” What do both observations support?",
    "options": [
-    "The joke was a failure",
-    "Two people checked their phones",
-    "The audience thinks she is awful",
-    "The two people were bored by the joke"
+    "The laughter proves the entire audience liked the joke.",
+    "The reactions differ and do not establish a shared opinion.",
+    "The phone users were bored and wanted the show to end.",
+    "The six who laughed were trying to be polite."
    ],
-   "key": "Two people checked their phones",
-   "rationale": "Anyone in the room could see the phones. The rest is what she decided it means.",
+   "key": "The reactions differ and do not establish a shared opinion.",
+   "rationale": "Phone use and laughter are visible. Neither tells us the reason for the reaction or what everyone thinks.",
    "teks": [
     "6A"
    ],
@@ -220,15 +220,15 @@
    ]
   },
   {
-   "stem": "Anna and Isabelle were kept almost alone and lacked basic skills until people taught them. Which claim does this best support?",
+   "stem": "Two isolated children lacked basic communication skills. Both improved after adults began teaching them, but at different rates. Which inference accounts for both results?",
    "options": [
-    "People need social contact to develop basic skills",
-    "Socialization ends when childhood is over",
-    "Biology alone decides everything that people become",
-    "People are born knowing the norms of their culture"
+    "Social contact helped both children, though their progress varied.",
+    "The slower learner gained nothing from interacting with adults.",
+    "Their different rates show that teaching had little influence.",
+    "Their gains predict the same recovery time for other children."
    ],
-   "key": "People need social contact to develop basic skills",
-   "rationale": "The missing piece was contact with other people. The skills came after people taught them.",
+   "key": "Social contact helped both children, though their progress varied.",
+   "rationale": "Both improved after instruction. Different rates limit what we can predict about the timing of improvement.",
    "teks": [
     "6A"
    ],
@@ -270,10 +270,10 @@
   {
    "stem": "What is a role?",
    "options": [
-    "A position in society that a person is given at birth",
+    "A position assigned to someone at birth",
     "A group a person compares himself to",
     "The behavior expected of someone who holds a status",
-    "The set of rules that a court uses for teenage offenders"
+    "Rules a court applies to teenage offenders"
    ],
    "key": "The behavior expected of someone who holds a status",
    "rationale": "A status is the position. A role is the behavior expected with it.",
@@ -432,12 +432,12 @@
   {
    "stem": "Teens at one school copy a dance from a video feed. At another school the same video appears, but nobody copies it because friends there call it silly. What does this comparison suggest?",
    "options": [
-    "The video feed showed a different video at each school",
+    "Different videos explain the difference between schools",
     "Peers have no influence when a video is popular",
     "A platform always has more power than peers",
-    "Peers can change how much influence a platform has"
+    "Peer reactions can shape how strongly a video influences behavior"
    ],
-   "key": "Peers can change how much influence a platform has",
+   "key": "Peer reactions can shape how strongly a video influences behavior",
    "rationale": "The video was the same in both places. The peer response was different.",
    "teks": [
     "6B",
@@ -494,9 +494,9 @@
     "A clash between two statuses",
     "An argument between two people",
     "A change from one job to another",
-    "Stress inside one status"
+    "Competing demands within a single status"
    ],
-   "key": "Stress inside one status",
+   "key": "Competing demands within a single status",
    "rationale": "Role strain comes from demands within one status.",
    "teks": [
     "4B"
@@ -522,7 +522,7 @@
    "key": "Power that people accept as rightful",
    "rationale": "Legitimate power is accepted. It may rest on law, tradition or a leader’s appeal.",
    "teks": [
-    "14C"
+    "14B"
    ],
    "teks_fit": "direct",
    "level": "foundational",
@@ -641,11 +641,11 @@
    "stem": "In one country, private owners run the stores and one ruler makes every law without elections. How should this country be described?",
    "options": [
     "Socialism and representative democracy",
-    "Free enterprise and autocracy",
+    "A free enterprise economy under an autocratic ruler",
     "Socialism and autocracy",
     "Free enterprise and representative democracy"
    ],
-   "key": "Free enterprise and autocracy",
+   "key": "A free enterprise economy under an autocratic ruler",
    "rationale": "Private owners means free enterprise. One ruler with little say for citizens means autocracy.",
    "teks": [
     "14A",
@@ -720,31 +720,25 @@
    ]
   },
   {
-   "stem": "A father is injured. He misses work, his daughter drives the younger children, and later the county hires more home aides. Which is the indirect consequence that reaches government?",
+   "stem": "In 1870 the Constitution barred race-based voting exclusions. Many Black citizens still faced barriers. In 1920 it barred exclusions based on sex. Which evidence would best distinguish expanded legal rights from participation?",
    "options": [
-    "The father misses work",
-    "The daughter drives the children",
-    "The county hires more home aides",
-    "The father is injured"
+    "Compare the wording of the two amendments by year.",
+    "Count how many states ratified each amendment.",
+    "Compare eligibility and turnout by group across both dates.",
+    "Compare national election totals without group data."
    ],
-   "key": "The county hires more home aides",
-   "rationale": "The injury and the new home routine come first. The county’s hiring is a later effect in another institution.",
+   "key": "Compare eligibility and turnout by group across both dates.",
+   "rationale": "Rights can expand while barriers remain. Comparing each group’s eligibility and turnout over time tests whether participation also changed.",
    "teks": [
-    "13C",
-    "15D"
+    "14C"
    ],
    "teks_fit": "direct",
    "level": "analysis",
    "taught": [
     {
      "deck": 5,
-     "page": 52,
-     "text": "A change at home can travel to schools, clinics and workplaces."
-    },
-    {
-     "deck": 5,
-     "page": 53,
-     "text": "The county hires more aides as requests grow."
+     "page": 56,
+     "text": "Voting rights grew to include Black men in 1870, women in 1920 and age 18 in 1971."
     }
    ]
   }
@@ -776,8 +770,8 @@
   {
    "stem": "What is a total institution?",
    "options": [
-    "A family with many relatives who share one home and most of their meals",
-    "A public place where large groups of strangers meet for one afternoon",
+    "An extended family sharing a home and most meals",
+    "A public space where strangers gather for one event",
     "A group that meets only online",
     "A place cut off from outside life that controls nearly the whole day"
    ],
@@ -801,10 +795,10 @@
    "options": [
     "A group of neighbors chats at a bus stop",
     "Three friends share a large pizza and tell jokes after a long game",
-    "A new worker learns by watching that people knock before entering",
+    "A new hire learns to knock by watching coworkers",
     "Two cousins play a new video game together all afternoon on Saturday"
    ],
-   "key": "A new worker learns by watching that people knock before entering",
+   "key": "A new hire learns to knock by watching coworkers",
    "rationale": "The worker is learning a rule of social life.",
    "teks": [
     "6A"
@@ -903,11 +897,11 @@
    "stem": "A singer says, “They hated me.” A friend says, “They were quiet for three seconds, then they clapped.” Why is the friend’s statement stronger evidence?",
    "options": [
     "It agrees with how the singer felt on stage",
-    "It reports what anyone could see and hear",
+    "It gives observable details",
     "It explains what the whole crowd was thinking",
     "It is kinder to the singer"
    ],
-   "key": "It reports what anyone could see and hear",
+   "key": "It gives observable details",
    "rationale": "The friend reports an observation. The singer gives an inference about what people thought.",
    "teks": [
     "6A"
@@ -925,12 +919,12 @@
   {
    "stem": "Two people join the army. One learns to read maps and keeps her old habits at home. The other gives up first names, privacy and his old schedule. Why does only the second case show resocialization?",
    "options": [
-    "Old norms are replaced instead of a skill being added",
+    "The second person replaces old norms instead of adding a skill",
     "The first person did not learn anything new",
     "Resocialization only happens to people who are forced",
     "Learning to read maps is harder than changing a schedule"
    ],
-   "key": "Old norms are replaced instead of a skill being added",
+   "key": "The second person replaces old norms instead of adding a skill",
    "rationale": "Resocialization replaces. New learning adds.",
    "teks": [
     "6C"
@@ -972,11 +966,11 @@
    "stem": "What is a master status?",
    "options": [
     "The status held by the leader of a formal group",
-    "The status that shapes how others see you most",
+    "Your most defining status",
     "The status that a person receives from a parent at birth",
     "The highest-paid job in a town"
    ],
-   "key": "The status that shapes how others see you most",
+   "key": "Your most defining status",
    "rationale": "A master status shapes how others see a person more than any other status.",
    "teks": [
     "4B"
@@ -995,11 +989,11 @@
    "stem": "Students learn to raise a hand, wait and move when a bell rings. No teacher lists these as a subject. What are they learning from?",
    "options": [
     "The formal curriculum",
-    "The juvenile justice system",
+    "A school’s grading system",
     "A reference group",
-    "The hidden curriculum"
+    "The school’s hidden curriculum"
    ],
-   "key": "The hidden curriculum",
+   "key": "The school’s hidden curriculum",
    "rationale": "The lesson comes from the routine of school.",
    "teks": [
     "15A"
@@ -1121,12 +1115,12 @@
    "stem": "An app shows upsetting videos first. The company says, “We only inform people.” Records show it earns more money the longer people stay. Which conclusion fits the evidence best?",
    "options": [
     "The app is neutral because a computer picks the posts",
-    "The order of posts serves the company’s profit",
+    "The company has a financial incentive to keep people watching",
     "The app exists to teach the formal curriculum",
     "The order of posts is random and has no purpose"
    ],
-   "key": "The order of posts serves the company’s profit",
-   "rationale": "The records connect the choice of posts to money. That supports the conflict view.",
+   "key": "The company has a financial incentive to keep people watching",
+   "rationale": "Longer viewing earns more money. That incentive may shape the feed, but the records alone do not prove why each video was chosen.",
    "teks": [
     "16C",
     "16D"
@@ -1224,12 +1218,12 @@
   {
    "stem": "A student council member has a meeting during his cousin’s wedding. Which change would turn this role conflict into no conflict at all?",
    "options": [
-    "Moving the meeting to another day",
+    "Rescheduling the meeting",
     "Inviting more people to the wedding",
     "Giving him a second task at the meeting",
     "Asking him to lead the meeting"
    ],
-   "key": "Moving the meeting to another day",
+   "key": "Rescheduling the meeting",
    "rationale": "The two statuses would no longer demand different things at the same time.",
    "teks": [
     "4B"
@@ -1328,11 +1322,11 @@
    "stem": "A town has more retired people and fewer workers each year. Clinics are full and the town collects less in work taxes. Which statement explains the pattern best?",
    "options": [
     "The town’s clinics caused people to retire",
-    "A change in population reached two institutions",
+    "An aging population affects both health care and government",
     "A change in schools reached the whole population",
     "Two people had different opinions about aging"
    ],
-   "key": "A change in population reached two institutions",
+   "key": "An aging population affects both health care and government",
    "rationale": "Aging raises demand for care and leaves fewer workers. That reaches health care and government.",
    "teks": [
     "12B",

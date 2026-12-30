@@ -29,9 +29,9 @@
     "A club that meets twice a month",
     "A bakery that opens early each morning of the week",
     "A high school that ends at four o’clock each day",
-    "A boot camp that controls nearly the whole day"
+    "A residential boot camp that controls nearly every daily routine"
    ],
-   "key": "A boot camp that controls nearly the whole day",
+   "key": "A residential boot camp that controls nearly every daily routine",
    "rationale": "A total institution is cut off from outside life and controls nearly the whole day.",
    "teks": [
     "6C"
@@ -51,10 +51,10 @@
    "options": [
     "A child learns to say “excuse me” from an aunt",
     "A new player learns where the team lines up",
-    "Two friends laugh together over an ice cream",
+    "Two friends sharing a laugh",
     "A visitor learns which side of the hall to walk on"
    ],
-   "key": "Two friends laugh together over an ice cream",
+   "key": "Two friends sharing a laugh",
    "rationale": "Socializing is spending time with people. The others all show someone learning a rule.",
    "teks": [
     "6A"
@@ -121,9 +121,9 @@
     "A home needs grandparents to count as a family",
     "Only a family with two parents at home can teach children norms",
     "A home must have a shared weekly dinner to count as a family",
-    "Single-parent families are common and can care for children"
+    "One parent can meet a child’s needs"
    ],
-   "key": "Single-parent families are common and can care for children",
+   "key": "One parent can meet a child’s needs",
    "rationale": "There are many family patterns. Sociologists ask what the family provides.",
    "teks": [
     "13A",
@@ -148,11 +148,11 @@
    "stem": "A new worker writes, “My boss closed her door as I walked by. She is angry with me.” Which revision keeps only the observation?",
    "options": [
     "My boss closed her door because she is angry",
-    "My boss closed her door as I walked by",
+    "My boss shut her door as I passed",
     "My boss does not like new workers",
     "My boss wanted me to see her close the door"
    ],
-   "key": "My boss closed her door as I walked by",
+   "key": "My boss shut her door as I passed",
    "rationale": "Closing the door was seen. The reason for it is an inference.",
    "teks": [
     "6A"
@@ -173,7 +173,7 @@
     "Both cases show a person adding a new skill to old habits",
     "Both cases show a person acting only on impulse",
     "The first prepares for a role and the second replaces an old life",
-    "The first replaces an old life and the second adds one small skill"
+    "The first replaces old routines and the second adds a skill"
    ],
    "key": "The first prepares for a role and the second replaces an old life",
    "rationale": "Anticipatory socialization prepares. Resocialization replaces.",
@@ -216,12 +216,12 @@
   {
    "stem": "Which is an achieved status?",
    "options": [
-    "Winning an election as team captain",
+    "Being elected team captain",
     "Being born in a certain country or city",
     "Being someone’s youngest granddaughter",
     "Being born the youngest child"
    ],
-   "key": "Winning an election as team captain",
+   "key": "Being elected team captain",
    "rationale": "An achieved status is earned or chosen.",
    "teks": [
     "4B"
@@ -287,10 +287,10 @@
    "options": [
     "Undefined status",
     "Biological growth",
-    "The search for self",
+    "The search for a personal identity",
     "Increased pressure at school"
    ],
-   "key": "The search for self",
+   "key": "The search for a personal identity",
    "rationale": "Trying out styles and groups is part of finding an identity.",
    "teks": [
     "7A"
@@ -419,8 +419,8 @@
    "stem": "Which phrase best defines a social institution?",
    "options": [
     "A short meeting where people vote on one problem",
-    "A single person who leads a large group of people for many years",
-    "A large public building where many people work or study each day",
+    "A leader who directs a large group for years",
+    "A building where many people work or study",
     "A lasting system of roles and rules that meets a basic need"
    ],
    "key": "A lasting system of roles and rules that meets a basic need",

@@ -22,8 +22,8 @@ def item_xml(title, n, q, points):
     ids = [str(5000 + n * 10 + k) for k in range(4)]
     para = lambda t: escape("<p>%s</p>" % escape(t))
     labels = "".join('<response_label ident="%s"><material><mattext texttype="text/plain">%s</mattext></material></response_label>' % (i, escape(o)) for i, o in zip(ids, q["options"]))
-    return ('<item ident="%s" title="TEKS %s · Question %d"><itemmetadata><qtimetadata>' % (uid(title, n, "item"), ", ".join(q["teks"]), n)
-        + field("question_type", "multiple_choice_question") + field("points_possible", points) + field("original_answer_ids", ",".join(ids))
+    return ('<item ident="%s" title="Question %d"><itemmetadata><qtimetadata>' % (uid(title, n, "item"), n)
+        + field("teks", ", ".join(q["teks"])) + field("question_type", "multiple_choice_question") + field("points_possible", points) + field("original_answer_ids", ",".join(ids))
         + field("assessment_question_identifierref", uid(title, n, "ref"))
         + '</qtimetadata></itemmetadata><presentation><material><mattext texttype="text/html">%s</mattext></material>' % para(q["stem"])
         + '<response_lid ident="response1" rcardinality="Single"><render_choice>%s</render_choice></response_lid></presentation>' % labels

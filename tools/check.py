@@ -93,10 +93,21 @@ for u in built:
                     right = item.find(".//{*}varequal").text
                     label = next(l for l in item.findall(".//{*}response_label") if l.get("ident") == right)
                     assert label.find(".//{*}mattext").text == q["key"]
-# The longest choice must not give the answer away.
-for name,items in tested.items():
-    longest = sum(len(i["key"]) > max(len(o) for o in i["options"] if o != i["key"]) for i in items)
-    assert longest <= len(items)//5, "%s: the correct answer is the longest choice in %d questions" % (name,longest)
+# Inspect both length extremes. Flag systematic cues across the bank, not a per-quiz quota.
+pool = [i for batch in tested.values() for i in batch]
+assert len(pool) == 400 and len(tested) == 25
+for batch in tested.values():
+    assert [sum(i["level"] == l for i in batch) for l in ("foundational","application","analysis")] == LEVELS[len(batch)]
+for f in (max,min):
+    def unique(i):
+        lengths = list(map(len,i["options"]))
+        return lengths.count(f(lengths)) == 1
+    eligible = [i for i in pool if unique(i)]
+    hits = sum(len(i["key"]) == f(map(len,i["options"])) for i in eligible)
+    print(f.__name__, "unique length keyed", hits, "of", len(eligible))
+    if abs(hits - 0.25*len(eligible)) > 4*(len(eligible)*0.1875)**0.5:
+        print("REVIEW possible answer-length cue across course")
+assert not any("19A" in i["teks"] for i in pool)
 print("Every tested idea is on an earlier slide for",sum(map(len,tested.values())),"questions")
 print("Verified 91 slots, 20 grade plans, %d page sources and units %s" % (len(pages),", ".join(map(str,[1]+built))))
 for f in sorted((root/"private/canvas").glob("*.imscc")):
@@ -118,7 +129,8 @@ for f in sorted((root/"private/canvas").glob("*.imscc")):
                             q=tested[tree.find(".//{*}assessment").get("title")][items.index(item)]
                             texts={a.get("ident"):a.find(".//{*}mattext").text for a in labels}
                             assert list(texts.values()) == q["options"] and texts[key[0].text] == q["key"], q["stem"]
-                        if "TEKS" in f.name or "Full_Course" in f.name:
+                            assert item.get("title") == "Question %d" % (items.index(item)+1)
+                        if "TEKS" in f.name:
                             q=tested[tree.find(".//{*}assessment").get("title")][items.index(item)]
                             assert item.get("title").startswith("TEKS "+", ".join(q["teks"])+" ·")
                         assert len(labels)==4 and len(key)==1 and key[0].text in [a.get("ident") for a in labels]

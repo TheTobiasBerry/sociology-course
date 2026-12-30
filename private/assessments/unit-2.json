@@ -27,8 +27,8 @@
    "stem": "What is a folkway?",
    "options": [
     "An everyday custom that seems odd or rude to break",
-    "A written rule that officers of the government enforce",
-    "A behavior so forbidden that most find it unthinkable",
+    "A written rule enforced by government",
+    "A deeply forbidden act that provokes disgust",
     "A reward given for following a rule"
    ],
    "key": "An everyday custom that seems odd or rude to break",
@@ -190,10 +190,10 @@
    "options": [
     "They were given a positive sanction",
     "They reject the school’s values",
-    "They do not share the symbol",
+    "They have yet to learn what the line symbolizes",
     "They are breaking a state law"
    ],
-   "key": "They do not share the symbol",
+   "key": "They have yet to learn what the line symbolizes",
    "rationale": "They already want to follow the rules. They missed the signal.",
    "teks": [
     "3B"
@@ -260,10 +260,10 @@
   {
    "stem": "What is cultural diffusion?",
    "options": [
-    "A group’s refusal to accept outsiders or any of their new ideas",
+    "The rejection of ideas from outside a group",
     "The spread of ideas or practices from one culture to another",
     "A tradition that never changes",
-    "A gap between a new technology and the older rules that cover it"
+    "A delay between new technology and updated rules"
    ],
    "key": "The spread of ideas or practices from one culture to another",
    "rationale": "Diffusion is the spread of ideas, objects or practices.",
@@ -330,12 +330,12 @@
   {
    "stem": "A community gives away its money and refuses to buy anything new because it rejects a culture of buying. What is this community?",
    "options": [
-    "A stereotype",
+    "A subculture sharing the dominant values",
     "A dominant culture",
-    "A counterculture",
+    "A counterculture opposing consumerism",
     "A cultural universal"
    ],
-   "key": "A counterculture",
+   "key": "A counterculture opposing consumerism",
    "rationale": "The group rejects a major value and lives another way.",
    "teks": [
     "5D"
@@ -475,10 +475,10 @@
    "options": [
     "A custom found in only one place or country",
     "A rule written by world leaders",
-    "A practice found in every known culture",
+    "A practice found in some form in every known culture",
     "A practice done exactly the same way everywhere"
    ],
-   "key": "A practice found in every known culture",
+   "key": "A practice found in some form in every known culture",
    "rationale": "A universal is a kind of practice found in every known culture.",
    "teks": [
     "3B"
@@ -566,11 +566,11 @@
    "stem": "Two countries mark a wedding. One uses a feast and dancing. The other uses a quiet tea ceremony. What do the two ceremonies show?",
    "options": [
     "Two unrelated cultural universals",
-    "Proof that one country has no customs",
+    "Evidence of cultural lag in both countries",
     "A lack of ritual in one country",
-    "Cultural variation in one universal"
+    "Different expressions of a cultural universal"
    ],
-   "key": "Cultural variation in one universal",
+   "key": "Different expressions of a cultural universal",
    "rationale": "Marking a wedding is shared. The form differs.",
    "teks": [
     "2D",
@@ -712,12 +712,12 @@
   {
    "stem": "Which item is part of material culture?",
    "options": [
-    "A fishing net",
+    "A handwoven fishing net",
     "A sense of honor",
     "A rule about sharing",
     "A belief in fairness"
    ],
-   "key": "A fishing net",
+   "key": "A handwoven fishing net",
    "rationale": "Material culture is made of physical things.",
    "teks": [
     "3A"
@@ -738,9 +738,9 @@
     "A reward that people receive for following an important rule",
     "An everyday custom that seems a little odd or rude to break",
     "An idea about what is important",
-    "A behavior so forbidden that most find it unthinkable"
+    "A deeply forbidden act"
    ],
-   "key": "A behavior so forbidden that most find it unthinkable",
+   "key": "A deeply forbidden act",
    "rationale": "A taboo is the most strongly forbidden behavior.",
    "teks": [
     "3A"
@@ -781,12 +781,12 @@
   {
    "stem": "A reporter must describe a crowd without judging it. Which sentence uses neutral words?",
    "options": [
-    "A crowd gathered outside city hall.",
+    "A crowd met at city hall.",
     "A mob invaded city hall.",
     "A violent gang swarmed around city hall.",
     "A wild horde trashed our poor city hall."
    ],
-   "key": "A crowd gathered outside city hall.",
+   "key": "A crowd met at city hall.",
    "rationale": "A neutral word describes without judging, such as “crowd.”",
    "teks": [
     "3A"
@@ -805,11 +805,11 @@
    "stem": "A shopper steals a bicycle. Neighbors say it was wrong, and the shopper is charged by the police. Which statement fits?",
    "options": [
     "The act broke a folkway and nothing else",
-    "The act was only a positive sanction",
-    "The act broke no norm",
-    "The act broke both a more and a law"
+    "The charge was an informal sanction",
+    "The act violated a law but no moral norm",
+    "The act violated both a moral norm and a law"
    ],
-   "key": "The act broke both a more and a law",
+   "key": "The act violated both a moral norm and a law",
    "rationale": "Theft carries moral weight and breaks a written rule.",
    "teks": [
     "3A",
@@ -828,12 +828,12 @@
   {
    "stem": "A team believes that everyone deserves a chance. The coach makes a rule that each player gets time on the field. How are the two connected?",
    "options": [
-    "The rule is a norm that puts a value into action",
+    "The rule expresses the team’s value",
     "The value is a law that creates the team",
     "The value is a sanction for breaking the team’s rule",
     "The rule is a symbol that takes the place of the value"
    ],
-   "key": "The rule is a norm that puts a value into action",
+   "key": "The rule expresses the team’s value",
    "rationale": "A norm turns a shared idea about what is good into a rule.",
    "teks": [
     "3B"
@@ -874,12 +874,12 @@
   {
    "stem": "A flag hangs at a stadium, on a uniform and at a funeral. People react differently each time. What explains the difference?",
    "options": [
-    "The meaning comes from people, not from the object",
+    "People give it meaning",
     "Symbols can work only inside the country that made them",
     "Objects have only one meaning",
     "The meaning is printed on the cloth by the flag’s maker"
    ],
-   "key": "The meaning comes from people, not from the object",
+   "key": "People give it meaning",
    "rationale": "The same object can carry different meanings in different settings.",
    "teks": [
     "3A"
@@ -920,12 +920,12 @@
   {
    "stem": "What is the dominant culture?",
    "options": [
-    "The culture with the most influence in a society",
+    "The most influential culture",
     "The culture that rejects a society’s major values",
     "The smallest group in a city",
     "The oldest culture still found in a region or a country"
    ],
-   "key": "The culture with the most influence in a society",
+   "key": "The most influential culture",
    "rationale": "Its values and norms have the most influence.",
    "teks": [
     "3C"
@@ -944,9 +944,9 @@
    "stem": "What does globalization mean?",
    "options": [
     "A rule that applies to one town",
-    "A tradition in one place that stays the same for many centuries",
+    "The preservation of customs in one community",
     "Growing connections among people and cultures around the world",
-    "A decision by one group to reject all ideas that come from outside"
+    "A group’s decision to reject outside ideas"
    ],
    "key": "Growing connections among people and cultures around the world",
    "rationale": "Globalization is the growing set of worldwide connections.",
@@ -1062,15 +1062,15 @@
    ]
   },
   {
-   "stem": "A city studies fights at a skate park. Which report treats the problem fairly?",
+   "stem": "A skate park logged three fights in 90 days, two after dark. No attendance data were collected. Which report stays within the evidence?",
    "options": [
-    "“One video proves that the whole skate park is dangerous.”",
-    "“Skaters are violent.”",
-    "“Fights happened on 3 of 90 days, mostly after dark.”",
-    "“Everyone in town already knows that skaters cause trouble.”"
+    "Two of three fights were at night, so each visit is riskier then.",
+    "Three fights in 90 days show most skaters have fought.",
+    "Of three fights in 90 days, two took place after dark.",
+    "Three fights in 90 days mean a fight occurs every 30 days."
    ],
-   "key": "“Fights happened on 3 of 90 days, mostly after dark.”",
-   "rationale": "An evidence-based pattern uses data and leaves room for exceptions.",
+   "key": "Of three fights in 90 days, two took place after dark.",
+   "rationale": "The log gives counts and times. It gives no number of visits, share of skaters involved or regular interval between fights.",
    "teks": [
     "5B",
     "5C"
@@ -1114,9 +1114,9 @@
     "Agreeing with every practice that any culture has ever had",
     "Refusing to study other cultures",
     "Judging a practice by the standards of your own culture",
-    "Trying to understand a practice within its own culture"
+    "Understanding a practice in its cultural context"
    ],
-   "key": "Trying to understand a practice within its own culture",
+   "key": "Understanding a practice in its cultural context",
    "rationale": "Cultural relativism seeks to understand first. It does not require approval.",
    "teks": [
     "2D"
@@ -1232,12 +1232,12 @@
   {
    "stem": "A student says every country handles religion the way the United States does. Which fact shows the claim is wrong?",
    "options": [
-    "People in many countries eat together",
-    "Every culture has music",
-    "Denmark has a national church",
+    "Many countries have several faith communities",
+    "Some families worship together every week",
+    "Denmark officially recognizes a national church",
     "The United States has many faiths"
    ],
-   "key": "Denmark has a national church",
+   "key": "Denmark officially recognizes a national church",
    "rationale": "The United States has no official religion, but some countries support one.",
    "teks": [
     "15E"

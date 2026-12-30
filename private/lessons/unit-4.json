@@ -187,7 +187,7 @@
   "tk": "If you could change one thing to lower the pressure to cheat, would you change the goal or the means?",
   "lk": "More winners, more tutors, more time, different goals. Ask which part of strain each fix targets.",
   "ah": "Five answers to one goal.",
-  "ai": "The goal is the scholarship. Drag one response beside each student.",
+  "ai": "The goal is the scholarship. Drag one response beside each student. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Conformity",
@@ -222,7 +222,12 @@
   "pat": "Pressure to break a rule grows when…",
   "x": "How could one broken rule make a boundary clearer for everyone?",
   "ob": "Use strain theory and the functionalist view to explain rule breaking.",
-  "sx": "When a cheater loses the prize, everyone sees which methods are out of bounds."
+  "sx": "When a cheater loses the prize, everyone sees which methods are out of bounds.",
+  "core": [
+   "STRAIN THEORY",
+   "INNOVATION",
+   "REBELLION"
+  ]
  },
  {
   "n": 4,
@@ -367,7 +372,7 @@
   "tk": "When could the count matter more than the rate?",
   "lk": "Hiring officers, planning jail beds, budgets. The count tells you workload. The rate tells you comparison.",
   "ah": "Find the rate.",
-  "ai": "Divide arrests by people, then multiply by 1,000. Drag each rate to its town.",
+  "ai": "Divide arrests by people, then multiply by 1,000. Drag each rate to its town. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "20 per 1,000",
@@ -402,7 +407,12 @@
   "pat": "A bigger count can mislead when…",
   "x": "Why might the town with more arrests have the lower arrest rate?",
   "ob": "Calculate a rate per 1,000 and use it to compare two towns.",
-  "sx": "It may have many more people, so the arrests are spread over a larger number."
+  "sx": "It may have many more people, so the arrests are spread over a larger number.",
+  "core": [
+   "ARREST COUNT",
+   "RATE PER 1,000",
+   "WHY USE A RATE"
+  ]
  },
  {
   "n": 7,
@@ -417,7 +427,7 @@
   "c": [
    [
     "POLICE RECORDS",
-    "Crimes police know about, plus arrests. A crime nobody reports is missing."
+    "Police record known crimes and arrests. Incidents they never learn of are missing."
    ],
    [
     "VICTIM SURVEY",
@@ -472,7 +482,8 @@
   "pat": "A number can fall without the problem falling when…",
   "x": "Write one claim that neither source can prove.",
   "ob": "Compare police records with the National Crime Victimization Survey.",
-  "sx": "“We know every crime that happened here last year.” Neither source counts everything."
+  "sx": "“We know every crime that happened here last year.” Neither source counts everything.",
+  "focus": "An officer sees a theft that no victim calls in. Could it enter police records? Yes. Contrast a theft known only to the victim. Ask which one a survey might add."
  },
  {
   "n": 8,
@@ -514,7 +525,7 @@
   "tk": "What one number would you ask for next to explain the North Park gap?",
   "lk": "Patrol hours, survey results, calls to police, jobs, age mix. Redirect any claim about what a group “is like” back to missing variables.",
   "ah": "What could explain it?",
-  "ai": "Drag each clue to the explanation it supports.",
+  "ai": "Drag each clue to the explanation it supports. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Reporting",
@@ -550,7 +561,12 @@
   "pat": "Two groups can have different rates because…",
   "x": "Name one missing variable that could change how you read this gap.",
   "ob": "Explain differences in crime and arrest rates without judging individuals.",
-  "sx": "Patrol hours. If officers spend more time in one area, they will find more there."
+  "sx": "Patrol hours. If officers spend more time in one area, they will find more there.",
+  "core": [
+   "REPORTING",
+   "ENFORCEMENT",
+   "GROUPS ARE NOT PEOPLE"
+  ]
  },
  {
   "n": 9,
@@ -592,7 +608,7 @@
   "tk": "Can one sentence serve two goals at once? Build an example.",
   "lk": "Prison with job training: incapacitation and rehabilitation. A public fine: retribution and deterrence.",
   "ah": "Name the goal.",
-  "ai": "Drag one goal beside each quote about the stolen guitar.",
+  "ai": "Drag one goal beside each quote about the stolen guitar. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Retribution",
@@ -627,7 +643,12 @@
   "pat": "You can tell the goal of a sentence by…",
   "x": "Match one action to its goal: a drug treatment program.",
   "ob": "Identify the parts of the justice system and match actions to four goals.",
-  "sx": "Rehabilitation. It is meant to help the person change."
+  "sx": "Rehabilitation. It is meant to help the person change.",
+  "core": [
+   "RETRIBUTION",
+   "DETERRENCE",
+   "REHABILITATION"
+  ]
  },
  {
   "n": 10,
@@ -772,7 +793,7 @@
   "tk": "If you could have only one, would you pick wealth, power or prestige? What would you lose?",
   "lk": "Trade-offs. A judge has power, a star has wealth, a nurse has prestige. Ask whether one can turn into another.",
   "ah": "Four kinds of rank.",
-  "ai": "Drag one label beside each person.",
+  "ai": "Drag one label beside each person. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Income",
@@ -807,7 +828,12 @@
   "pat": "A person can rank high in one way and low in another because…",
   "x": "Give one person who has prestige without wealth. How do you know?",
   "ob": "Tell income, wealth, power and prestige apart.",
-  "sx": "A volunteer coach everyone admires who rents a small apartment."
+  "sx": "A volunteer coach everyone admires who rents a small apartment.",
+  "core": [
+   "INCOME",
+   "WEALTH",
+   "SOCIOECONOMIC STATUS"
+  ]
  },
  {
   "n": 13,
@@ -849,7 +875,7 @@
   "tk": "A pro athlete earns more than a nurse. Which view explains it better? Where does it fall short?",
   "lk": "Functionalist: rare skill. Conflict: who owns the league. Ask which job a city would miss first.",
   "ah": "Which door is this?",
-  "ai": "Drag each case to the best box.",
+  "ai": "Drag each case to the best box. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Caste",
@@ -885,7 +911,12 @@
   "pat": "Hard work changes rank more when…",
   "x": "Compare two kinds of mobility in one or two sentences.",
   "ob": "Compare caste and class systems and two theories of stratification.",
-  "sx": "One lifetime: a cook becomes a doctor. Generations: a janitor’s child becomes a judge."
+  "sx": "One lifetime: a cook becomes a doctor. Generations: a janitor’s child becomes a judge.",
+  "core": [
+   "SOCIAL MOBILITY",
+   "FUNCTIONALIST VIEW",
+   "CONFLICT VIEW"
+  ]
  },
  {
   "n": 14,
@@ -927,7 +958,7 @@
   "tk": "Poverty hurts the family. How does it also cost the whole town?",
   "lk": "Missed school, sicker workers, fewer shoppers, higher emergency costs. Keep personal finances out of it.",
   "ah": "What kind of problem is it?",
-  "ai": "Drag each case to the best box.",
+  "ai": "Drag each case to the best box. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Absolute poverty",
@@ -963,7 +994,12 @@
   "pat": "The same paycheck can mean different things because…",
   "x": "Name one barrier to health care that is not about money.",
   "ob": "Define poverty and compare access to health care across places.",
-  "sx": "Distance. If the clinic is 90 miles away, a free visit still may not happen."
+  "sx": "Distance. If the clinic is 90 miles away, a free visit still may not happen.",
+  "core": [
+   "ABSOLUTE POVERTY",
+   "RELATIVE POVERTY",
+   "HEALTH CARE"
+  ]
  },
  {
   "n": 15,
@@ -1005,7 +1041,7 @@
   "tk": "Can a “nice” stereotype still do harm? Build a fictional example.",
   "lk": "“Elm Street kids are good at math” makes a struggling student hide it. Use made-up groups only.",
   "ah": "Head or hands?",
-  "ai": "Drag each case to the best box.",
+  "ai": "Drag each case to the best box. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Stereotype",
@@ -1041,7 +1077,12 @@
   "pat": "A judgment becomes discrimination when…",
   "x": "Point to the exact action that turns prejudice into discrimination.",
   "ob": "Contrast stereotype, prejudice, bias and discrimination.",
-  "sx": "Throwing the application away. Until then it was only an attitude."
+  "sx": "Throwing the application away. Until then it was only an attitude.",
+  "core": [
+   "STEREOTYPE",
+   "PREJUDICE",
+   "DISCRIMINATION"
+  ]
  },
  {
   "n": 16,
@@ -1083,7 +1124,7 @@
   "tk": "Banks once refused loans in marked neighborhoods. How could that still matter to a grandchild today?",
   "lk": "Homes build wealth. Less wealth, lower property taxes, weaker school funding, less to pass on.",
   "ah": "Law or custom?",
-  "ai": "Drag each case to the best box.",
+  "ai": "Drag each case to the best box. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "De jure: set by law",
@@ -1116,7 +1157,11 @@
   "pat": "A rule can end while its effects stay because…",
   "x": "Trace one path from an old rule to a present-day gap.",
   "ob": "Compare de jure and de facto discrimination and explain institutional racism.",
-  "sx": "No loans → fewer homes owned → less property tax → less school money."
+  "sx": "No loans → fewer homes owned → less property tax → less school money.",
+  "core": [
+   "DE JURE OR DE FACTO",
+   "INSTITUTIONAL RACISM"
+  ]
  },
  {
   "n": 17,
@@ -1158,7 +1203,7 @@
   "tk": "Half the room wants an open lottery for spots. Half wants to keep referrals. What compromise could both live with?",
   "lk": "Split the spots, post openings two weeks early, interview everyone who applies. Ask what each side gave up.",
   "ah": "Which door does it open?",
-  "ai": "Drag each fix to the problem it solves.",
+  "ai": "Drag each fix to the problem it solves. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Who hears about it",
@@ -1194,7 +1239,12 @@
   "pat": "Opportunity stays unequal when…",
   "x": "Test your explanation. What evidence would prove you wrong?",
   "ob": "Analyze how gender roles and referral networks affect opportunity.",
-  "sx": "If openings were posted everywhere and the group stayed 95% men, networks were not the main cause."
+  "sx": "If openings were posted everywhere and the group stayed 95% men, networks were not the main cause.",
+  "core": [
+   "GLASS CEILING",
+   "REFERRAL NETWORK",
+   "NEGOTIATION"
+  ]
  },
  {
   "n": 18,
@@ -1269,7 +1319,7 @@
   "tk": "Why do weak claims spread faster than careful ones?",
   "lk": "Emotion, speed, short words, fear. Ask how they would make a careful headline interesting.",
   "ah": "Find the flaw.",
-  "ai": "Drag the right question beside each headline.",
+  "ai": "Drag the right question beside each headline. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Count or rate?",
@@ -1308,7 +1358,12 @@
   "pat": "A claim survives a fact check when…",
   "x": "Write one defensible headline about arrests in a made-up town.",
   "ob": "Judge claims about crime and deviance against evidence.",
-  "sx": "“Pine made 20 arrests per 1,000 people last year. Unreported crime is not included.”"
+  "sx": "“Pine made 20 arrests per 1,000 people last year. The arrest rate cannot tell us how many crimes police never learned about.”",
+  "core": [
+   "COUNT OR RATE?",
+   "REPORTED OR REAL?",
+   "SAME TIME?"
+  ]
  },
  {
   "n": 20,

@@ -4,11 +4,11 @@
    "stem": "What is deviance?",
    "options": [
     "A penalty that a court or an official gives",
-    "Behavior that breaks a significant norm",
+    "Behavior that violates a significant group norm",
     "Behavior that most people secretly enjoy",
     "Behavior that is always against the law"
    ],
-   "key": "Behavior that breaks a significant norm",
+   "key": "Behavior that violates a significant group norm",
    "rationale": "Deviance breaks a norm that matters to a group. It may be legal or illegal.",
    "teks": [
     "9A"
@@ -194,10 +194,10 @@
    "options": [
     "What goal were the students chasing?",
     "Who earns money from the late rule?",
-    "How do people react to each student?",
+    "How do the labels affect how each student is treated?",
     "How does being late help the school?"
    ],
-   "key": "How do people react to each student?",
+   "key": "How do the labels affect how each student is treated?",
    "rationale": "Labeling theory looks at reactions to an act.",
    "teks": [
     "9A",
@@ -244,10 +244,10 @@
    "options": [
     "Murders that took place at home",
     "Thefts from stores and businesses",
-    "Crimes nobody reported to police",
+    "Personal thefts that police never learn about",
     "Arrests made in very small towns"
    ],
-   "key": "Crimes nobody reported to police",
+   "key": "Personal thefts that police never learn about",
    "rationale": "The survey asks people about crimes against them, including ones they never reported.",
    "teks": [
     "9B"
@@ -359,11 +359,11 @@
    "stem": "A town has 30 arrests for 1,000 people. A city has 300 arrests for 100,000 people. Which statement is correct?",
    "options": [
     "Both places have the same arrest rate",
-    "The town has the higher arrest rate",
+    "The town has more arrests per 1,000 residents",
     "The town has the higher arrest count",
     "The city has the higher arrest rate"
    ],
-   "key": "The town has the higher arrest rate",
+   "key": "The town has more arrests per 1,000 residents",
    "rationale": "The town’s rate is 30 per 1,000. The city’s rate is 3 per 1,000.",
    "teks": [
     "9B",
@@ -484,11 +484,11 @@
    "stem": "What is wealth?",
    "options": [
     "The ability to get your way when others object",
-    "Everything a person owns minus everything owed",
+    "The total value of a person’s assets minus their debts",
     "Money a person is paid each week, month or year",
     "The respect and honor that other people give"
    ],
-   "key": "Everything a person owns minus everything owed",
+   "key": "The total value of a person’s assets minus their debts",
    "rationale": "Wealth is what you own after debts are subtracted.",
    "teks": [
     "10A"
@@ -508,10 +508,10 @@
    "options": [
     "Discrimination is an attitude and prejudice is an action",
     "Discrimination and prejudice are two words for one idea",
-    "Discrimination is an action and prejudice is an attitude",
-    "Discrimination is always legal and prejudice is a crime"
+    "Discrimination involves action and prejudice involves an attitude",
+    "Discrimination is a belief and prejudice is a legal penalty"
    ],
-   "key": "Discrimination is an action and prejudice is an attitude",
+   "key": "Discrimination involves action and prejudice involves an attitude",
    "rationale": "Prejudice is judging people before you know them. Discrimination is treating them unfairly.",
    "teks": [
     "11B"
@@ -695,15 +695,15 @@
    ]
   },
   {
-   "stem": "A city says, “High pay brings skilled people to vital jobs like surgery.” Which fact would a conflict theorist use to challenge this?",
+   "stem": "A city says high salaries attract talent to surgery. Which finding most strongly supports a conflict theorist’s criticism of how surgeons are selected?",
    "options": [
-    "Only wealthy families can pay for surgeon training",
-    "Surgeons save many lives in the city each year",
-    "More students are signing up for science classes",
-    "Skilled people applied for the job from many towns"
+    "Applicants with equal scores enter training more often if wealthy.",
+    "Applications rise after the city increases surgeons’ salaries.",
+    "Graduates choose jobs that repay their education loans.",
+    "More local graduates stay after a hospital raises pay."
    ],
-   "key": "Only wealthy families can pay for surgeon training",
-   "rationale": "The conflict view says people at the top use wealth to keep their place.",
+   "key": "Applicants with equal scores enter training more often if wealthy.",
+   "rationale": "A gap among equally qualified candidates suggests wealth can protect access to high-paying positions.",
    "teks": [
     "10C",
     "19B"
@@ -756,12 +756,12 @@
   {
    "stem": "What is social control?",
    "options": [
-    "The ways a group gets people to follow its norms",
+    "The formal and informal ways a group encourages people to follow norms",
     "The pressure to win when the rules seem unfair",
     "The ways a family moves up to a higher social class",
     "The ways a survey chooses the people it will question"
    ],
-   "key": "The ways a group gets people to follow its norms",
+   "key": "The formal and informal ways a group encourages people to follow norms",
    "rationale": "Social control keeps people following norms.",
    "teks": [
     "9A"
@@ -855,10 +855,10 @@
    "options": [
     "The student cheated because of an old nickname",
     "The rule exists to protect people who have power",
-    "The reaction to deviance can show where limits are",
+    "The response to cheating clarifies the group’s boundaries",
     "The student will now start to live up to a bad label"
    ],
-   "key": "The reaction to deviance can show where limits are",
+   "key": "The response to cheating clarifies the group’s boundaries",
    "rationale": "Functionalists look at how deviance and the reaction to it can serve society.",
    "teks": [
     "9A",
@@ -974,7 +974,7 @@
    ]
   },
   {
-   "stem": "A woman’s phone was stolen. She never called police, but she told a survey worker about it. Where could this crime appear?",
+   "stem": "A woman tells an NCVS interviewer about a phone theft. Police never learn about it. Which source could include the theft?",
    "options": [
     "In the NCVS only",
     "In both sources",
@@ -997,7 +997,7 @@
     {
      "deck": 6,
      "page": 23,
-     "text": "Crimes police know about, plus arrests. A crime nobody reports is missing."
+     "text": "Police record known crimes and arrests. Incidents they never learn of are missing."
     }
    ]
   },
@@ -1129,9 +1129,9 @@
     "Fewer members than any other group",
     "Members who all live in the same area",
     "A shared language, food and music",
-    "Less power and unequal treatment"
+    "Unequal treatment and less power in society"
    ],
-   "key": "Less power and unequal treatment",
+   "key": "Unequal treatment and less power in society",
    "rationale": "The term is about power, not size.",
    "teks": [
     "11A"
@@ -1279,15 +1279,15 @@
    ]
   },
   {
-   "stem": "Country A covers every resident’s medical bills. In Country B, many people get insurance from a job. A worker in Country B loses her job. What may happen?",
+   "stem": "Country A covers residents regardless of employment. In Country B, a worker has insurance only through her job. She is laid off. Both countries have a nearby clinic. Which difference could delay her care in B?",
    "options": [
-    "Her nearest clinic will move farther away",
-    "She may lose coverage and put off care",
-    "She will be covered the same way as Country A",
-    "Her country will stop having any clinics"
+    "Her travel time rises when her employment ends.",
+    "Losing coverage could make the same visit unaffordable.",
+    "The clinic must cut its hours when a worker loses a job.",
+    "Living nearby gives her the same coverage as in A."
    ],
-   "key": "She may lose coverage and put off care",
-   "rationale": "When coverage depends on a job, losing the job can block care.",
+   "key": "Losing coverage could make the same visit unaffordable.",
+   "rationale": "Coverage can change the cost of care even where a clinic is nearby.",
    "teks": [
     "12C",
     "10D"
@@ -1298,24 +1298,19 @@
     {
      "deck": 6,
      "page": 48,
-     "text": "Many wealthy nations cover everyone. The U.S. mixes private insurance and public programs."
-    },
-    {
-     "deck": 6,
-     "page": 50,
-     "text": "Having a clinic in town does not mean everyone can use it. Cost, time and coverage can still block care."
+     "text": "Access to care needs four things: a place nearby, an open time, a price you can pay and coverage."
     }
    ]
   },
   {
    "stem": "An owner’s children get the top jobs in a firm year after year. Which sentence states the two theories correctly?",
    "options": [
-    "Both theories say that the children must have earned every one of the jobs by skill.",
-    "Conflict theorists see protected advantage. Functionalists ask if rewards drew skill.",
-    "Both theories say that power and wealth never affect who gets the top jobs in a firm.",
+    "Both theories focus on whether the children have the required skills.",
+    "Conflict theorists see inherited advantage. Functionalists ask if rewards attract skill.",
+    "Both theories ask how the family keeps outsiders from getting top jobs.",
     "Functionalists see protected advantage. Conflict theorists ask if rewards drew skill."
    ],
-   "key": "Conflict theorists see protected advantage. Functionalists ask if rewards drew skill.",
+   "key": "Conflict theorists see inherited advantage. Functionalists ask if rewards attract skill.",
    "rationale": "The conflict view looks at power. The functionalist view looks at rewards that draw skilled people.",
    "teks": [
     "10C",
@@ -1339,12 +1334,12 @@
   {
    "stem": "A school program is open to everyone. News about it passes only between current families, so the students stay nearly all one race. Nobody meant to leave others out. Which conclusion is best supported?",
    "options": [
-    "A routine can cause unequal results without bad intent",
+    "A routine can create unintended inequality",
     "Unequal results always prove that a person is prejudiced",
     "The program must be fair because its rules say so",
     "A law must be keeping the other families out of the program"
    ],
-   "key": "A routine can cause unequal results without bad intent",
+   "key": "A routine can create unintended inequality",
    "rationale": "A routine in an institution can produce unequal results by race even when nobody planned it.",
    "teks": [
     "11E",

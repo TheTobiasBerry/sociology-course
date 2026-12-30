@@ -5,10 +5,10 @@
    "options": [
     "People divided by land area",
     "Arrivals minus departures",
-    "Births minus deaths",
-    "Deaths plus departures"
+    "Births minus deaths over the same period",
+    "Deaths plus departures during the year"
    ],
-   "key": "Births minus deaths",
+   "key": "Births minus deaths over the same period",
    "rationale": "Natural change compares births with deaths.",
    "teks": [
     "17A"
@@ -124,12 +124,12 @@
   {
    "stem": "Town C has a record harvest, open roads and a steady population. Hunger rises after its largest factory closes. Which explanation fits the evidence best?",
    "options": [
-    "Families lost pay, so they cannot afford food",
+    "Lost wages put food out of reach despite a good harvest",
     "The population grew faster than the harvest",
     "Trucks cannot carry the harvest into town",
     "Farms grew much less food than they did last year"
    ],
-   "key": "Families lost pay, so they cannot afford food",
+   "key": "Lost wages put food out of reach despite a good harvest",
    "rationale": "Supply, transport and population are ruled out, which leaves price and wages.",
    "teks": [
     "17B",
@@ -203,9 +203,9 @@
     "Leaders and weekly meetings take shape",
     "The movement fades after it wins or splits",
     "The movement opens offices and hires staff",
-    "People notice a problem and begin to talk"
+    "People start discussing a problem"
    ],
-   "key": "People notice a problem and begin to talk",
+   "key": "People start discussing a problem",
    "rationale": "Little is organized yet during emergence.",
    "teks": [
     "18A"
@@ -384,12 +384,12 @@
   {
    "stem": "Two neighborhoods are equally upset about a noisy highway. Only the one with a lawyer, a meeting hall and a mailing list wins a sound wall. Which conclusion is best supported?",
    "options": [
-    "Resources, not anger, explain the difference",
+    "The key difference is resources",
     "The two groups must have used the same plan",
     "The quiet neighborhood must not mind the noise",
     "Anger, not resources, explains the difference"
    ],
-   "key": "Resources, not anger, explain the difference",
+   "key": "The key difference is resources",
    "rationale": "Both had the same grievance. Only one had what it needed to act.",
    "teks": [
     "18B",
@@ -439,10 +439,10 @@
    "options": [
     "Building a new tool from several old parts",
     "Spreading an idea to other groups",
-    "Finding something that already existed",
+    "Recognizing something that was already present",
     "Writing a rule for a new tool"
    ],
-   "key": "Finding something that already existed",
+   "key": "Recognizing something that was already present",
    "rationale": "Discovery finds something that was already there.",
    "teks": [
     "18C"
@@ -553,16 +553,15 @@
   {
    "stem": "A kindness campaign gets 20,000 likes. A teacher wants to know if students act differently. Which evidence would help most?",
    "options": [
-    "A count of reported fights before and after the campaign",
+    "Comparable school fight reports from before and after the campaign",
     "A list of the famous people who shared the campaign",
     "A survey about whether students liked the poster’s colors",
     "A count of likes in the first week and the second week"
    ],
-   "key": "A count of reported fights before and after the campaign",
+   "key": "Comparable school fight reports from before and after the campaign",
    "rationale": "Behavior change is what people do differently, counted before and after.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",
@@ -585,8 +584,7 @@
    "key": "It names one cause when several were at work",
    "rationale": "Population and the natural environment also cause social change.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",

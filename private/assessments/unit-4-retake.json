@@ -4,11 +4,11 @@
    "stem": "Which act is deviant but not a crime?",
    "options": [
     "Robbing a store late at night",
-    "Shouting during a silent ceremony",
+    "Yelling in a silent ceremony",
     "Painting a city bus without permission",
     "Stealing a bike from a school rack"
    ],
-   "key": "Shouting during a silent ceremony",
+   "key": "Yelling in a silent ceremony",
    "rationale": "Shouting breaks a norm but no written law. The others break the law.",
    "teks": [
     "9A"
@@ -34,9 +34,9 @@
     "Following a norm to win a prize or an award",
     "Breaking a norm to reach an important goal",
     "Following a norm because an officer is nearby",
-    "Following a norm because you believe in it"
+    "Following a norm because you accept it as right"
    ],
-   "key": "Following a norm because you believe in it",
+   "key": "Following a norm because you accept it as right",
    "rationale": "Internal control works even when nobody is watching.",
    "teks": [
     "9A"
@@ -129,11 +129,11 @@
    "stem": "Someone paints over a town mural. People argue, and soon everyone agrees that murals should be protected. How would a functionalist explain this?",
    "options": [
     "The painter had a goal but no accepted way to reach it",
-    "The reaction made a shared limit clearer",
+    "It clarified a shared limit",
     "The painter accepted a bad label",
     "People with power used the rule to gain money"
    ],
-   "key": "The reaction made a shared limit clearer",
+   "key": "It clarified a shared limit",
    "rationale": "Functionalists say the reaction to deviance shows where the limits are.",
    "teks": [
     "9A",
@@ -152,7 +152,7 @@
   {
    "stem": "Two people walk out of a store without paying. Which evidence would best support labeling theory over the conflict view?",
    "options": [
-    "Store owners wrote the rule to protect their profit from poor customers",
+    "Store owners wrote the rule to protect their profits",
     "The rule is enforced only against people with little money or power",
     "The two people wanted items that they had no honest way to buy",
     "Staff called one “forgetful” and the other “a thief” for the same act"
@@ -182,11 +182,11 @@
    "stem": "How is recidivism often measured?",
    "options": [
     "By the total number of police officers in each town",
-    "By rearrest after an earlier arrest or sentence",
+    "By tracking new arrests over a defined period after release",
     "By the total cost of a trial and a sentence",
     "By the number of people who answer a survey"
    ],
-   "key": "By rearrest after an earlier arrest or sentence",
+   "key": "By tracking new arrests over a defined period after release",
    "rationale": "Recidivism is repeat offending, often counted as rearrest.",
    "teks": [
     "9C"
@@ -272,7 +272,7 @@
     {
      "deck": 6,
      "page": 23,
-     "text": "Crimes police know about, plus arrests. A crime nobody reports is missing."
+     "text": "Police record known crimes and arrests. Incidents they never learn of are missing."
     }
    ]
   },
@@ -318,7 +318,7 @@
     {
      "deck": 6,
      "page": 23,
-     "text": "Crimes police know about, plus arrests. A crime nobody reports is missing."
+     "text": "Police record known crimes and arrests. Incidents they never learn of are missing."
     },
     {
      "deck": 6,
@@ -330,12 +330,12 @@
   {
    "stem": "Program G counts only new convictions. Program H counts every rearrest. Program G reports the lower number. What is the best conclusion?",
    "options": [
-    "The measures differ, so the numbers do not settle it",
+    "Different definitions prevent a fair comparison of the rates",
     "Program H works better because it counts more events",
     "The follow-up times differ, so the test is unfair",
     "Program G works better because its number is lower"
    ],
-   "key": "The measures differ, so the numbers do not settle it",
+   "key": "Different definitions prevent a fair comparison of the rates",
    "rationale": "Rearrest and reconviction are different counts, so the numbers cannot be compared directly.",
    "teks": [
     "9C",
@@ -357,9 +357,9 @@
     "Higher rates mean that most men are arrested",
     "Men and women have the same arrest rates",
     "Arrest rates count every crime in the country",
-    "A group rate cannot show what one man did"
+    "A rate cannot prove individual conduct"
    ],
-   "key": "A group rate cannot show what one man did",
+   "key": "A rate cannot prove individual conduct",
    "rationale": "A group rate says nothing certain about one person.",
    "teks": [
     "9B",
@@ -549,15 +549,15 @@
    ]
   },
   {
-   "stem": "A child born in a wealthy nation is likely to get more schooling and better care than a child born in a very poor one. What does this show?",
+   "stem": "Two workers leave jobs to care for relatives. In East, coverage depends on residency. In West, the worker’s job plan ends and she has no other insurance. Both clinics charge uninsured patients full price. Who faces a new cost barrier?",
    "options": [
-    "De jure segregation",
-    "Positive deviance",
-    "Global inequality",
-    "Internal control"
+    "The worker in East, because leaving a job ends residency.",
+    "Both workers, because both have left paid employment.",
+    "The worker in West, because her coverage ended with her job.",
+    "Neither worker, because each can still reach a clinic."
    ],
-   "key": "Global inequality",
-   "rationale": "Nations differ in income, and birthplace shapes health and schooling.",
+   "key": "The worker in West, because her coverage ended with her job.",
+   "rationale": "East ties coverage to residency. In West, losing the job leaves the worker paying full price for care.",
    "teks": [
     "12C",
     "10D"
@@ -568,7 +568,7 @@
     {
      "deck": 6,
      "page": 48,
-     "text": "Nations differ widely in income, so birthplace shapes health and schooling."
+     "text": "Access to care needs four things: a place nearby, an open time, a price you can pay and coverage."
     }
    ]
   },
@@ -602,9 +602,9 @@
     "The applicants did not want the job",
     "A current law must require the unequal results",
     "Without prejudice, the results must always be fair",
-    "A routine can produce unequal results by race"
+    "A routine can widen racial gaps"
    ],
-   "key": "A routine can produce unequal results by race",
+   "key": "A routine can widen racial gaps",
    "rationale": "Institutional racism is about rules and routines, not one person’s attitude.",
    "teks": [
     "11E",

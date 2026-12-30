@@ -173,7 +173,7 @@
   "tk": "Which unwritten rule would you make into a law? Who would it help, and who would it hurt?",
   "lk": "Students may pick phone manners or cutting. Push on who would enforce it and what the penalty would be.",
   "ah": "Folkway, more or law?",
-  "ai": "Drag each case to the best fit. Be ready to defend one that could go in two boxes.",
+  "ai": "Drag each case to the best fit. Be ready to defend one that could go in two boxes. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Folkway",
@@ -209,7 +209,12 @@
   "pat": "A folkway becomes a more when…",
   "x": "Why can’t outrage alone prove that something is illegal?",
   "ob": "Tell folkways, mores and laws apart by what kind of rule was broken.",
-  "sx": "People can be furious about a betrayal that no law covers."
+  "sx": "People can be furious about a betrayal that no law covers.",
+  "core": [
+   "FOLKWAY",
+   "MORE (MOR-AY)",
+   "LAW"
+  ]
  },
  {
   "n": 4,
@@ -251,7 +256,7 @@
   "tk": "Which core American value shows up most at our school? Which one do we only talk about?",
   "lk": "Achievement shows up in rankings and trophies. Equality may be claimed more than practiced. Ask for evidence.",
   "ah": "Build the chain.",
-  "ai": "Put the moment of silence in order: value, norm, symbol, sanction.",
+  "ai": "Put the moment of silence in order: value, norm, symbol, sanction. Work in pairs. Split the items, compare answers and defend one decision together.",
   "o": [
    "We respect people who have died.",
    "Stay silent for one minute.",
@@ -270,7 +275,12 @@
   "pat": "When a symbol is not shared, people may…",
   "x": "Predict one consequence if newcomers never learn the signal.",
   "ob": "Connect a value to a norm, a symbol and a sanction.",
-  "sx": "Newcomers may talk, get frowned at and never learn why."
+  "sx": "Newcomers may talk, get frowned at and never learn why.",
+  "core": [
+   "VALUE",
+   "POSITIVE SANCTION",
+   "NEGATIVE SANCTION"
+  ]
  },
  {
   "n": 5,
@@ -345,7 +355,7 @@
   "tk": "How might a rule about being on time or showing respect differ between teens and retirees in the same hobby?",
   "lk": "Older members may expect greetings or titles. Teens may expect fast replies. Keep it to norms and avoid ranking groups.",
   "ah": "Decode the group.",
-  "ai": "Drag each clue to the group it fits. Some clues fit both.",
+  "ai": "Drag each clue to the group it fits. Some clues fit both. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Robotics team",
@@ -381,7 +391,12 @@
   "pat": "A group is a subculture when its members share…",
   "x": "Name one piece of evidence that goes beyond clothing.",
   "ob": "Use evidence other than clothing to identify a subculture.",
-  "sx": "They have a finish-line rule that every member follows."
+  "sx": "They have a finish-line rule that every member follows.",
+  "core": [
+   "SUBCULTURE",
+   "DOMINANT CULTURE",
+   "JARGON"
+  ]
  },
  {
   "n": 7,
@@ -557,7 +572,7 @@
   "tk": "If a student opened a time capsule from your lunch table in fifty years, what would confuse them?",
   "lk": "Phones, energy drinks, seating patterns. Ask what would still make sense to them.",
   "ah": "School lunch across time.",
-  "ai": "Drag each card. Use the third box when the evidence cannot support the claim.",
+  "ai": "Drag each card. Use the third box when the evidence cannot support the claim. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Change",
@@ -593,7 +608,12 @@
   "pat": "As a tradition travels, people usually…",
   "x": "Give one change and one continuity in how people eat at school.",
   "ob": "Compare a tradition at two dates and limit a claim to the evidence.",
-  "sx": "The menu has changed, but we still eat in the same friend groups."
+  "sx": "The menu has changed, but we still eat in the same friend groups.",
+  "core": [
+   "CONTINUITY",
+   "CULTURAL DIFFUSION",
+   "CULTURAL LAG"
+  ]
  },
  {
   "n": 10,
@@ -668,7 +688,7 @@
   "tk": "If you could swap one of our celebrations for one from another place, which would you trade? What need would the new one still meet?",
   "lk": "Students may trade prom or birthdays. Push past fun to the need: belonging, thanks, growing up.",
   "ah": "Which universal is it?",
-  "ai": "Drag one universal beside each example.",
+  "ai": "Drag one universal beside each example. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Language",
@@ -707,7 +727,12 @@
   "pat": "A universal is the category. A variation is…",
   "x": "Give two different forms of one cultural universal.",
   "ob": "Name a cultural universal and two of its variations.",
-  "sx": "Greetings are universal. Some people bow and others shake hands."
+  "sx": "Greetings are universal. Some people bow and others shake hands.",
+  "core": [
+   "CULTURAL UNIVERSAL",
+   "CULTURAL VARIATION",
+   "RITUAL"
+  ]
  },
  {
   "n": 12,
@@ -816,7 +841,7 @@
   "tk": "What gives people a sense of belonging in our town? What would be missing if it disappeared?",
   "lk": "Teams, faith groups, clubs, family dinners. Never ask what a student believes. Let them talk about the town.",
   "ah": "What need does it meet?",
-  "ai": "Drag each scene to the need it shows best.",
+  "ai": "Drag each scene to the need it shows best. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Belonging",
@@ -859,7 +884,12 @@
   "pat": "A shared ritual can help people by…",
   "x": "What did the flood example show about community support?",
   "ob": "Explain needs that religion can meet without judging beliefs.",
-  "sx": "Three groups with different beliefs all gave practical support."
+  "sx": "Three groups with different beliefs all gave practical support.",
+  "core": [
+   "RELIGION",
+   "SACRED",
+   "FOUR NEEDS RELIGION CAN MEET"
+  ]
  },
  {
   "n": 14,
@@ -969,6 +999,7 @@
   "pat": "To decode a tradition, connect…",
   "x": "Name one value, one symbol and one norm from a tradition you know.",
   "ob": "Decode an unfamiliar tradition by linking its value, symbol and norm.",
-  "sx": "Value: thanks. Symbol: a senior rose. Norm: seniors walk first."
+  "sx": "Value: thanks. Symbol: a senior rose. Norm: seniors walk first.",
+  "focus": "Protect both examples. Have partners give two readings of the same ritual, then trace how changing one tradition affects another. Ask which unfamiliar cue could cause culture shock."
  }
 ]

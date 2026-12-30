@@ -21,17 +21,18 @@
           "page": 2,
           "text": "A shared expectation for how to act."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What does urbanization describe?",
       "options": [
         "A shift from farming to raising herds of livestock",
-        "A growing share of people in towns and cities",
+        "A growing share of the population living in towns and cities",
         "A growing share of workers who use machinery",
         "A shift from wages to barter"
       ],
-      "key": "A growing share of people in towns and cities",
+      "key": "A growing share of the population living in towns and cities",
       "rationale": "Urbanization concerns where people live.",
       "teks": [
         "2C",
@@ -44,7 +45,8 @@
           "page": 6,
           "text": "A growing share of people live in towns and cities."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What does the sociological imagination connect?",
@@ -67,7 +69,8 @@
           "page": 10,
           "text": "linking personal experience to wider social conditions"
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Which study focuses most directly on a social pattern?",
@@ -90,7 +93,8 @@
           "page": 2,
           "text": "It compares choices across groups of people."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A community earns most of its living moving herds to seasonal pasture. Which description fits?",
@@ -112,7 +116,8 @@
           "page": 10,
           "text": "Raise animals and move herds to pasture."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A town replaces home weaving with mills. Which change shows an effect on another institution?",
@@ -135,17 +140,18 @@
           "page": 6,
           "text": "When one institution changes, others adjust."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Students lower their voices in the library without seeing a sign. What best explains their coordination?",
       "options": [
-        "An informal norm",
+        "An unwritten group norm",
         "A production method",
         "An individual reflex",
         "A population shift"
       ],
-      "key": "An informal norm",
+      "key": "An unwritten group norm",
       "rationale": "They follow a learned expectation.",
       "teks": [
         "3A",
@@ -158,7 +164,8 @@
           "page": 2,
           "text": "We follow an informal norm even when no sign or written rule tells us to."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A student wonders whether a missed shift reflects a wider issue. Which step uses sociological imagination?",
@@ -181,7 +188,8 @@
           "page": 10,
           "text": "check whether the same thing is happening to many people after the same change"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Late arrivals rise from 5 to 15 among 50 riders on a changed route and stay at 5 among 50 on another. Which conclusion is strongest?",
@@ -204,7 +212,8 @@
           "page": 12,
           "text": "The schedule is a possible factor, not proof yet."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A claim says factory schedules changed household routines. Which evidence best tests it?",
@@ -227,7 +236,8 @@
           "page": 12,
           "text": "Then compare with a similar place where nothing changed."
         }
-      ]
+      ],
+      "level": "analysis"
     }
   ],
   "Check 2 · Theorists": [
@@ -252,7 +262,8 @@
           "page": 10,
           "text": "Social integration: the bonds that link people to a group."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Who promoted positivism as an approach to society?",
@@ -274,17 +285,18 @@
           "page": 2,
           "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "In Marx’s account, who are the proletariat?",
       "options": [
         "Officials who carry out government rules",
-        "Workers who sell their labor for wages",
+        "Workers who earn wages by selling their labor",
         "Owners of productive capital",
         "Scholars who compare institutions"
       ],
-      "key": "Workers who sell their labor for wages",
+      "key": "Workers who earn wages by selling their labor",
       "rationale": "The distinction concerns the relation to production.",
       "teks": [
         "1B",
@@ -297,7 +309,8 @@
           "page": 6,
           "text": "The proletariat sell their labor for wages."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A researcher compares a city’s promise of equality with whom its clubs actually admit. Whose approach is most directly illustrated?",
@@ -319,7 +332,8 @@
           "page": 2,
           "text": "Compared a society’s stated ideals with what people actually experience."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A shipping strike stalls stores and restaurants. Which model emphasizes their dependence on specialized parts?",
@@ -341,7 +355,8 @@
           "page": 6,
           "text": "The organism analogy: institutions are specialized parts, like organs in a body."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Which inquiry most closely follows Du Bois’s neighborhood research?",
@@ -363,7 +378,8 @@
           "page": 14,
           "text": "He combined maps, local records and interviews to investigate racial barriers."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A club replaces personal invitations with ranked application scores. Which process does this illustrate?",
@@ -385,7 +401,8 @@
           "page": 10,
           "text": "Rationalization: scores, rules and set steps replace personal choice."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Owners increase dividends while refusing wage increases. Which question best follows Marx?",
@@ -407,7 +424,8 @@
           "page": 6,
           "text": "Marx asked: who controls the gains?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Two groups both average 12 minutes of travel. One has times of 12, 12, 12 and the other 4, 4, 28. What is lost by reporting only means?",
@@ -429,7 +447,8 @@
           "page": 14,
           "text": "Two groups can share a mean and have very different ranges."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A team adds a bonding dinner and a formal ranking system. Which evidence best separates the purposes of the two changes?",
@@ -457,7 +476,8 @@
           "page": 10,
           "text": "Rationalization: do different judges reach the same score?"
         }
-      ]
+      ],
+      "level": "analysis"
     }
   ],
   "Check 3 · Perspectives and methods": [
@@ -482,7 +502,8 @@
           "page": 2,
           "text": "Symbolic interactionism studies the shared meanings people build in everyday interactions."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What is a manifest function?",
@@ -505,7 +526,8 @@
           "page": 6,
           "text": "An intended consequence."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Which condition makes a survey anonymous to the researcher?",
@@ -528,7 +550,8 @@
           "page": 14,
           "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A dance brings new students into friendship groups. Which question best fits functionalism?",
@@ -555,17 +578,18 @@
           "page": 2,
           "text": "How does this strengthen ties or keep the school running?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Two clubs compete for one practice room. Which evidence best serves a conflict theorist?",
       "options": [
         "How often the floor is cleaned",
         "What colors the teams wear",
-        "Who votes on the room schedule",
+        "Which club controls the vote on room access",
         "How members greet each other"
       ],
-      "key": "Who votes on the room schedule",
+      "key": "Which club controls the vote on room access",
       "rationale": "Voting authority bears on resource allocation.",
       "teks": [
         "15A",
@@ -583,7 +607,8 @@
           "page": 2,
           "text": "Who controls the money, the space or the schedule?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Which method best measures how many riders actually use the rear door?",
@@ -605,7 +630,8 @@
           "page": 10,
           "text": "Watches and counts what people actually do."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A coach wants to learn why players avoid optional practice. Which method best allows follow-up questions?",
@@ -627,14 +653,15 @@
           "page": 10,
           "text": "Explores a person’s reasons and allows follow-up questions."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Which procedure best protects voluntary participation?",
       "options": [
         "Require public explanations for declining.",
         "Offer an equivalent activity without loss of credit.",
-        "Allow only participants to earn the day’s class credit.",
+        "Give class credit only to participants.",
         "Send the coach a list of students who decline."
       ],
       "key": "Offer an equivalent activity without loss of credit.",
@@ -650,7 +677,8 @@
           "page": 14,
           "text": "Offer an equal alternative so saying no costs nothing."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A club polls only members using “Do you support our excellent program?” Which change addresses both main problems?",
@@ -678,7 +706,8 @@
           "page": 10,
           "text": "The question does not hint at an answer."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Volunteers who attend tutoring earn higher grades. Why is a causal claim premature?",
@@ -700,7 +729,8 @@
           "page": 12,
           "text": "A third factor may drive both. Rule it out before you make a causal claim."
         }
-      ]
+      ],
+      "level": "analysis"
     }
   ],
   "Unit 1 exam · The Social Lab": [
@@ -710,7 +740,7 @@
         "Industrialization",
         "Urbanization",
         "Rationalization",
-        "Social integration"
+        "Integration"
       ],
       "key": "Industrialization",
       "rationale": "Industrialization changes how goods are produced.",
@@ -725,17 +755,18 @@
           "page": 6,
           "text": "Work shifts from making goods by hand to making them with machines in factories."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What is a social institution?",
       "options": [
         "A temporary gathering of many strangers in the same public place",
         "A single large building designed to hold a group’s meetings",
-        "A lasting set of roles and practices that organizes social life",
+        "An enduring system of roles and practices",
         "A personal habit that develops through years of repeated practice"
       ],
-      "key": "A lasting set of roles and practices that organizes social life",
+      "key": "An enduring system of roles and practices",
       "rationale": "Institutions organize recurring needs through rules and roles.",
       "teks": [
         "20A",
@@ -748,7 +779,8 @@
           "page": 6,
           "text": "A lasting set of roles and practices that organizes social life, such as family, school or the economy."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A region relies mainly on software services and information work. Which type best fits?",
@@ -770,13 +802,14 @@
           "page": 10,
           "text": "Provide services and work with information."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A worker loses a job after an industry relocates. Which finding best supports a structural explanation?",
       "options": [
-        "One friend happens to find a better position in the same week.",
-        "The worker dislikes completing long online job applications.",
+        "A friend finds a better job in the same week.",
+        "The worker dislikes filling out online applications.",
         "Layoffs rise across jobs that depended on the closed plants.",
         "A supervisor praises the worker’s punctuality in a letter."
       ],
@@ -793,7 +826,8 @@
           "page": 12,
           "text": "When many people face the same change at once, look for a structural cause"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A new port opens and rents rise. Which evidence most weakens the claim that the port started the increase?",
@@ -815,7 +849,8 @@
           "page": 12,
           "text": "If the trend began before the change, the change did not start it."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A school reports twice as many late students after enrollment doubles. What should be compared before claiming lateness became more common?",
@@ -838,7 +873,8 @@
           "page": 12,
           "text": "compare the rate: the percentage, or the number per 100 people"
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Which term did Marx use for owners of productive capital?",
@@ -861,7 +897,8 @@
           "page": 6,
           "text": "The bourgeoisie own productive capital, such as factories."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Which thinker used an organism analogy to describe society?",
@@ -883,7 +920,8 @@
           "page": 6,
           "text": "The organism analogy: institutions are specialized parts, like organs in a body."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A town wants a study grounded in observation. Which proposal best reflects Comte’s positivism?",
@@ -906,7 +944,8 @@
           "page": 2,
           "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A researcher studies how a memorial ceremony builds bonds among strangers. Which concept leads the inquiry?",
@@ -914,9 +953,9 @@
         "Spencer’s specialization",
         "Weber’s rationalization",
         "Marx’s class conflict",
-        "Durkheim’s integration"
+        "Durkheim’s social integration"
       ],
-      "key": "Durkheim’s integration",
+      "key": "Durkheim’s social integration",
       "rationale": "The question asks about shared attachment.",
       "teks": [
         "1B"
@@ -933,7 +972,8 @@
           "page": 10,
           "text": "Shared rituals can make strangers feel they belong."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A city replaces personal favors with written permit rules and a chain of offices. Which theorist most directly explains this shift?",
@@ -955,7 +995,8 @@
           "page": 10,
           "text": "Bureaucracy: formal roles, written rules and a chain of offices."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A city invites everyone to meetings held only during work hours. Which comparison best follows Martineau?",
@@ -977,7 +1018,8 @@
           "page": 2,
           "text": "Compared a society’s stated ideals with what people actually experience."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A researcher maps unequal access to loans by race. Which next step best extends the inquiry in the tradition of Du Bois?",
@@ -985,9 +1027,9 @@
         "Replace the neighborhood data with a single account from one local banker.",
         "Use the citywide loan total to predict each person’s outcome.",
         "Assume the nearest bank office explains every loan decision in the area.",
-        "Combine lending records with applicant interviews across neighborhoods."
+        "Compare area lending data with resident interviews."
       ],
-      "key": "Combine lending records with applicant interviews across neighborhoods.",
+      "key": "Compare area lending data with resident interviews.",
       "rationale": "Multiple sources help examine mechanisms behind mapped differences.",
       "teks": [
         "1C",
@@ -1000,7 +1042,8 @@
           "page": 14,
           "text": "He combined maps, local records and interviews to investigate racial barriers."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A bakery dispute concerns pay, but a flour shortage also stops nearby restaurants. Which pairing best explains both observations?",
@@ -1028,7 +1071,8 @@
           "page": 6,
           "text": "A breakdown that spreads points to Spencer."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Which method deliberately changes a condition and compares outcomes?",
@@ -1051,17 +1095,18 @@
           "page": 10,
           "text": "Changes one condition on purpose and compares the outcomes."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What is a latent function?",
       "options": [
         "A stated and intended purpose of a practice",
-        "An unintended function of a practice",
+        "An unintended social function",
         "A rule for protecting people’s identities",
         "A conflict over scarce resources"
       ],
-      "key": "An unintended function of a practice",
+      "key": "An unintended social function",
       "rationale": "Latent functions are unintended.",
       "teks": [
         "15A",
@@ -1074,17 +1119,18 @@
           "page": 6,
           "text": "An unintended consequence."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A school breakfast program unexpectedly creates friendships across grades. Which lens asks how this helps school stability?",
       "options": [
         "Class struggle",
         "Conflict theory",
-        "Functionalism",
+        "Structural functionalism",
         "Symbolic interactionism"
       ],
-      "key": "Functionalism",
+      "key": "Structural functionalism",
       "rationale": "The question highlights a contribution to cohesion.",
       "teks": [
         "15A"
@@ -1101,7 +1147,8 @@
           "page": 2,
           "text": "How does this strengthen ties or keep the school running?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Fans learn that three taps signal respect. Which question uses symbolic interactionism?",
@@ -1129,7 +1176,8 @@
           "page": 2,
           "text": "What does this sign mean here, and how did people learn it?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Which sample best estimates preferences across a district?",
@@ -1152,7 +1200,8 @@
           "page": 10,
           "text": "Everyone on the full list has a chance to be picked."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Students want comparable answers from hundreds of riders about preferred routes. Which method best fits?",
@@ -1174,7 +1223,8 @@
           "page": 10,
           "text": "Asks many people the same standardized questions, so answers can be compared."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A research team keeps a secure code linking responses to names. Which description is accurate?",
@@ -1197,15 +1247,16 @@
           "page": 14,
           "text": "The team can still link answers to names, often through a code, but keeps the link protected."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A study asks volunteers to choose between two imaginary schedules. What belongs in informed consent?",
       "options": [
         "A clear explanation of tasks, risks and the right to stop",
         "A list of the classmates who have already agreed",
-        "A promise that the volunteer’s preferred schedule will be chosen",
-        "An instruction to finish even if the tasks feel uncomfortable"
+        "A guarantee of the volunteer’s preferred schedule",
+        "A rule against leaving before the study ends"
       ],
       "key": "A clear explanation of tasks, risks and the right to stop",
       "rationale": "Consent requires information and a meaningful choice.",
@@ -1220,7 +1271,8 @@
           "page": 14,
           "text": "Explain the tasks, the risks and the right to stop."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A hallway study needs opinions about crowding without collecting identities. Which plan best fits?",
@@ -1243,7 +1295,8 @@
           "page": 14,
           "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "Two classes try different music while studying. One meets at dawn and one at noon. What most improves the test of music’s effect?",
@@ -1265,7 +1318,8 @@
           "page": 10,
           "text": "Chance decides who gets which condition. Keep everything else the same, such as time, place and age."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A committee says a new club fund benefits everyone equally. Four voting clubs get 80% of the money. What would best test whether decision power explains the result?",
@@ -1288,7 +1342,8 @@
           "page": 8,
           "text": "Compare groups with similar needs, some with a vote and some without."
         }
-      ]
+      ],
+      "level": "analysis"
     }
   ]
 }

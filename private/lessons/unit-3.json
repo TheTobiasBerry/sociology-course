@@ -159,7 +159,7 @@
   "tk": "When is it a good idea to let the “I” win? When has the “me” saved someone?",
   "lk": "Art, jokes and courage often come from the “I.” Manners and safety come from the “me.”",
   "ah": "What is guiding the player?",
-  "ai": "Drag one term beside each case. Every term is used once.",
+  "ai": "Drag one term beside each case. Every term is used once. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Role-taking",
@@ -198,7 +198,12 @@
   "pat": "Taking another role helps a person…",
   "x": "Explain one referee decision by using the league’s expectations.",
   "ob": "Explain a decision with role-taking, the generalized other, the “I” and the “me.”",
-  "sx": "I called the foul on my old team because the league expects one rule for everyone."
+  "sx": "I called the foul on my old team because the league expects one rule for everyone.",
+  "core": [
+   "ROLE-TAKING",
+   "SIGNIFICANT OTHERS",
+   "GENERALIZED OTHER"
+  ]
  },
  {
   "n": 4,
@@ -310,7 +315,7 @@
   "tk": "What can a shared meal teach that a lecture cannot?",
   "lk": "Turn-taking, thanks, who gets served first, how to disagree. Keep it general. No one has to describe home.",
   "ah": "What does the family give?",
-  "ai": "Drag each scene to the job the family is doing.",
+  "ai": "Drag each scene to the job the family is doing. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Care and support",
@@ -346,7 +351,12 @@
   "pat": "A repeated family practice can teach…",
   "x": "Name a repeated family practice and the norm it teaches.",
   "ob": "Describe family patterns and explain how a repeated practice teaches a norm.",
-  "sx": "Waiting for everyone to sit teaches respect and patience."
+  "sx": "Waiting for everyone to sit teaches respect and patience.",
+  "core": [
+   "AGENT OF SOCIALIZATION",
+   "NUCLEAR FAMILY",
+   "EXTENDED FAMILY"
+  ]
  },
  {
   "n": 6,
@@ -488,7 +498,7 @@
   "tk": "What does a feed teach people your age to want? Who gains if they want it?",
   "lk": "Clothes, bodies, money, jokes. Move from “the app” to people: owners, advertisers, creators, users.",
   "ah": "Shared story or private profit?",
-  "ai": "Drag each case to the perspective it fits best.",
+  "ai": "Drag each case to the perspective it fits best. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Functionalist view",
@@ -521,7 +531,12 @@
   "pat": "A gatekeeper shapes a story by…",
   "x": "Name one incentive behind something a feed chooses to show.",
   "ob": "Trace mass media over time and compare functionalist and conflict views.",
-  "sx": "The app earns more money when people keep scrolling."
+  "sx": "The app earns more money when people keep scrolling.",
+  "core": [
+   "GATEKEEPER",
+   "FUNCTIONALIST VIEW",
+   "CONFLICT VIEW"
+  ]
  },
  {
   "n": 9,
@@ -563,7 +578,7 @@
   "tk": "Which rule for teens makes the least sense to you? What was it probably meant to do?",
   "lk": "Curfew, driving, work hours, voting. Ask which institution made the rule.",
   "ah": "Which characteristic is it?",
-  "ai": "Drag one characteristic beside each case. Every one is used once.",
+  "ai": "Drag one characteristic beside each case. Every one is used once. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "Biological growth",
@@ -598,7 +613,12 @@
   "pat": "A life stage changes when…",
   "x": "Why can’t age alone tell you what someone is responsible for?",
   "ob": "Explain how institutions shaped adolescence and identify its five characteristics.",
-  "sx": "A fourteen-year-old supported a family in 1900. The rules changed, not the age."
+  "sx": "A fourteen-year-old supported a family in 1900. The rules changed, not the age.",
+  "core": [
+   "ADOLESCENCE",
+   "FIVE CHARACTERISTICS",
+   "UNDEFINED STATUS"
+  ]
  },
  {
   "n": 10,
@@ -694,7 +714,7 @@
   "tk": "Can a team be a primary group and a formal group at once? What makes you say so?",
   "lk": "Yes. Close bonds make it primary. Written rules make it formal. Push for evidence of each.",
   "ah": "What kind of group is it?",
-  "ai": "Drag each group to the best fit. Defend one that could go in two boxes.",
+  "ai": "Drag each group to the best fit. Defend one that could go in two boxes. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Primary",
@@ -737,7 +757,12 @@
   "pat": "A status is…, but a role is…",
   "x": "Name one status and two roles that go with it.",
   "ob": "Classify groups and tell status, role and master status apart.",
-  "sx": "Status: captain. Roles: run warm-ups and speak to the referee."
+  "sx": "Status: captain. Roles: run warm-ups and speak to the referee.",
+  "core": [
+   "STATUS",
+   "ROLE",
+   "ASCRIBED AND ACHIEVED"
+  ]
  },
  {
   "n": 12,
@@ -879,7 +904,7 @@
   "tk": "Which move is hardest: into work, into parenting or into retirement? What makes a new role easier to learn?",
   "lk": "Mentors, practice, ceremonies, clear expectations. Link back to anticipatory socialization.",
   "ah": "Which stage fits best?",
-  "ai": "Drag each event to the stage where it is most common.",
+  "ai": "Drag each event to the stage where it is most common. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Early adulthood",
@@ -915,7 +940,12 @@
   "pat": "Adults keep learning roles because…",
   "x": "Explain how one life change can give a person a new reference group.",
   "ob": "Compare stages of adulthood and explain why socialization is lifelong.",
-  "sx": "A new parent starts comparing herself with other parents, not her old roommates."
+  "sx": "A new parent starts comparing herself with other parents, not her old roommates.",
+  "core": [
+   "EARLY ADULTHOOD",
+   "MIDDLE ADULTHOOD",
+   "LATE ADULTHOOD"
+  ]
  },
  {
   "n": 15,
@@ -957,7 +987,7 @@
   "tk": "Who should help first when an older person needs daily care: family, employers or government? Why?",
   "lk": "Cost, time, duty, skill. Ask what each choice asks other people to give up.",
   "ah": "Follow the chain.",
-  "ai": "Drag the events into the order that makes the most sense.",
+  "ai": "Drag the events into the order that makes the most sense. Work in pairs. Split the items, compare answers and defend one decision together.",
   "o": [
    "Grandpa breaks a hip.",
    "Dad moves to a night shift to care for him.",
@@ -977,7 +1007,12 @@
   "pat": "A family change reaches an institution when…",
   "x": "Trace one change from a household to an institution.",
   "ob": "Explain family disruption and trace effects of aging on institutions.",
-  "sx": "A parent’s illness means missed shifts, so the workplace has to hire a substitute."
+  "sx": "A parent’s illness means missed shifts, so the workplace has to hire a substitute.",
+  "core": [
+   "FAMILY DISRUPTION",
+   "SANDWICH GENERATION",
+   "AGING SOCIETY"
+  ]
  },
  {
   "n": 16,
@@ -1019,7 +1054,7 @@
   "tk": "What makes you follow a leader you did not choose?",
   "lk": "Law, tradition, personal appeal or fear. Fear is force, not legitimacy.",
   "ah": "Money question or power question?",
-  "ai": "Drag each question to the system that answers it.",
+  "ai": "Drag each question to the system that answers it. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "Economic question",
@@ -1052,7 +1087,14 @@
   "pat": "Ownership is about…, but political voice is about…",
   "x": "In one sentence each, define ownership and political voice.",
   "ob": "Compare economic and political systems and explain legitimate power.",
-  "sx": "Ownership is who controls the business. Political voice is who gets a say in the rules."
+  "sx": "Ownership is who controls the business. Political voice is who gets a say in the rules.",
+  "core": [
+   "FREE ENTERPRISE",
+   "SOCIALISM",
+   "REPRESENTATIVE DEMOCRACY",
+   "AUTOCRACY"
+  ],
+  "focus": "Draw two columns. Who owns the store? Who chooses the ruler? Model a privately owned shop under an autocrat. Then compare 1870, 1920 and 1971. Ask why registration barriers could keep turnout low after a right expands. Separate legal eligibility from participation."
  },
  {
   "n": 17,

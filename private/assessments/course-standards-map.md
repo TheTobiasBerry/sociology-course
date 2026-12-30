@@ -2,7 +2,7 @@
 
 Source: 19 TAC §113.46(c). 400 questions. A question can carry more than one code. No answers appear here.
 
-65 of 73 standards have at least one question. The others are taught or practiced but not tested. Most of them ask students to write, present, debate or negotiate, which multiple choice cannot measure.
+64 of 73 standards have at least one question. The others are taught or practiced but not tested. Most of them ask students to write, present, debate or negotiate, which multiple choice cannot measure.
 
 Unit 1 research ethics and survey questions use the closest available code. The state list has no exact expectation for them.
 
@@ -52,15 +52,15 @@ Unit 1 research ethics and survey questions use the closest available code. The 
 | 12D | evaluate the nature of health care in different segments of American society | U4 D14 | 1 | 0 | 0 |
 | 13A | define the functions and rituals of the family and how the family has changed over time | U3 D5 | 1 | 1 | 1 |
 | 13B | define family systems and patterns | U3 D5 | 1 | 0 | 0 |
-| 13C | analyze the trends in American society regarding family life and the needs that the institution of family satisfies | U3 D15 | 2 | 0 | 0 |
+| 13C | analyze the trends in American society regarding family life and the needs that the institution of family satisfies | U3 D15 | 1 | 0 | 0 |
 | 13D | analyze ways in which family life can be disrupted | U3 D15 | 1 | 1 | 1 |
 | 14A | define and differentiate between the economic models of free enterprise and socialism and how they impact society | U3 D16 | 1 | 2 | 2 |
-| 14B | define and differentiate among different types of government and discuss the legitimacy of those in power and the impact of each on its citizens | U3 D16 | 1 | 2 | 2 |
+| 14B | define and differentiate among different types of government and discuss the legitimacy of those in power and the impact of each on its citizens | U3 D16 | 2 | 2 | 2 |
 | 14C | trace the changes in ideas about citizenship and participation of different groups through time | U3 D16 | 1 | 0 | 0 |
 | 15A | explain functionalist, conflict, and interactionist theories of education | U1 D10, U1 D11, U3 D7 | 5 | 5 | 5 |
 | 15B | argue and defend some current issues in American education | U1 D11 | 0 | 0 | 0 |
 | 15C | examine religion from the sociological point of view | U2 D13 | 1 | 1 | 1 |
-| 15D | analyze the functions of society and the basic societal needs that religion serves | U2 D13, U3 D17 | 4 | 2 | 2 |
+| 15D | analyze the functions of society and the basic societal needs that religion serves | U2 D13, U3 D17 | 3 | 2 | 2 |
 | 15E | compare and contrast distinctive features of religion in the United States with religion in other societies | U2 D13 | 1 | 1 | 1 |
 | 16A | identify factors that have contributed to the institutionalization of science, explain the norms of scientific research, and explain how these norms differ from the realities of scientific research | U1 D13 | 2 | 3 | 3 |
 | 16B | trace major developments in the history of mass media and identify the types of mass media in the United States | U3 D8 | 0 | 1 | 1 |
@@ -71,7 +71,7 @@ Unit 1 research ethics and survey questions use the closest available code. The 
 | 18A | compare and contrast various types of collective behavior and social movements and how they affect society | U5 D6, U5 D8, U5 D10, U5 D17 | 5 | 7 | 7 |
 | 18B | discuss theories that have been developed to explain collective behavior and social movements | U5 D7, U5 D9, U5 D10, U5 D17 | 5 | 4 | 4 |
 | 18C | illustrate three social processes that contribute to social change and discuss and evaluate how technology, population, natural environment, revolution, and war cause cultures to change | U5 D12, U5 D13, U5 D14, U5 D16 | 10 | 7 | 7 |
-| 19A | create a product on a contemporary sociological issue or topic using critical methods of inquiry | U5 D14 | 3 | 2 | 2 |
+| 19A | create a product on a contemporary sociological issue or topic using critical methods of inquiry | U5 D14 | 0 | 0 | 0 |
 | 19B | analyze information by sequencing, categorizing, identifying cause-and-effect relationships, comparing, contrasting, finding the main idea, summarizing, making generalizations and predictions, and drawing inferences and conclusions | U1 D1, U1 D2, U1 D3, U1 D12, U1 D15, U4 D7, U5 D4 | 21 | 21 | 21 |
 | 19C | use appropriate mathematical skills to interpret sociological information | U1 D3, U1 D5, U1 D7, U1 D8, U1 D12, U4 D6, U4 D8, U4 D10, U5 D1 | 8 | 5 | 5 |
 | 20A | use sociology-related terminology correctly | Every lesson | 8 | 6 | 6 |

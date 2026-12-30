@@ -343,7 +343,7 @@ Type here
 
 DAY 7 · INVESTIGATE
 Two sources see two different things.
-POLICE RECORDS Crimes police know about, plus arrests. A crime nobody reports is missing.
+POLICE RECORDS Police record known crimes and arrests. Incidents they never learn of are missing.
 Type an example
 VICTIM SURVEY The National Crime Victimization Survey, or NCVS, asks people 12 and older about crimes against them.
 Type an example

@@ -21,17 +21,18 @@
           "page": 6,
           "text": "Work shifts from making goods by hand to making them with machines in factories."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Which example is best described as a social institution?",
       "options": [
         "A crowd waiting for a delayed train",
         "A student’s habit of studying at night",
-        "The system of public education",
+        "The public education system and its roles",
         "A new gym built beside a school"
       ],
-      "key": "The system of public education",
+      "key": "The public education system and its roles",
       "rationale": "Education is an enduring arrangement of roles and practices. A building or a crowd is not.",
       "teks": [
         "20A",
@@ -44,7 +45,8 @@
           "page": 6,
           "text": "A lasting set of roles and practices that organizes social life, such as family, school or the economy."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Most families in a region plow and plant the same fields each year. Which type of society best fits?",
@@ -66,7 +68,8 @@
           "page": 10,
           "text": "Plow the land and plant crops."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A cashier’s hours are cut after a store chain moves sales online. Which finding best supports a structural explanation?",
@@ -89,14 +92,15 @@
           "page": 12,
           "text": "When many people face the same change at once, look for a structural cause"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A city opens a skate park and thefts fall. Which evidence most weakens the claim that the park caused the drop?",
       "options": [
         "More teens used the park during its second month.",
         "Thefts were already falling before the park opened.",
-        "Police received fewer theft reports after it opened.",
+        "Fewer thefts were reported after it opened.",
         "Nearby shops stayed open later after it opened."
       ],
       "key": "Thefts were already falling before the park opened.",
@@ -111,7 +115,8 @@
           "page": 12,
           "text": "If the trend began before the change, the change did not start it."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A league reports three times as many injuries after its number of players triples. What should be compared before claiming the game became more dangerous?",
@@ -134,7 +139,8 @@
           "page": 12,
           "text": "compare the rate: the percentage, or the number per 100 people"
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Which term did Marx use for people who sell their labor for wages?",
@@ -157,7 +163,8 @@
           "page": 6,
           "text": "The proletariat sell their labor for wages."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "Which thinker studied how social integration bonds people to a group?",
@@ -179,7 +186,8 @@
           "page": 10,
           "text": "Social integration: the bonds that link people to a group."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A principal wants a positivist study of hallway crowding. Which plan best reflects Comte’s approach?",
@@ -202,7 +210,8 @@
           "page": 2,
           "text": "Promoted positivism: systematic observation, measured the same way each time, to find patterns."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "New residents who join a weekly block dinner say they feel part of the neighborhood. Which concept leads an inquiry into this change?",
@@ -229,7 +238,8 @@
           "page": 10,
           "text": "Shared rituals can make strangers feel they belong."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A hospital once promoted staff through friendships. It now uses job descriptions, written steps and formal reviews. Which theorist most directly explains the shift?",
@@ -251,7 +261,8 @@
           "page": 10,
           "text": "Bureaucracy: formal roles, written rules and a chain of offices."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A library says it serves everyone but requires proof of a home address for a card. Which comparison best follows Martineau?",
@@ -259,9 +270,9 @@
         "The number of books and the number of shelves",
         "The cost of printing and the cost of heating",
         "The age of the building and the average age of the staff",
-        "The promise of service and who can actually get a card"
+        "The library’s promise and which residents can actually get cards"
       ],
-      "key": "The promise of service and who can actually get a card",
+      "key": "The library’s promise and which residents can actually get cards",
       "rationale": "The comparison tests a stated ideal against lived access.",
       "teks": [
         "1C"
@@ -273,17 +284,18 @@
           "page": 2,
           "text": "Compared a society’s stated ideals with what people actually experience."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A researcher maps unequal asthma rates by race and neighborhood. Which next step best extends the inquiry in the tradition of Du Bois?",
       "options": [
         "Use the citywide asthma rate to predict the health of each single resident.",
-        "Pair housing inspection records with interviews across neighborhoods.",
+        "Compare housing inspection data with resident interviews.",
         "Replace the neighborhood map with the opinion of one doctor.",
         "Assume personal habits explain every difference between neighborhoods."
       ],
-      "key": "Pair housing inspection records with interviews across neighborhoods.",
+      "key": "Compare housing inspection data with resident interviews.",
       "rationale": "Several local sources help examine the conditions behind the mapped pattern.",
       "teks": [
         "1C",
@@ -296,7 +308,8 @@
           "page": 14,
           "text": "He combined maps, local records and interviews to investigate racial barriers."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Warehouse workers strike over overtime pay. Separately, a closed bridge leaves stores in three towns without stock. Which pairing best explains both events?",
@@ -324,7 +337,8 @@
           "page": 6,
           "text": "A breakdown that spreads points to Spencer."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "Which method asks many people the same set of standardized questions?",
@@ -347,7 +361,8 @@
           "page": 10,
           "text": "Asks many people the same standardized questions, so answers can be compared."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "What is a dysfunction?",
@@ -370,17 +385,18 @@
           "page": 6,
           "text": "A consequence that disrupts the system."
         }
-      ]
+      ],
+      "level": "foundational"
     },
     {
       "stem": "A school starts a daily homeroom. Which lens asks how the routine helps the school run smoothly and hold together?",
       "options": [
         "Conflict theory",
-        "Functionalism",
+        "Structural functionalism",
         "Symbolic interactionism",
         "Class struggle"
       ],
-      "key": "Functionalism",
+      "key": "Structural functionalism",
       "rationale": "Functionalism asks how a part supports the stability of the whole.",
       "teks": [
         "15A"
@@ -397,7 +413,8 @@
           "page": 2,
           "text": "How does this strengthen ties or keep the school running?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "At one school, sitting on the front steps signals that a student is a senior. Which question uses symbolic interactionism?",
@@ -425,7 +442,8 @@
           "page": 2,
           "text": "What does this sign mean here, and how did people learn it?"
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A city wants to estimate how its high school students view a curfew. Which sample fits best?",
@@ -448,7 +466,8 @@
           "page": 10,
           "text": "Everyone on the full list has a chance to be picked."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A district wants to compare how 800 families rate three possible start times. Which method best fits?",
@@ -470,7 +489,8 @@
           "page": 10,
           "text": "Asks many people the same standardized questions, so answers can be compared."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "An online survey records no names, accounts or codes. Even the research team cannot trace an answer to a person. Which term fits?",
@@ -493,7 +513,8 @@
           "page": 14,
           "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A study asks volunteers to try a new homework app for a week. What should they learn before agreeing?",
@@ -516,14 +537,15 @@
           "page": 14,
           "text": "Explain the tasks, the risks and the right to stop."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "A team wants opinions about cafeteria noise and must not be able to identify anyone. Which plan best fits?",
       "options": [
         "Record a group interview and store the video in a safe place.",
         "Email a form that saves each student’s address.",
-        "Give each student a numbered form that is matched to a private class list.",
+        "Number the forms and keep a class list with matching numbers.",
         "Offer optional checkbox slips with no names and one shared drop box."
       ],
       "key": "Offer optional checkbox slips with no names and one shared drop box.",
@@ -539,7 +561,8 @@
           "page": 14,
           "text": "Nobody can link an answer to a person, not even the researcher. No names, codes or logins."
         }
-      ]
+      ],
+      "level": "application"
     },
     {
       "stem": "One group of seniors tries a phone-free study plan. A group of freshmen studies as usual. What most improves the test of the plan’s effect?",
@@ -561,7 +584,8 @@
           "page": 10,
           "text": "Chance decides who gets which condition. Keep everything else the same, such as time, place and age."
         }
-      ]
+      ],
+      "level": "analysis"
     },
     {
       "stem": "A district says tutoring slots go to the schools with the greatest need. Schools tied to a board member get twice as many slots. What would best test whether influence explains the gap?",
@@ -584,7 +608,8 @@
           "page": 8,
           "text": "Compare groups with similar needs, some with a vote and some without."
         }
-      ]
+      ],
+      "level": "analysis"
     }
   ]
 }

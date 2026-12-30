@@ -3,12 +3,12 @@
 Usage: python3 tools/build_unit.py 2
 Reads private/lessons/unit-N.json, course/semester.json and private/assessments/unit-N*.json.
 Writes pages into course/pages.json, unit-N/ (student files) and private/ (keys and teacher plan).
-PDF output needs Chromium with Playwright for Node. Everything else is standard library.
+Delegates to print_course.py and refreshes all units together.
 """
-import html, json, re, subprocess, sys, tempfile
+import html, json, re
 from math import gcd
 from pathlib import Path
-from build_retake import uid, quiz_files, print_html
+from build_retake import uid, quiz_files
 
 root = Path(__file__).resolve().parents[1]
 e = html.escape
@@ -169,31 +169,7 @@ def guide(u, unit, lessons):
         out += ["## Day %d · %s" % (d["n"], d["t"]), "TEKS %s · Pages %d–%d" % (d["k"].replace(" · ", ", "), p, p+3), "- **Open:** %s" % d["s"], "- **Talk:** %s" % d["tk"], "- **Push back:** %s" % d["pu"], "- **If it stalls:** %s" % d["st"], "- **Student copy:** %s %s" % (d["ah"], d["ai"]), "- **Exit:** %s" % d["x"], ""]
     return "\n".join(out)
 
-def pdf(jobs):
-    js = "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();for(const [h,o] of %s){await p.goto('file://'+h);await p.pdf({path:o,preferCSSPageSize:true,printBackground:true,tagged:true});}await b.close()})()"
-    with tempfile.TemporaryDirectory() as t:
-        pairs = []
-        for i, (text, target) in enumerate(jobs):
-            f = Path(t)/("%d.html" % i); f.write_text(text, encoding="utf-8"); target.parent.mkdir(parents=True, exist_ok=True); pairs.append([str(f), str(target)])
-        subprocess.run(["node", "-e", js % json.dumps(pairs)], check=True)
-
 if __name__ == "__main__":
-    teks = load("course/teks.json")["expectations"]
-    for u in map(int, sys.argv[1:]):
-        if u == 1:   # Lessons and pages for Unit 1 are fixed files. Only the tests are rebuilt.
-            jobs = []
-            for source, name in (("items", "unit-1"), ("unit-1-retake", "unit-1-retake")):
-                banks = load("private/assessments/%s.json" % source)
-                quiz_files(banks, root/("private/assessments/%s-QTI.zip" % name)); jobs.append((print_html(banks), root/("private/assessments/%s.pdf" % name)))
-            pdf(jobs); print("Built unit 1 tests"); continue
-        unit, lessons, pages = load("course/semester.json")[u-1], load("private/lessons/unit-%d.json" % u), load("course/pages.json")
-        for k in [k for k in pages if k.startswith("wiki_content/u%d-day-" % u)]: del pages[k]
-        canvas_pages(u, unit, lessons, pages)
-        (root/"course/pages.json").write_text(json.dumps(pages, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-        (root/("unit-%d" % u)).mkdir(exist_ok=True)
-        (root/("unit-%d/live-lesson-guide.md" % u)).write_text(guide(u, unit, lessons), encoding="utf-8")
-        jobs = [(student_html(u, unit, lessons), root/("unit-%d/Unit_%d_Activities.pdf" % (u, u))), (teacher_html(u, unit, lessons, teks), root/("private/teacher/Unit_%d_Teacher_Print.pdf" % u))]
-        for name in ("unit-%d" % u, "unit-%d-retake" % u):
-            banks = load("private/assessments/%s.json" % name)
-            quiz_files(banks, root/("private/assessments/%s-QTI.zip" % name)); jobs.append((print_html(banks), root/("private/assessments/%s.pdf" % name)))
-        pdf(jobs); print("Built unit", u, "·", len(pages), "pages")
+    # Rebuild together so running an older command cannot reattach student keys.
+    from print_course import build
+    build()

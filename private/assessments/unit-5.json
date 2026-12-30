@@ -4,11 +4,11 @@
    "stem": "What is demography?",
    "options": [
     "The study of crowds",
-    "The study of population",
+    "The study of populations and how they change",
     "The study of crime",
     "The study of old city maps"
    ],
-   "key": "The study of population",
+   "key": "The study of populations and how they change",
    "rationale": "Demography looks at the size and makeup of a population and how it changes.",
    "teks": [
     "17A"
@@ -28,10 +28,10 @@
    "options": [
     "A rule about where new houses may be built",
     "A growing number of farms at the edge of a city",
-    "A growing share of all people living in cities",
+    "An increase in the share of the population living in cities",
     "A drop in the number of people who leave a city"
    ],
-   "key": "A growing share of all people living in cities",
+   "key": "An increase in the share of the population living in cities",
    "rationale": "Urbanization is about the share of people who live in cities.",
    "teks": [
     "17A"
@@ -293,11 +293,11 @@
    "stem": "What does the contagion theory say?",
    "options": [
     "People who think alike gather in one place",
-    "Emotion spreads from person to person",
+    "Emotion spreads from one person to others in a crowd",
     "A new rule forms while people watch each other",
     "People act when they have money and leaders"
    ],
-   "key": "Emotion spreads from person to person",
+   "key": "Emotion spreads from one person to others in a crowd",
    "rationale": "Contagion explains how feelings spread through a crowd.",
    "teks": [
     "18B"
@@ -456,7 +456,7 @@
     "A survey shows people held the same view before they came",
     "A witness says that calm people became angry in minutes",
     "A photo shows people copying a hand sign from strangers",
-    "A video shows that shouting spread from the front row back"
+    "A video shows shouting spreading from the front row"
    ],
    "key": "A survey shows people held the same view before they came",
    "rationale": "Convergence says like-minded people come together, so the shared view must exist before the event.",
@@ -510,7 +510,7 @@
    "options": [
     "The delay before rules catch up with a new tool",
     "The spread of an idea or object from one group to others",
-    "The act of finding something that already existed in nature",
+    "Finding something that already exists in nature",
     "The making of something new from what people know"
    ],
    "key": "The spread of an idea or object from one group to others",
@@ -534,9 +534,9 @@
     "Technology changes later than rules or beliefs",
     "A society loses its old customs all at once",
     "People refuse to buy any new technology",
-    "Rules or beliefs change later than technology"
+    "Rules or beliefs change more slowly than technology"
    ],
-   "key": "Rules or beliefs change later than technology",
+   "key": "Rules or beliefs change more slowly than technology",
    "rationale": "The thing arrives first and the rules catch up.",
    "teks": [
     "18C"
@@ -660,8 +660,7 @@
    "key": "Visibility only",
    "rationale": "People saw the video but did not use less water.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "application",
@@ -712,8 +711,7 @@
    "key": "More students still walk one year after the challenge ended",
    "rationale": "Lasting change means the behavior continues after the attention fades.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",
@@ -736,8 +734,7 @@
    "key": "Something else that changed that month could explain the drop",
    "rationale": "A change after a trend does not prove that the trend caused it.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",
@@ -755,11 +752,11 @@
    "stem": "What is net migration?",
    "options": [
     "Births minus deaths",
-    "Births plus arrivals",
+    "Births plus arrivals over a given period",
     "People divided by land area",
-    "Arrivals minus departures"
+    "Arrivals minus departures over a given period"
    ],
-   "key": "Arrivals minus departures",
+   "key": "Arrivals minus departures over a given period",
    "rationale": "Net migration compares people moving in with people moving out.",
    "teks": [
     "17A"
@@ -875,12 +872,12 @@
   {
    "stem": "Region A and Region B both grow by 5% a year. Only Region A has a food shortage. Which question would help most?",
    "options": [
-    "What differs in their harvests, roads and prices?",
+    "How do crops, roads and prices vary?",
     "Which region has the older city hall?",
     "Do the people in both of the regions need to eat food?",
     "How fast does each region’s population grow each year?"
    ],
-   "key": "What differs in their harvests, roads and prices?",
+   "key": "How do crops, roads and prices vary?",
    "rationale": "Growth is the same in both, so it cannot explain the difference.",
    "teks": [
     "17B",
@@ -897,15 +894,15 @@
    ]
   },
   {
-   "stem": "As countries industrialize, many families choose to have fewer children. Which theory does this pattern support?",
+   "stem": "During industrialization, deaths per 1,000 fall from 30 to 10 while births stay at 35. Later births fall to 15 and deaths stay at 10. Which interpretation fits?",
    "options": [
-    "Demographic transition, because birth rates fall later",
-    "Malthusian, because the food supply starts to shrink",
-    "Malthusian, because people multiply faster than food",
-    "Demographic transition, because birth rates keep rising"
+    "Demographic transition. Deaths fall first, then natural growth slows.",
+    "Malthusian pressure. Growth slows as deaths overtake births.",
+    "Malthusian pressure. A food shortage raises the death rate.",
+    "Demographic transition. Births fall before deaths decline."
    ],
-   "key": "Demographic transition, because birth rates fall later",
-   "rationale": "The demographic transition says birth rates fall as a society industrializes.",
+   "key": "Demographic transition. Deaths fall first, then natural growth slows.",
+   "rationale": "The gap between births and deaths first widens from 5 to 25 per 1,000, then falls to 5 as births decline.",
    "teks": [
     "17B",
     "19B"
@@ -929,11 +926,11 @@
    "stem": "How is a crowd different from a social movement?",
    "options": [
     "A crowd has a plan that lasts for many years",
-    "A crowd always destroys property or hurts people",
-    "A crowd is short-lived and loosely organized",
+    "A crowd needs officers to coordinate its members",
+    "A crowd usually forms briefly with little organization",
     "A crowd tries to change one law at a time"
    ],
-   "key": "A crowd is short-lived and loosely organized",
+   "key": "A crowd usually forms briefly with little organization",
    "rationale": "Collective behavior is short-lived. A movement lasts and has a plan.",
    "teks": [
     "18A"
@@ -1066,8 +1063,8 @@
   {
    "stem": "A clean-air movement now has an office, a paid staff and weekly routines. Which stage has it reached?",
    "options": [
-    "Decline after success",
-    "Coalescence of a crowd",
+    "Decline",
+    "Coalescence",
     "Emergence",
     "Bureaucratization"
    ],
@@ -1162,9 +1159,9 @@
     "It must still be in the emergence stage",
     "It never was a movement because it ended",
     "It became a countermovement when it stopped",
-    "It declined because it reached its goal"
+    "Reaching the goal can explain the movement’s decline"
    ],
-   "key": "It declined because it reached its goal",
+   "key": "Reaching the goal can explain the movement’s decline",
    "rationale": "A movement can fade because it won.",
    "teks": [
     "18A",
@@ -1229,12 +1226,12 @@
   {
    "stem": "A noodle dish from one country becomes a common lunch in ten others. Which process is this?",
    "options": [
-    "Diffusion",
+    "Cultural diffusion",
     "Invention",
     "Discovery",
     "Cultural lag"
    ],
-   "key": "Diffusion",
+   "key": "Cultural diffusion",
    "rationale": "The food spread from one place to others.",
    "teks": [
     "18C"
@@ -1302,18 +1299,17 @@
    ]
   },
   {
-   "stem": "A town posts “Shop local!” 4,000 times. Sales at local shops go from $100,000 to $101,000 a month. Which conclusion is best supported?",
+   "stem": "A town recorded 4,000 “Shop local!” posts in March. Local sales rose from $100,000 in February to $101,000 in March. Which conclusion is supported?",
    "options": [
-    "The posts had no viewers, so nothing could change",
-    "The posts are proved to be the cause of the extra sales",
-    "Attention rose a lot, and buying changed only a little",
-    "Attention rose a lot, and buying rose just as much"
+    "Sales rose by 10%. Posting trends are unknown.",
+    "Sales rose by 1%. The posts caused the entire increase.",
+    "Sales rose by 1%. The change in posting volume is unknown.",
+    "Sales rose by 10%. The posts caused the entire increase."
    ],
-   "key": "Attention rose a lot, and buying changed only a little",
-   "rationale": "Posts count visibility. Sales count behavior, and they rose only 1%.",
+   "key": "Sales rose by 1%. The change in posting volume is unknown.",
+   "rationale": "The $1,000 increase divided by $100,000 is 1%. Without February’s post count we cannot measure a trend. These figures do not show what caused sales to rise.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",
@@ -1321,7 +1317,7 @@
     {
      "deck": 7,
      "page": 48,
-     "text": "Attention went up by 900 posts. Straw use fell from 400 to 390, or 2.5%. The two numbers count different things."
+     "text": "March had 900 posts. We lack an earlier post count. Daily straw use fell from 400 to 390, or 2.5%."
     },
     {
      "deck": 7,
@@ -1341,8 +1337,7 @@
    "key": "Help the idea spread to other places",
    "rationale": "The invention exists. It has not spread.",
    "teks": [
-    "18C",
-    "19A"
+    "18C"
    ],
    "teks_fit": "direct",
    "level": "analysis",

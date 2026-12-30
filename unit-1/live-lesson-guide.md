@@ -13,6 +13,8 @@ You teach from the teacher deck. Students work in their own copy with the same p
 
 **Discussion habits.** Write first, then talk. Ask "What makes you say that?" before you judge an answer. Let anyone pass. Use fictional or public examples, never a student's private life. Student copies leave out the answer page, links and teacher notes.
 
+**Before the timer** · Open individual student copies in the editor. Project only the teacher deck. For Day 1 use pages 2 → 3, A → 2, B → 4, Back → 3, Day 2 → 5. In Deck 2 keep the teacher key on page 18 off screen.
+
 ## Day 1 · Why do people leave an empty seat?
 TEKS 1A, 3A, 19B
 - **Open:** What would make you change seats? Headphones? A huge backpack? A loud phone call?

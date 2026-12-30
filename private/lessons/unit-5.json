@@ -39,7 +39,7 @@
   "tk": "What could make 50 people move to one small town in a single year?",
   "lk": "A new employer, cheaper homes, family ties or leaving danger somewhere else.",
   "ah": "Sort the town records.",
-  "ai": "Drag each record into the box that names what it measures.",
+  "ai": "Drag each record into the box that names what it measures. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "FERTILITY",
@@ -78,7 +78,12 @@
   "pat": "Which part changed Maple Fork the most: births, deaths or migration?",
   "x": "A town has more births than deaths but still shrinks. Explain how.",
   "ob": "I can calculate population change from births, deaths and migration.",
-  "sx": "More people moved out than moved in, and that loss was larger than the gain from births over deaths."
+  "sx": "More people moved out than moved in, and that loss was larger than the gain from births over deaths.",
+  "core": [
+   "FERTILITY",
+   "MORTALITY",
+   "NET MIGRATION"
+  ]
  },
  {
   "n": 2,
@@ -120,7 +125,7 @@
   "tk": "What changes for schools, traffic and neighbors when a farm area becomes a suburb?",
   "lk": "Crowded schools, longer drives, higher land prices, more services and fewer neighbors who know each other.",
   "ah": "Match the town map.",
-  "ai": "Drag one term beside each clue. Every term is used once.",
+  "ai": "Drag one term beside each clue. Every term is used once. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "URBAN",
@@ -155,7 +160,12 @@
   "pat": "Turn the numbers into a picture. Sketch a two-bar chart or a quick map of the two sides.",
   "x": "Use density to defend one bus route. Include one number.",
   "ob": "I can use density and urban share to describe where people live.",
-  "sx": "I choose the river side because 3,000 people per square mile means many riders can walk to one stop."
+  "sx": "I choose the river side because 3,000 people per square mile means many riders can walk to one stop.",
+  "core": [
+   "POPULATION DENSITY",
+   "URBANIZATION",
+   "SETTLEMENT PATTERN"
+  ]
  },
  {
   "n": 3,
@@ -357,7 +367,7 @@
   "tk": "Which has changed your school more: a fad, a crowd or an organized group?",
   "lk": "Fads come and go. Organized groups change rules, clubs, menus or schedules.",
   "ah": "Match the scene to the type.",
-  "ai": "Drag one term beside each scene. Every term is used once.",
+  "ai": "Drag one term beside each scene. Every term is used once. Work in pairs. Split the items, compare answers and defend one decision together.",
   "m": [
    [
     "CROWD",
@@ -396,7 +406,12 @@
   "pat": "What are two things a movement has that a crowd does not need?",
   "x": "Write one sentence that separates a crowd from a social movement.",
   "ob": "I can tell apart types of collective behavior and a social movement.",
-  "sx": "A crowd gathers for a short time, but a movement stays organized and works toward change for months or years."
+  "sx": "A crowd gathers for a short time, but a movement stays organized and works toward change for months or years.",
+  "core": [
+   "CROWD",
+   "FAD",
+   "SOCIAL MOVEMENT"
+  ]
  },
  {
   "n": 7,
@@ -656,7 +671,7 @@
   "tk": "Which stage is hardest for a new movement to get through? What helps it survive?",
   "lk": "Coalescence needs leaders and money. Networks such as churches, clubs and unions help.",
   "ah": "Put the campaign in order.",
-  "ai": "Drag the events of the Montgomery bus boycott into order.",
+  "ai": "Drag the events of the Montgomery bus boycott into order. Work in pairs. Split the items, compare answers and defend one decision together.",
   "o": [
    "Rosa Parks is arrested for refusing to give up her seat",
    "Flyers call for a one-day bus boycott",
@@ -676,7 +691,13 @@
   "pat": "Which boycott event shows people moving from emergence to coalescence?",
   "x": "Name one resource that kept the boycott alive and explain what would have happened without it.",
   "ob": "I can trace the stages of a movement and explain what keeps it alive.",
-  "sx": "The car pool kept it alive. Without it, workers would have needed the bus or lost their jobs."
+  "sx": "The car pool kept it alive. Without it, workers would have needed the bus or lost their jobs.",
+  "core": [
+   "1. EMERGENCE",
+   "2. COALESCENCE",
+   "3. BUREAUCRATIZATION",
+   "4. DECLINE"
+  ]
  },
  {
   "n": 11,
@@ -751,7 +772,7 @@
   "tk": "During World War II, millions of American women took factory jobs. How could a war change ideas about work?",
   "lk": "Women showed they could do the jobs, families got used to it, and some wanted to stay after the war.",
   "ah": "Find it, make it, spread it.",
-  "ai": "Drag each case into the process it shows.",
+  "ai": "Drag each case into the process it shows. Work in pairs. Split the items, compare answers and defend one decision together.",
   "b": [
    [
     "DISCOVERY",
@@ -790,7 +811,12 @@
   "pat": "Which process was missing in Dell Creek? What would have helped it happen?",
   "x": "Name one cause of social change besides technology and one thing it could change.",
   "ob": "I can explain three processes and several forces that change societies.",
-  "sx": "A long drought could push farm families into cities, which would change jobs and schools."
+  "sx": "A long drought could push farm families into cities, which would change jobs and schools.",
+  "core": [
+   "DISCOVERY",
+   "INVENTION",
+   "DIFFUSION"
+  ]
  },
  {
   "n": 13,
@@ -887,7 +913,7 @@
     "What the evidence cannot show. Honest researchers name it."
    ]
   ],
-  "r": "Attention went up by 900 posts. Straw use fell from 400 to 390, or 2.5%. The two numbers count different things.",
+  "r": "March had 900 posts. We lack an earlier post count. Daily straw use fell from 400 to 390, or 2.5%.",
   "tk": "What evidence would convince you that a trend changed a school for good?",
   "lk": "Counts from before and after, a check months later, a new rule or habit, and a similar school to compare.",
   "ah": "Seen or done?",
@@ -921,10 +947,11 @@
   "w": "A year of fewer reports is about what people do, and it lasts after the attention fades. More posts would show only more visibility. Even so, reports have limits, because some bullying is never reported.",
   "mis": "A small change after a big trend does not prove the trend caused it. Fewer students may have bought lunch that month.",
   "pu": "If a trend changes nobody’s behavior but thousands of people learn about a problem, was it a failure?",
-  "pat": "Draw a quick chart of straws before and after. What does it show that the hashtag does not?",
-  "x": "Write one complete sentence that names a limitation of the straw evidence.",
+  "pat": "Sketch a two-bar chart starting at zero. Label daily straw use before the campaign (400) and in April (390).",
+  "x": "Use your two bars to describe the change. Write one limitation and defend it to a partner in 20 seconds. This practice is ungraded.",
   "ob": "I can judge whether evidence shows attention or real change.",
-  "sx": "We cannot tell whether the hashtag caused the drop, because fewer students may have eaten lunch in April."
+  "sx": "Daily use fell by 10 straws, or 2.5%. A change in the number of lunches could also explain the decline. We need an earlier post count to compare attention.",
+  "focus": "Reserve the final three minutes for the chart and partner defense. Check the zero baseline, both values and a limitation. This is ungraded evidence for 19A and 20D."
  },
  {
   "n": 15,

@@ -27,11 +27,11 @@
    "stem": "What is a law?",
    "options": [
     "A private opinion about good manners at home",
-    "A written rule that the government enforces",
+    "A formally written rule enforced by government officials",
     "A symbol that a team shares",
     "A custom that friends follow when they eat together"
    ],
-   "key": "A written rule that the government enforces",
+   "key": "A formally written rule enforced by government officials",
    "rationale": "A law is written and enforced by the government.",
    "teks": [
     "3A"
@@ -170,12 +170,12 @@
   {
    "stem": "A plain wooden spoon hangs framed on a kitchen wall because a grandparent carved it. A guest sees only a spoon. Why do they see it differently?",
    "options": [
-    "Objects made of wood always have only one true meaning",
-    "The guest is breaking a law",
-    "The spoon stopped being an object when it was framed",
-    "The family shares a meaning that the guest does not"
+    "The wooden spoon has a fixed meaning in every home",
+    "Guests are expected to ignore family traditions",
+    "Framing the spoon removed its material value",
+    "The family shares a symbolic meaning the guest has yet to learn"
    ],
-   "key": "The family shares a meaning that the guest does not",
+   "key": "The family shares a symbolic meaning the guest has yet to learn",
    "rationale": "The meaning comes from the people who share it.",
    "teks": [
     "3A"
@@ -239,12 +239,12 @@
   {
    "stem": "What is continuity?",
    "options": [
-    "Something that stays the same over time",
+    "An enduring practice",
     "The spread of goods between two countries",
     "A group that opposes a society’s major values",
     "A sudden shift in technology"
    ],
-   "key": "Something that stays the same over time",
+   "key": "An enduring practice",
    "rationale": "Continuity is what stays while other things change.",
    "teks": [
     "2D"
@@ -262,12 +262,12 @@
   {
    "stem": "Which fact is the weakest evidence that a dance crew is a subculture?",
    "options": [
-    "They wore matching jackets once",
+    "They wore matching jackets for one performance",
     "They have a rule about helping new dancers",
     "They share a warm-up ritual",
     "They use terms outsiders do not know"
    ],
-   "key": "They wore matching jackets once",
+   "key": "They wore matching jackets for one performance",
    "rationale": "Clothing alone is weak evidence.",
    "teks": [
     "3C",
@@ -384,12 +384,12 @@
   {
    "stem": "A blogger visits one school in Kenya and writes, “Kenyan students wear green.” Which evidence would test the claim best?",
    "options": [
-    "Observations from many schools across Kenya",
+    "A broad sample of Kenyan schools",
     "Votes from the many readers who follow the blogger",
     "A second and longer visit to the same school",
     "A longer post with more photos"
    ],
-   "key": "Observations from many schools across Kenya",
+   "key": "A broad sample of Kenyan schools",
    "rationale": "One school cannot represent a whole country.",
    "teks": [
     "2D"
@@ -430,9 +430,9 @@
   {
    "stem": "How do sociologists describe religion?",
    "options": [
-    "A contest to find the one true belief",
-    "A set of written laws about holy days that every government in the world must pass",
-    "A private hobby that people do alone and that has no effect on the rest of society",
+    "A test of which spiritual claim is true",
+    "A set of government rules about worship and public holidays",
+    "A personal preference unrelated to shared rituals or values",
     "Shared beliefs and practices about sacred things that bring people together"
    ],
    "key": "Shared beliefs and practices about sacred things that bring people together",
@@ -546,10 +546,10 @@
   {
    "stem": "A student wants to skip a host family’s long tea ceremony. Which plan best fits a careful decision?",
    "options": [
-    "Leave quietly in the middle of the ceremony and hope that nobody there notices",
+    "Leave quietly and assume the family will understand",
     "Learn what it means, list choices and predict how each will affect the host",
-    "Tell the host family that tea is boring and ask them to do something else instead",
-    "Copy what a movie character did"
+    "Ask a friend at home to judge the ceremony by familiar customs",
+    "Follow another visitor’s example without asking why they left"
    ],
    "key": "Learn what it means, list choices and predict how each will affect the host",
    "rationale": "The plan gathers information, lists options and predicts consequences.",

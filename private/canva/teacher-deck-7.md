@@ -750,7 +750,7 @@ LASTING CHANGE The new behavior continues after the attention fades. Check again
 Type an example
 LIMITATION What the evidence cannot show. Honest researchers name it.
 Type an example
-Attention went up by 900 posts. Straw use fell from 400 to 390, or 2.5%. The two numbers count different things.
+March had 900 posts. We lack an earlier post count. Daily straw use fell from 400 to 390, or 2.5%.
 TALK IT OUT
 What evidence would convince you that a trend changed a school for good?
 Type the best idea you heard, even if it was not yours
