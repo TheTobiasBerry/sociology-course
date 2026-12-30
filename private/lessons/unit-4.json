@@ -1,0 +1,1383 @@
+[
+ {
+  "n": 1,
+  "k": "9A",
+  "img": "MAHfKfAx4b0",
+  "t": "When does cheering become deviant?",
+  "s": "One loud “LET’S GO!” Three rooms. In the stadium, strangers high-five you. In the library, forty heads turn. At the graduation, a grandmother in the front row looks at you for a very long time.",
+  "q1": "WHAT CHANGED BETWEEN THE ROOMS",
+  "q2": "A LEGAL ACT THAT WOULD GET THE LOOK",
+  "st": "Change the time instead of the place. What was normal in 1950 and odd now?",
+  "h": "Deviance depends on the room.",
+  "c": [
+   [
+    "DEVIANCE",
+    "Behavior that breaks a significant norm. It may be legal or illegal."
+   ],
+   [
+    "IT IS RELATIVE",
+    "Deviance depends on the time, the place and who is judging."
+   ],
+   [
+    "POSITIVE DEVIANCE",
+    "Breaking a norm in a way that helps, such as protesting an unjust law."
+   ],
+   [
+    "CRIME",
+    "An act that breaks a written law and can bring a government penalty."
+   ]
+  ],
+  "r": "Ask three questions. Which norm? Which place? Who is judging?",
+  "tk": "Who was called deviant in the past and is admired today? What changed?",
+  "lk": "Civil rights protesters, early women athletes, inventors. Push for the norm they broke and who judged them.",
+  "ah": "Same act, different room.",
+  "ai": "Drag each case to the best label.",
+  "b": [
+   [
+    "Follows the norm here",
+    [
+     "Cheering at a touchdown",
+     "Whispering in a library"
+    ]
+   ],
+   [
+    "Deviant but legal",
+    [
+     "Cheering in a library",
+     "Pajamas at a formal dance"
+    ]
+   ],
+   [
+    "Crime",
+    [
+     "Stealing a bike",
+     "Spray-painting a city bus"
+    ]
+   ]
+  ],
+  "v": [
+   "A man sings at the top of his voice on a silent train. No law is broken. What is the best label?",
+   "Deviant but legal",
+   "A crime",
+   "A"
+  ],
+  "w": "He broke a norm about quiet on the train, so the act is deviant there. Without a broken law, it is not a crime.",
+  "mis": "Deviant does not mean evil. It means a norm was broken, and sometimes that helps people.",
+  "pu": "Can a crime ever be normal in some group? Give a fictional example.",
+  "pat": "An act becomes deviant when…",
+  "x": "Name one legal act that breaks a norm in a certain place.",
+  "ob": "Define deviance and explain why it depends on time, place and audience.",
+  "sx": "Clapping between songs at a formal concert is legal but breaks a norm."
+ },
+ {
+  "n": 2,
+  "k": "9A",
+  "img": "MAHfKc0QYUA",
+  "t": "Who enforces unwritten rules?",
+  "s": "Eleven people are in line. A man with one lemon walks to the front. Nobody calls the police. Someone coughs. Someone says “wow.” A manager starts walking over.",
+  "q1": "EVERY PENALTY YOU CAN SPOT",
+  "q2": "WHY MOST PEOPLE NEVER TRY IT",
+  "st": "Ask: If the store were empty and unlocked, would you still pay? Why?",
+  "h": "Rules hold because people hold them.",
+  "c": [
+   [
+    "SOCIAL CONTROL",
+    "The ways a group gets people to follow its norms."
+   ],
+   [
+    "INTERNAL CONTROL",
+    "You follow a norm because you believe in it, even when nobody is watching."
+   ],
+   [
+    "EXTERNAL CONTROL",
+    "You follow a norm because of rewards or penalties from other people."
+   ],
+   [
+    "FORMAL OR INFORMAL",
+    "A formal sanction comes from an official. An informal one comes from people around you."
+   ]
+  ],
+  "r": "A positive sanction rewards. A negative sanction penalizes.",
+  "tk": "What stops you more: the rule, the look or the voice in your own head? When does that change?",
+  "lk": "Audience size, who is watching, how much they care. Connect the voice in your head to internal control.",
+  "ah": "Two questions, four boxes.",
+  "ai": "Is it official or from the people around you? Is it a reward or a penalty? Drag each card.",
+  "gd": 1,
+  "b": [
+   [
+    "Formal · positive",
+    [
+     "A principal gives an award",
+     "A mayor hands out a medal"
+    ]
+   ],
+   [
+    "Formal · negative",
+    [
+     "An officer writes a ticket",
+     "A referee shows a red card"
+    ]
+   ],
+   [
+    "Informal · positive",
+    [
+     "A friend gives a high five",
+     "A neighbor says thank you"
+    ]
+   ],
+   [
+    "Informal · negative",
+    [
+     "Shoppers glare",
+     "A cousin rolls her eyes"
+    ]
+   ]
+  ],
+  "v": [
+   "A student finds a wallet in an empty hall and returns it. Nobody saw. What kept the norm in place?",
+   "Internal control",
+   "A formal sanction",
+   "A"
+  ],
+  "w": "Nobody was there to reward or punish the student. The norm worked from the inside. That is internal control.",
+  "mis": "A sanction is not always a punishment. Praise and awards are sanctions too.",
+  "pu": "Which would change a school faster: more cameras or more belief in the rule?",
+  "pat": "People follow a rule nobody checks when…",
+  "x": "For one rule, write a formal sanction and an informal one.",
+  "ob": "Classify sanctions and tell internal control from external control.",
+  "sx": "Running in the hall: a detention slip is formal. A teammate saying “chill” is informal."
+ },
+ {
+  "n": 3,
+  "k": "9A",
+  "img": "MAHfKbTz9c0",
+  "t": "Why might someone break a rule to succeed?",
+  "s": "One scholarship. Two hundred applicants. One student has a tutor, a quiet room and an editor for an uncle. Another shares a phone with two brothers. The deadline is midnight.",
+  "q1": "WHO FEELS THE MOST PRESSURE, AND WHY",
+  "q2": "THREE THINGS A PERSON MIGHT DO",
+  "st": "Keep the goal the same. Change one resource. Does your prediction change?",
+  "h": "Strain grows between goals and means.",
+  "c": [
+   [
+    "STRAIN THEORY",
+    "Robert Merton’s idea that pressure builds when people want a goal but lack accepted ways to reach it."
+   ],
+   [
+    "INNOVATION",
+    "Keep the goal but break the rules to reach it."
+   ],
+   [
+    "RITUALISM",
+    "Follow the rules but give up on the goal."
+   ],
+   [
+    "RETREATISM",
+    "Give up on both the goal and the rules."
+   ],
+   [
+    "REBELLION",
+    "Replace both the goal and the rules with new ones."
+   ],
+   [
+    "FUNCTIONALIST VIEW",
+    "Deviance can serve society. The reaction to it shows everyone where the limits are."
+   ]
+  ],
+  "r": "Conformity keeps both the goal and the rules. It is the most common response.",
+  "tk": "If you could change one thing to lower the pressure to cheat, would you change the goal or the means?",
+  "lk": "More winners, more tutors, more time, different goals. Ask which part of strain each fix targets.",
+  "ah": "Five answers to one goal.",
+  "ai": "The goal is the scholarship. Drag one response beside each student.",
+  "m": [
+   [
+    "Conformity",
+    "Studies, follows the rules and applies"
+   ],
+   [
+    "Innovation",
+    "Pays someone else to write the essay"
+   ],
+   [
+    "Ritualism",
+    "Fills in every form but no longer cares about winning"
+   ],
+   [
+    "Retreatism",
+    "Stops applying and stops coming to meetings"
+   ],
+   [
+    "Rebellion",
+    "Starts a new fund with different goals and rules"
+   ]
+  ],
+  "v": [
+   "A runner wants to win but cannot pay for training, so she buys a banned drug. Which idea explains the pressure best?",
+   "Strain theory",
+   "Internal control",
+   "A"
+  ],
+  "w": "She wants an accepted goal but lacks accepted ways to reach it. Strain theory explains the pressure. Buying the drug is innovation.",
+  "mis": "Strain does not force anyone to break a rule. Two people under the same pressure may choose differently.",
+  "pu": "How could punishing one cheater help the honest runners? That is a functionalist question.",
+  "pat": "Pressure to break a rule grows when…",
+  "x": "How could one broken rule make a boundary clearer for everyone?",
+  "ob": "Use strain theory and the functionalist view to explain rule breaking.",
+  "sx": "When a cheater loses the prize, everyone sees which methods are out of bounds."
+ },
+ {
+  "n": 4,
+  "k": "9A",
+  "img": "MAHfKXDkECo",
+  "t": "Would the same behavior earn the same label?",
+  "s": "Two students paint the same wall on the same night. Monday’s report calls one “a talented kid who made a mistake.” It calls the other “a known troublemaker.” Same paint. Same wall.",
+  "q1": "WHAT EACH LABEL COULD LEAD TO",
+  "q2": "WHO GOT TO WRITE THE REPORT",
+  "st": "Write a one-line report for the same act, first kind and then harsh. Which words did the work?",
+  "h": "Ask who labels and who rules.",
+  "c": [
+   [
+    "LABELING THEORY",
+    "An interactionist idea. An act becomes deviant when others react and label it that way."
+   ],
+   [
+    "WHEN A LABEL STICKS",
+    "People may treat a person as the label. The person may start to accept it."
+   ],
+   [
+    "CONFLICT VIEW",
+    "People with power make rules that protect their interests and enforce them unevenly."
+   ],
+   [
+    "THREE LENSES",
+    "Functionalists ask about order. Conflict theorists ask about power. Interactionists ask about reactions."
+   ]
+  ],
+  "r": "Labeling asks who reacts. Conflict asks who benefits from the rule.",
+  "tk": "What would it take for someone to lose a bad label? Who has to change?",
+  "lk": "New evidence, new audience, time, a second chance. Keep names and real incidents out.",
+  "ah": "Which lens asks this?",
+  "ai": "Drag each question about the painted wall to the lens that would ask it.",
+  "b": [
+   [
+    "Functionalist",
+    [
+     "What limit did the reaction teach?",
+     "Did strain push them to act?"
+    ]
+   ],
+   [
+    "Interactionist",
+    [
+     "Who called it vandalism?",
+     "How did reputation change it?"
+    ]
+   ],
+   [
+    "Conflict",
+    [
+     "Who wrote the rule?",
+     "Whose interests does it protect?"
+    ]
+   ]
+  ],
+  "v": [
+   "Two shoppers forget to pay. One is called “confused.” One is called “a thief” because of an old rumor. Which view explains the difference?",
+   "Conflict view",
+   "Labeling theory",
+   "B"
+  ],
+  "w": "The act was the same. The reaction changed because of a reputation. Labeling theory focuses on how other people react.",
+  "mis": "Labeling theory does not say the act never happened. It says the reaction shapes what happens next.",
+  "pu": "What would you need to know to argue for the conflict view instead?",
+  "pat": "A label can change what happens next because…",
+  "x": "What would a labeling theorist look at first? What would a conflict theorist look at?",
+  "ob": "Compare functionalist, interactionist and conflict explanations of deviance.",
+  "sx": "Labeling: how people reacted to each student. Conflict: who made the rule and who gains."
+ },
+ {
+  "n": 5,
+  "wu": 1,
+  "ah": "Match the case to the idea.",
+  "ai": "Drag one idea beside each case. Every idea is used once.",
+  "m": [
+   [
+    "Strain theory",
+    "A salesman lies because the target is impossible to reach honestly"
+   ],
+   [
+    "Labeling theory",
+    "After one mistake, teachers call her “trouble” and she stops trying"
+   ],
+   [
+    "Conflict view",
+    "Owners write a rule that protects only their property"
+   ],
+   [
+    "Internal control",
+    "He waits for the walk sign on an empty street because he believes in it"
+   ],
+   [
+    "Positive deviance",
+    "A worker breaks a silence to report a dangerous machine"
+   ],
+   [
+    "Formal sanction",
+    "A city inspector fines a restaurant"
+   ]
+  ],
+  "tk": "Which theory explains cheating best? What would each of the others miss?"
+ },
+ {
+  "n": 6,
+  "k": "9B · 19C",
+  "img": "MAHfKVFB6Pk",
+  "t": "Which town has the higher arrest rate?",
+  "s": "“LAKE: THREE TIMES AS MANY ARRESTS!” Lake had 60 arrests. Pine had 20. The mayor of Lake drops her coffee. Then an intern asks, “How many people live there?”",
+  "q1": "YOUR FIRST REACTION TO THE HEADLINE",
+  "q2": "WHAT THE INTERN IS THINKING",
+  "st": "Compare a team that won 8 of 10 with a team that won 12 of 40. Which is better?",
+  "h": "Divide before you decide.",
+  "c": [
+   [
+    "VIOLENT CRIME",
+    "Crime that uses force or threatens it, such as robbery."
+   ],
+   [
+    "PROPERTY CRIME",
+    "Taking or damaging property without force, such as theft."
+   ],
+   [
+    "WHITE-COLLAR CRIME",
+    "Nonviolent crime for money by people in trusted jobs, such as fraud."
+   ],
+   [
+    "ARREST COUNT",
+    "How many arrests police made. It measures enforcement, not every crime."
+   ],
+   [
+    "RATE PER 1,000",
+    "Arrests divided by population, times 1,000. Pine: 20 ÷ 1,000 × 1,000 = 20."
+   ],
+   [
+    "WHY USE A RATE",
+    "Bigger towns usually have bigger counts. Rates make the comparison fair."
+   ]
+  ],
+  "r": "Lake has 60 arrests for 6,000 people. That is 10 per 1,000, half of Pine’s rate.",
+  "tk": "When could the count matter more than the rate?",
+  "lk": "Hiring officers, planning jail beds, budgets. The count tells you workload. The rate tells you comparison.",
+  "ah": "Find the rate.",
+  "ai": "Divide arrests by people, then multiply by 1,000. Drag each rate to its town.",
+  "m": [
+   [
+    "20 per 1,000",
+    "Pine: 1,000 people, 20 arrests"
+   ],
+   [
+    "10 per 1,000",
+    "Lake: 6,000 people, 60 arrests"
+   ],
+   [
+    "30 per 1,000",
+    "Cove: 2,000 people, 60 arrests"
+   ],
+   [
+    "5 per 1,000",
+    "Ridge: 10,000 people, 50 arrests"
+   ],
+   [
+    "4 per 1,000",
+    "Mesa: 25,000 people, 100 arrests"
+   ]
+  ],
+  "v": [
+   "Lake and Cove both had 60 arrests. Which town has the higher arrest rate?",
+   "Cove, with 30 per 1,000",
+   "Lake, with 10 per 1,000",
+   "A"
+  ],
+  "w": "The counts match, but Cove has far fewer people. Sixty arrests among 2,000 people is 30 per 1,000.",
+  "mis": "An arrest rate is not a crime rate. Some crimes lead to no arrest, and some people arrested are not guilty.",
+  "pu": "What could raise a town’s arrest rate without any more crime?",
+  "pat": "A bigger count can mislead when…",
+  "x": "Why might the town with more arrests have the lower arrest rate?",
+  "ob": "Calculate a rate per 1,000 and use it to compare two towns.",
+  "sx": "It may have many more people, so the arrests are spread over a larger number."
+ },
+ {
+  "n": 7,
+  "k": "9B · 19B",
+  "img": "MAHfKURjmXs",
+  "t": "What never reaches a police report?",
+  "s": "A bike vanishes from a porch. The owner shrugs: “They’d never find it.” No call. No form. No number. On paper, that street had a perfect week.",
+  "q1": "THREE REASONS SOMEONE MIGHT NOT CALL",
+  "q2": "HOW YOU COULD STILL FIND OUT",
+  "st": "Ask: What would make a victim more likely to report? What would make them less likely?",
+  "h": "Two sources see two different things.",
+  "c": [
+   [
+    "POLICE RECORDS",
+    "Crimes police know about, plus arrests. A crime nobody reports is missing."
+   ],
+   [
+    "VICTIM SURVEY",
+    "The National Crime Victimization Survey, or NCVS, asks people 12 and older about crimes against them."
+   ],
+   [
+    "WHAT THE NCVS ADDS",
+    "It counts crimes people never reported to police."
+   ],
+   [
+    "WHAT THE NCVS MISSES",
+    "Murder, because victims cannot answer. It also misses crimes against businesses."
+   ]
+  ],
+  "r": "Neither source counts every crime. Cross-check them before you trust a claim.",
+  "tk": "Why would somebody decide not to report a crime? Which reasons can a city change?",
+  "lk": "Fear, distrust, small loss, knowing the person, no time, language. Keep it fictional. Do not ask for personal experiences.",
+  "ah": "Which source would catch it?",
+  "ai": "Drag each case to the source that could show it.",
+  "b": [
+   [
+    "Police records only",
+    [
+     "A murder",
+     "A store break-in the owner reported"
+    ]
+   ],
+   [
+    "Victim survey only",
+    [
+     "A stolen bike nobody reported",
+     "A shove he told no one about"
+    ]
+   ],
+   [
+    "Both could show it",
+    [
+     "A robbery she reported to police",
+     "A stolen phone she reported"
+    ]
+   ]
+  ],
+  "v": [
+   "Police reports of theft fell 20%. The victim survey shows theft did not change. What is the best conclusion?",
+   "Theft fell by 20%",
+   "Fewer thefts were reported",
+   "B"
+  ],
+  "w": "People were victims just as often. The police number fell because fewer of them called. Reporting changed, not theft.",
+  "mis": "The survey is not perfect either. People forget, guess dates or keep things private.",
+  "pu": "What headline would the police number support? What headline would it not support?",
+  "pat": "A number can fall without the problem falling when…",
+  "x": "Write one claim that neither source can prove.",
+  "ob": "Compare police records with the National Crime Victimization Survey.",
+  "sx": "“We know every crime that happened here last year.” Neither source counts everything."
+ },
+ {
+  "n": 8,
+  "k": "9B · 19C",
+  "img": "MAHfKURjmXs",
+  "t": "What can a gap in rates tell us?",
+  "s": "North Park has twice the arrest rate of South Park. A caller on the radio says, “Well, that tells you about the people.” The host pauses. “Does it? North Park has four times the patrols.”",
+  "q1": "WHAT THE CALLER ASSUMED",
+  "q2": "WHAT ELSE COULD MAKE THE GAP",
+  "st": "If a teacher checked phones in one class only, which class would have the most phone violations?",
+  "h": "A gap is a question, not an answer.",
+  "c": [
+   [
+    "AGE AND GENDER",
+    "U.S. arrest rates are higher for men than women, and higher for young adults than for older adults."
+   ],
+   [
+    "ETHNICITY AND INCOME",
+    "Arrest rates also differ by ethnicity and by socioeconomic status. The gap alone does not say why."
+   ],
+   [
+    "REPORTING",
+    "Some communities call the police more often than others do."
+   ],
+   [
+    "ENFORCEMENT",
+    "More patrols in one place can mean more arrests there."
+   ],
+   [
+    "EXPOSURE",
+    "Poverty, few jobs and unsafe areas are not spread evenly across groups."
+   ],
+   [
+    "GROUPS ARE NOT PEOPLE",
+    "A group rate cannot tell you what any one person did or will do."
+   ]
+  ],
+  "r": "Before you explain a gap, name what else differs between the groups.",
+  "tk": "What one number would you ask for next to explain the North Park gap?",
+  "lk": "Patrol hours, survey results, calls to police, jobs, age mix. Redirect any claim about what a group “is like” back to missing variables.",
+  "ah": "What could explain it?",
+  "ai": "Drag each clue to the explanation it supports.",
+  "b": [
+   [
+    "Reporting",
+    [
+     "South Park residents rarely call police",
+     "A new app makes it easy to report"
+    ]
+   ],
+   [
+    "Enforcement",
+    [
+     "North Park has four times the patrols",
+     "Officers stop more cars on one road"
+    ]
+   ],
+   [
+    "Exposure",
+    [
+     "The only factory in town closed",
+     "Street lights are out on six blocks"
+    ]
+   ]
+  ],
+  "v": [
+   "The survey finds equal theft in both parks, but North Park has twice the arrests. Which clue explains the gap best?",
+   "People in North Park steal more",
+   "North Park has more patrols",
+   "B"
+  ],
+  "w": "The survey shows theft is equal, so behavior does not explain the gap. More patrols can produce more arrests.",
+  "mis": "A high group rate does not make any one member likely to offend. Most people in every group are never arrested.",
+  "pu": "Which result would make you change your mind about the patrols?",
+  "pat": "Two groups can have different rates because…",
+  "x": "Name one missing variable that could change how you read this gap.",
+  "ob": "Explain differences in crime and arrest rates without judging individuals.",
+  "sx": "Patrol hours. If officers spend more time in one area, they will find more there."
+ },
+ {
+  "n": 9,
+  "k": "9C",
+  "img": "MAHfKR-cORs",
+  "t": "What should a justice system accomplish?",
+  "s": "A 19-year-old smashed a shop window and took a guitar. The owner wants payback. The neighbor wants a warning to others. The mayor wants him off the street. His coach wants him in job training.",
+  "q1": "WHOSE ANSWER YOU WOULD BACK",
+  "q2": "WHAT YOUR CHOICE IS MEANT TO DO",
+  "st": "Ask: Would your answer change if it were his third break-in? What changed, the goal or the facts?",
+  "h": "Four people, four goals.",
+  "c": [
+   [
+    "THREE PARTS",
+    "Police investigate and arrest. Courts decide guilt and sentences. Corrections carries out the sentence."
+   ],
+   [
+    "RETRIBUTION",
+    "Punishment the person deserves for the harm done."
+   ],
+   [
+    "DETERRENCE",
+    "A penalty meant to discourage this person or others from offending."
+   ],
+   [
+    "INCAPACITATION",
+    "Removing the person so they cannot offend in the community."
+   ],
+   [
+    "REHABILITATION",
+    "Training, treatment or schooling that helps a person change."
+   ],
+   [
+    "PLEA BARGAIN",
+    "A guilty plea in exchange for a lesser charge or sentence. Most convictions end this way."
+   ]
+  ],
+  "r": "To name the goal, ask what the action is meant to do.",
+  "tk": "Can one sentence serve two goals at once? Build an example.",
+  "lk": "Prison with job training: incapacitation and rehabilitation. A public fine: retribution and deterrence.",
+  "ah": "Name the goal.",
+  "ai": "Drag one goal beside each quote about the stolen guitar.",
+  "m": [
+   [
+    "Retribution",
+    "“He hurt the owner, so he should pay for it.”"
+   ],
+   [
+    "Deterrence",
+    "“Make the fine so big that nobody tries this again.”"
+   ],
+   [
+    "Incapacitation",
+    "“He can’t break a window from a locked cell.”"
+   ],
+   [
+    "Rehabilitation",
+    "“Teach him a trade and treat the problem.”"
+   ],
+   [
+    "Plea bargain",
+    "“Admit it now and we will lower the charge.”"
+   ]
+  ],
+  "v": [
+   "A city posts every fine on billboards so drivers think twice about speeding. Which goal is this?",
+   "Deterrence",
+   "Rehabilitation",
+   "A"
+  ],
+  "w": "The billboards warn other drivers before they speed. A penalty meant to discourage offending is deterrence.",
+  "mis": "Prison is not a goal. It is a tool. The same prison can serve retribution, incapacitation or rehabilitation.",
+  "pu": "What evidence would show that the billboard plan worked?",
+  "pat": "You can tell the goal of a sentence by…",
+  "x": "Match one action to its goal: a drug treatment program.",
+  "ob": "Identify the parts of the justice system and match actions to four goals.",
+  "sx": "Rehabilitation. It is meant to help the person change."
+ },
+ {
+  "n": 10,
+  "k": "9C · 19C",
+  "img": "MAHfKemtRgc",
+  "t": "Which program reduced repeat offending?",
+  "s": "“FRESH START WORKS! Only 10% rearrested!” Second Chance had 30%. The council is ready to cut Second Chance. Then a clerk reads the small print. Fresh Start checked after six months. Second Chance checked after three years.",
+  "q1": "WHAT IS UNFAIR ABOUT THIS RACE",
+  "q2": "WHAT ELSE YOU WOULD CHECK",
+  "st": "Compare two diets. One was weighed after a week, one after a year. Is that fair?",
+  "h": "Check the race before the winner.",
+  "c": [
+   [
+    "RECIDIVISM",
+    "Offending again after an earlier arrest or sentence. It is often measured by rearrest."
+   ],
+   [
+    "SAME FOLLOW-UP",
+    "More time means more chances to be rearrested. Compare equal periods."
+   ],
+   [
+    "SAME STARTING POINT",
+    "If one program picks only low-risk people, its rate will look better."
+   ],
+   [
+    "SAME MEASURE",
+    "Rearrest, reconviction and return to prison are three different counts."
+   ]
+  ],
+  "r": "Fair test: same time, similar people, same measure.",
+  "tk": "You run Second Chance. What do you say to the council in thirty seconds?",
+  "lk": "Six months is not three years. Who was let in? What was counted? Ask for equal follow-up.",
+  "ah": "Find the unfair part.",
+  "ai": "Drag each fact to the problem it creates.",
+  "b": [
+   [
+    "Different time",
+    [
+     "One checked after 6 months",
+     "One stopped counting after a year"
+    ]
+   ],
+   [
+    "Different people",
+    [
+     "One took only first offenders",
+     "One turned away risky applicants"
+    ]
+   ],
+   [
+    "Different measure",
+    [
+     "One counted only new convictions",
+     "One counted every rearrest"
+    ]
+   ]
+  ],
+  "v": [
+   "Both programs now check after three years. Fresh Start still accepts only first offenders. Is the comparison fair?",
+   "Yes, the time now matches",
+   "No, the people still differ",
+   "B"
+  ],
+  "w": "Equal time fixes one problem. First offenders may be less likely to offend again, so the groups still start in different places.",
+  "mis": "A lower rearrest rate does not prove a program worked. The people or the follow-up may explain it.",
+  "pu": "How could random assignment help here? Is it fair to the people involved?",
+  "pat": "Two programs can be compared only when…",
+  "x": "Repair the comparison. Write one change that would make it fair.",
+  "ob": "Define recidivism and judge whether a program comparison is fair.",
+  "sx": "Check both programs after three years and use people with similar records."
+ },
+ {
+  "n": 11,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "Rate per 1,000",
+    "15 arrests for every 1,000 people"
+   ],
+   [
+    "NCVS",
+    "A survey asks households about crimes they never reported"
+   ],
+   [
+    "White-collar crime",
+    "An accountant secretly moves company money"
+   ],
+   [
+    "Incapacitation",
+    "A judge orders prison so he cannot offend in the city"
+   ],
+   [
+    "Rehabilitation",
+    "A sentence includes counseling and welding class"
+   ],
+   [
+    "Recidivism",
+    "She is arrested again a year after release"
+   ]
+  ],
+  "tk": "A mayor says, “Arrests fell, so crime fell.” What two questions do you ask?"
+ },
+ {
+  "n": 12,
+  "k": "10A",
+  "img": "MAHfKbjMing",
+  "t": "Can someone have prestige without wealth?",
+  "s": "At the parade, everyone stands for Mr. Ortega, the retired fire chief. He drives a 20-year-old truck. Behind him rolls a gold sports car. Nobody knows the driver. Nobody stands.",
+  "q1": "WHO HAS MORE, AND MORE OF WHAT",
+  "q2": "SOMETHING MONEY DID NOT BUY HERE",
+  "st": "Ask: Who gets the most respect in town but the least pay?",
+  "h": "Rank has more than one ladder.",
+  "c": [
+   [
+    "SOCIAL STRATIFICATION",
+    "A society’s system for ranking groups by what they have."
+   ],
+   [
+    "INCOME",
+    "Money coming in, such as a paycheck."
+   ],
+   [
+    "WEALTH",
+    "Everything you own minus everything you owe."
+   ],
+   [
+    "POWER",
+    "The ability to get your way, even when others object."
+   ],
+   [
+    "PRESTIGE",
+    "Respect and honor from other people."
+   ],
+   [
+    "SOCIOECONOMIC STATUS",
+    "Income, education and job together. It sorts people into upper, middle, working and lower class."
+   ]
+  ],
+  "r": "Income flows in. Wealth is what stays after debts.",
+  "tk": "If you could have only one, would you pick wealth, power or prestige? What would you lose?",
+  "lk": "Trade-offs. A judge has power, a star has wealth, a nurse has prestige. Ask whether one can turn into another.",
+  "ah": "Four kinds of rank.",
+  "ai": "Drag one label beside each person.",
+  "m": [
+   [
+    "Income",
+    "A driver is paid $900 every Friday"
+   ],
+   [
+    "Wealth",
+    "A farmer owns land worth far more than she owes"
+   ],
+   [
+    "Power",
+    "A board member can close a school over protests"
+   ],
+   [
+    "Prestige",
+    "A teacher wins no money, but the whole town honors him"
+   ],
+   [
+    "Socioeconomic status",
+    "A form asks for her job, degree and yearly pay"
+   ]
+  ],
+  "v": [
+   "A surgeon earns $400,000 a year. She owes $600,000 more than everything she owns is worth. Which is true?",
+   "High income, high wealth",
+   "High income, negative wealth",
+   "B"
+  ],
+  "w": "Her paycheck is large, so her income is high. Wealth subtracts debt. She owes more than she owns, so her wealth is below zero.",
+  "mis": "A big paycheck does not make someone wealthy. Income and wealth are different measures.",
+  "pu": "Name a person with power but little prestige. How did they get it?",
+  "pat": "A person can rank high in one way and low in another because…",
+  "x": "Give one person who has prestige without wealth. How do you know?",
+  "ob": "Tell income, wealth, power and prestige apart.",
+  "sx": "A volunteer coach everyone admires who rents a small apartment."
+ },
+ {
+  "n": 13,
+  "k": "10A · 10C",
+  "img": "MAHfKS1XJkI",
+  "t": "How open is a class system?",
+  "s": "Two staircases stand in one hall. On the first, each step is a locked room. You stay where you were born. The second has no locks. But some steps are missing, and some people started on the tenth floor.",
+  "q1": "WHERE WOULD HARD WORK HELP MORE",
+  "q2": "WHAT COULD STILL HOLD SOMEONE BACK",
+  "st": "Ask: What helps a person move up a step besides effort?",
+  "h": "Two systems, two kinds of doors.",
+  "c": [
+   [
+    "CASTE SYSTEM",
+    "A closed system. Rank is set at birth and lasts for life."
+   ],
+   [
+    "CLASS SYSTEM",
+    "A more open system. Rank depends partly on birth and partly on what people do."
+   ],
+   [
+    "SOCIAL MOBILITY",
+    "Moving up or down in rank, in one lifetime or from parents to children."
+   ],
+   [
+    "MOTIVATION",
+    "Effort can change rank in a class system. In a caste system it rarely can."
+   ],
+   [
+    "FUNCTIONALIST VIEW",
+    "Unequal rewards draw skilled people to the most important jobs."
+   ],
+   [
+    "CONFLICT VIEW",
+    "People at the top use power and wealth to keep their place."
+   ]
+  ],
+  "r": "Mobility can be within one lifetime or between generations. Say which one you mean.",
+  "tk": "A pro athlete earns more than a nurse. Which view explains it better? Where does it fall short?",
+  "lk": "Functionalist: rare skill. Conflict: who owns the league. Ask which job a city would miss first.",
+  "ah": "Which door is this?",
+  "ai": "Drag each case to the best box.",
+  "b": [
+   [
+    "Caste",
+    [
+     "At birth a boy is assigned his father’s trade",
+     "Marriage outside your rank is forbidden"
+    ]
+   ],
+   [
+    "Class: one lifetime",
+    [
+     "A cook saves, studies and becomes a doctor",
+     "A banker loses it all and drives a cab"
+    ]
+   ],
+   [
+    "Class: generations",
+    [
+     "A janitor’s daughter becomes a judge",
+     "A mine owner’s son works in a mail room"
+    ]
+   ]
+  ],
+  "v": [
+   "“Top schools take donors’ children first, so the same families stay on top.” Which view is this?",
+   "Functionalist view",
+   "Conflict view",
+   "B"
+  ],
+  "w": "The speaker says families with wealth use it to hold their place. That is the conflict view.",
+  "mis": "An open system does not mean an equal start. People can move, but not all begin on the same step.",
+  "pu": "How would a functionalist answer the speaker about donors’ children?",
+  "pat": "Hard work changes rank more when…",
+  "x": "Compare two kinds of mobility in one or two sentences.",
+  "ob": "Compare caste and class systems and two theories of stratification.",
+  "sx": "One lifetime: a cook becomes a doctor. Generations: a janitor’s child becomes a judge."
+ },
+ {
+  "n": 14,
+  "k": "10B · 10D · 12C · 12D",
+  "img": "MAHfKXlKl2k",
+  "t": "What does a paycheck buy in different places?",
+  "s": "Three kitchens. The same $600. In Ash Creek it covers rent, groceries and a doctor. In Bayport it covers half the rent. In one village overseas it feeds a family for a year, but the nearest doctor is two days away.",
+  "q1": "WHICH KITCHEN YOU WOULD CHOOSE",
+  "q2": "WHAT THE $600 CANNOT TELL YOU",
+  "st": "Ask: What do you need besides money to see a doctor?",
+  "h": "Money is only part of poverty.",
+  "c": [
+   [
+    "ABSOLUTE POVERTY",
+    "Lacking the basics to live, such as food, clean water or shelter."
+   ],
+   [
+    "RELATIVE POVERTY",
+    "Having far less than most people in the same society."
+   ],
+   [
+    "POVERTY LINE",
+    "An income level the U.S. government sets by family size to count who is poor."
+   ],
+   [
+    "LIFE CHANCES",
+    "The odds of good schooling, safety and health. Poverty lowers them."
+   ],
+   [
+    "GLOBAL INEQUALITY",
+    "Nations differ widely in income, so birthplace shapes health and schooling."
+   ],
+   [
+    "HEALTH CARE",
+    "Many wealthy nations cover everyone. The U.S. mixes private insurance and public programs."
+   ]
+  ],
+  "r": "Access to care needs four things: a place nearby, an open time, a price you can pay and coverage.",
+  "tk": "Poverty hurts the family. How does it also cost the whole town?",
+  "lk": "Missed school, sicker workers, fewer shoppers, higher emergency costs. Keep personal finances out of it.",
+  "ah": "What kind of problem is it?",
+  "ai": "Drag each case to the best box.",
+  "b": [
+   [
+    "Absolute poverty",
+    [
+     "No clean water within ten miles",
+     "Children go days without food"
+    ]
+   ],
+   [
+    "Relative poverty",
+    [
+     "Fed and housed, but far behind the neighbors",
+     "Only student without a home computer"
+    ]
+   ],
+   [
+    "Health care access",
+    [
+     "The nearest clinic is 90 miles away",
+     "A new job offers no insurance"
+    ]
+   ]
+  ],
+  "v": [
+   "A family has food and heat but earns a third of what most people around it earn. Which term fits?",
+   "Absolute poverty",
+   "Relative poverty",
+   "B"
+  ],
+  "w": "The family has the basics, so this is not absolute poverty. It has far less than most people nearby. That is relative poverty.",
+  "mis": "Having a clinic in town does not mean everyone can use it. Cost, time and coverage can still block care.",
+  "pu": "Which would help more in Bayport: higher pay or lower rent? What data would you want?",
+  "pat": "The same paycheck can mean different things because…",
+  "x": "Name one barrier to health care that is not about money.",
+  "ob": "Define poverty and compare access to health care across places.",
+  "sx": "Distance. If the clinic is 90 miles away, a free visit still may not happen."
+ },
+ {
+  "n": 15,
+  "k": "11A · 11B · 11C",
+  "img": "MAHfKT4sJFU",
+  "t": "Where does a judgment become an action?",
+  "s": "Two applications sit on the desk. Same grades. Same experience. One lists an address on Elm Street. The manager thinks, “Elm Street people are lazy.” The pen hangs in the air.",
+  "q1": "WHAT HAS HAPPENED SO FAR",
+  "q2": "THE MOMENT IT BECOMES UNFAIR TREATMENT",
+  "st": "Ask: If the manager thinks it but hires fairly, has anyone been treated differently?",
+  "h": "Belief, attitude, action.",
+  "c": [
+   [
+    "RACE AND ETHNICITY",
+    "Race sorts people by physical traits a society treats as important. Ethnicity is shared culture."
+   ],
+   [
+    "MINORITY GROUP",
+    "A group with less power that gets unequal treatment. It is about power, not size."
+   ],
+   [
+    "STEREOTYPE",
+    "A fixed belief about a whole group. It can limit jobs, grades and friendships."
+   ],
+   [
+    "PREJUDICE",
+    "An attitude. Judging people before you know them."
+   ],
+   [
+    "BIAS",
+    "A lean for or against a group. A person may not notice it."
+   ],
+   [
+    "DISCRIMINATION",
+    "An action. Treating people unfairly because of their group."
+   ]
+  ],
+  "r": "Prejudice stays in the head. Discrimination shows up in what people do.",
+  "tk": "Can a “nice” stereotype still do harm? Build a fictional example.",
+  "lk": "“Elm Street kids are good at math” makes a struggling student hide it. Use made-up groups only.",
+  "ah": "Head or hands?",
+  "ai": "Drag each case to the best box.",
+  "b": [
+   [
+    "Stereotype",
+    [
+     "“All skaters skip class”",
+     "“Every Elm Street kid is good at math”"
+    ]
+   ],
+   [
+    "Prejudice",
+    [
+     "Dislikes skaters before meeting one",
+     "Feels uneasy about anyone from Elm Street"
+    ]
+   ],
+   [
+    "Discrimination",
+    [
+     "Will not rent to Elm Street families",
+     "Throws out every skater’s application"
+    ]
+   ]
+  ],
+  "v": [
+   "The manager dislikes people from Elm Street but still hires the best applicant, who lives there. What is present?",
+   "Prejudice without discrimination",
+   "Discrimination without prejudice",
+   "A"
+  ],
+  "w": "The dislike is an attitude, so prejudice is there. The hiring was fair, so no one was treated unfairly. No discrimination took place.",
+  "mis": "A minority group is not always the smaller group. A large group with little power can still be a minority group.",
+  "pu": "Can discrimination happen without prejudice? Think of a rule applied by habit.",
+  "pat": "A judgment becomes discrimination when…",
+  "x": "Point to the exact action that turns prejudice into discrimination.",
+  "ob": "Contrast stereotype, prejudice, bias and discrimination.",
+  "sx": "Throwing the application away. Until then it was only an attitude."
+ },
+ {
+  "n": 16,
+  "k": "11D · 11E",
+  "img": "MAHfKcg8MhM",
+  "t": "Can a rule outlast its repeal?",
+  "s": "The law that split the town ended decades ago. The old loan map is still in a drawer, with a red line down Maple Street. On one side, a new school. On the other, a leaking roof. No law says so today.",
+  "q1": "WHAT ENDED AND WHAT DID NOT",
+  "q2": "HOW THE OLD LINE STILL WORKS",
+  "st": "Ask: If a race was unfair for ten laps, is it fair once the rules change on lap eleven?",
+  "h": "Some rules are written. Some are habits.",
+  "c": [
+   [
+    "DE JURE OR DE FACTO",
+    "De jure is set by law. De facto happens by custom or practice, with no law behind it."
+   ],
+   [
+    "INSTITUTIONAL RACISM",
+    "Rules or routines in schools, banks or courts that produce unequal results by race."
+   ],
+   [
+    "AFRICAN AMERICANS",
+    "Slavery, then Jim Crow laws that separated schools, buses and housing."
+   ],
+   [
+    "AMERICAN INDIANS",
+    "Forced from their homelands. Many children were sent to distant boarding schools."
+   ],
+   [
+    "ASIAN AMERICANS",
+    "An 1882 law barred Chinese workers. Japanese Americans were held in camps in World War II."
+   ],
+   [
+    "HISPANIC AMERICANS",
+    "Many children were sent to separate “Mexican schools.” Mass removals came in the 1930s."
+   ]
+  ],
+  "r": "Treatment has ranged from legal protection to segregation, forced removal and genocide, the attempt to destroy a group.",
+  "tk": "Banks once refused loans in marked neighborhoods. How could that still matter to a grandchild today?",
+  "lk": "Homes build wealth. Less wealth, lower property taxes, weaker school funding, less to pass on.",
+  "ah": "Law or custom?",
+  "ai": "Drag each case to the best box.",
+  "b": [
+   [
+    "De jure: set by law",
+    [
+     "State law separates train cars by race",
+     "An 1882 act bars Chinese workers",
+     "A city code lists who may live where",
+     "A state law sends children to separate schools"
+    ]
+   ],
+   [
+    "De facto: by custom",
+    [
+     "The law is gone but two pools stay separate",
+     "Jobs spread only by word of mouth",
+     "Old loan maps still shape who owns homes",
+     "A club has no rule but never admits outsiders"
+    ]
+   ]
+  ],
+  "v": [
+   "School lines follow a neighborhood divide made by old loan rules. No current law mentions race. What is this today?",
+   "De jure segregation",
+   "De facto segregation",
+   "B"
+  ],
+  "w": "No law requires the split now, so it is not de jure. The old practice still shapes who lives where. The separation is de facto.",
+  "mis": "Repealing a law does not erase its effects. De facto patterns can last for generations.",
+  "pu": "Nobody on the school board is prejudiced. Can the result still be institutional racism?",
+  "pat": "A rule can end while its effects stay because…",
+  "x": "Trace one path from an old rule to a present-day gap.",
+  "ob": "Compare de jure and de facto discrimination and explain institutional racism.",
+  "sx": "No loans → fewer homes owned → less property tax → less school money."
+ },
+ {
+  "n": 17,
+  "k": "12A · 11D · 21C",
+  "img": "MAHfKbvoXwM",
+  "t": "Who gets access to the training program?",
+  "s": "Twenty paid spots to learn welding. All twenty are filled before the poster goes up. “My cousin told me,” says one. “My uncle’s a welder,” says another. Nineteen of the twenty are men. Nobody broke a rule.",
+  "q1": "HOW THIS HAPPENED WITHOUT A BAD GUY",
+  "q2": "WHO NEVER HEARD ABOUT IT",
+  "st": "Ask: How did you hear about the last good thing you signed up for?",
+  "h": "Chances travel through people.",
+  "c": [
+   [
+    "GENDER ROLES",
+    "What a society expects of men and women. They can steer people toward or away from certain jobs."
+   ],
+   [
+    "EFFECT ON OPPORTUNITY",
+    "On average, U.S. women working full time earn less than men working full time."
+   ],
+   [
+    "GLASS CEILING",
+    "An unwritten barrier that keeps many women out of top jobs."
+   ],
+   [
+    "REFERRAL NETWORK",
+    "Hearing about chances from people you know. It tends to repeat who is already inside."
+   ],
+   [
+    "COMPROMISE",
+    "Each side gives up something so both can agree."
+   ],
+   [
+    "NEGOTIATION",
+    "Two sides talk and trade offers until they reach a deal."
+   ]
+  ],
+  "r": "A process can be unequal even when nobody meant it to be. Check who hears about the chance.",
+  "tk": "Half the room wants an open lottery for spots. Half wants to keep referrals. What compromise could both live with?",
+  "lk": "Split the spots, post openings two weeks early, interview everyone who applies. Ask what each side gave up.",
+  "ah": "Which door does it open?",
+  "ai": "Drag each fix to the problem it solves.",
+  "b": [
+   [
+    "Who hears about it",
+    [
+     "Post openings at every school",
+     "Announce spots two weeks early"
+    ]
+   ],
+   [
+    "Who feels invited",
+    [
+     "Show men and women in the photos",
+     "Cut “strong guys wanted” from the ad"
+    ]
+   ],
+   [
+    "Who can attend",
+    [
+     "Offer an evening class",
+     "Help with child care costs"
+    ]
+   ]
+  ],
+  "v": [
+   "The program can pay for one fix. Nearly every trainee heard about it from family. Which fix fits the evidence?",
+   "Post openings at every school",
+   "Buy newer welding tools",
+   "A"
+  ],
+  "w": "The evidence points to who hears about the spots. Posting them widely breaks the family network. New tools help only people already inside.",
+  "mis": "A referral is not cheating. The problem is what happens when it is the only way in.",
+  "pu": "What number would you check in a year to see if the fix worked?",
+  "pat": "Opportunity stays unequal when…",
+  "x": "Test your explanation. What evidence would prove you wrong?",
+  "ob": "Analyze how gender roles and referral networks affect opportunity.",
+  "sx": "If openings were posted everywhere and the group stayed 95% men, networks were not the main cause."
+ },
+ {
+  "n": 18,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "Prestige",
+    "Strangers stand and clap when the old coach walks in"
+   ],
+   [
+    "Wealth",
+    "She owns three buildings and owes nothing"
+   ],
+   [
+    "Discrimination",
+    "A landlord turns away every family from one group"
+   ],
+   [
+    "De facto segregation",
+    "No law divides the pools, but custom still does"
+   ],
+   [
+    "Social mobility",
+    "A farm worker’s son becomes a surgeon"
+   ],
+   [
+    "Relative poverty",
+    "He has food and heat but far less than his neighbors"
+   ]
+  ],
+  "tk": "Name one way unequal chances can continue after an unfair law is gone."
+ },
+ {
+  "n": 19,
+  "k": "9A · 9B",
+  "img": "MAHfKYlF_zU",
+  "t": "Which claim survives a fact check?",
+  "s": "Four headlines hit your desk at 4:55. The paper prints at 5:00. “CRIME DOUBLES!” “NEW PROGRAM CURES CRIME!” “TEENS ARE DANGEROUS!” The fourth is so boring nobody wants it. The fourth is true.",
+  "q1": "WHAT MAKES YOU SUSPICIOUS",
+  "q2": "WHAT THE BORING ONE MIGHT SAY",
+  "st": "Turn “CRIME DOUBLES!” into a true headline if thefts went from 1 to 2.",
+  "h": "Six questions before you print.",
+  "c": [
+   [
+    "COUNT OR RATE?",
+    "Different sized places need a rate per 1,000."
+   ],
+   [
+    "REPORTED OR REAL?",
+    "Police numbers miss crimes nobody reported."
+   ],
+   [
+    "SAME TIME?",
+    "Compare equal periods, not six months with three years."
+   ],
+   [
+    "SAME PEOPLE?",
+    "Check who was picked before you credit a program."
+   ],
+   [
+    "GROUP OR PERSON?",
+    "A group rate says nothing sure about one person."
+   ],
+   [
+    "WHAT ELSE CHANGED?",
+    "More patrols can raise arrests without more crime."
+   ]
+  ],
+  "r": "A defensible claim names the number, the place, the time and the limit.",
+  "tk": "Why do weak claims spread faster than careful ones?",
+  "lk": "Emotion, speed, short words, fear. Ask how they would make a careful headline interesting.",
+  "ah": "Find the flaw.",
+  "ai": "Drag the right question beside each headline.",
+  "m": [
+   [
+    "Count or rate?",
+    "“City of a million has more theft than a village!”"
+   ],
+   [
+    "Reported or real?",
+    "“Fewer people called police, so crime is over!”"
+   ],
+   [
+    "Same time?",
+    "“Our 3-month record beats their 5-year record!”"
+   ],
+   [
+    "Same people?",
+    "“Our club takes only top students. Our club works!”"
+   ],
+   [
+    "Group or person?",
+    "“His age group has more arrests, so watch him!”"
+   ],
+   [
+    "What else changed?",
+    "“We tripled patrols and arrests jumped. Crime wave!”"
+   ]
+  ],
+  "v": [
+   "Which headline would you print?",
+   "“Reported thefts rose from 40 to 50 in one year”",
+   "“Theft is out of control and getting worse”",
+   "A"
+  ],
+  "w": "Headline A names what was counted, how much and over what time. Headline B gives a feeling with no number, place or period.",
+  "mis": "A true number can still sit inside a false headline. Check the claim, not only the digits.",
+  "pu": "What limit would you add to headline A in one short sentence?",
+  "pat": "A claim survives a fact check when…",
+  "x": "Write one defensible headline about arrests in a made-up town.",
+  "ob": "Judge claims about crime and deviance against evidence.",
+  "sx": "“Pine made 20 arrests per 1,000 people last year. Unreported crime is not included.”"
+ },
+ {
+  "n": 20,
+  "k": "10A · 11B",
+  "img": "MAHfKdCjrGE",
+  "t": "Can one case have several explanations?",
+  "s": "The board shows one photo: an empty chair on graduation day. Red strings run everywhere. A warning letter. A pay stub. A map. A nickname someone wrote in marker. Four detectives. Four theories. One chair.",
+  "q1": "YOUR FIRST THEORY",
+  "q2": "THE STRING YOU WOULD PULL NEXT",
+  "st": "Pick one clue. What would each detective say it means?",
+  "h": "One chair, four detectives.",
+  "c": [
+   [
+    "STRAIN",
+    "He wanted the diploma but had to work nights. The goal stayed. The means ran out."
+   ],
+   [
+    "LABELING",
+    "After one mistake people called him a troublemaker. He began to act like one."
+   ],
+   [
+    "CONFLICT",
+    "The rules cost more for families with less power and money."
+   ],
+   [
+    "DISCRIMINATION",
+    "He was treated differently from others who did the same thing."
+   ]
+  ],
+  "r": "Several explanations can be partly true. Evidence tells you how much weight each one gets.",
+  "tk": "Which detective would you want on your own team? What would that detective miss?",
+  "lk": "Each lens has a blind spot. Labeling can miss money. Conflict can miss one teacher’s choices.",
+  "ah": "Whose clue is it?",
+  "ai": "Drag each clue to the explanation it supports most.",
+  "b": [
+   [
+    "Strain",
+    [
+     "A pay stub for 35 hours a week",
+     "A note: “I still want to graduate”"
+    ]
+   ],
+   [
+    "Labeling",
+    [
+     "“Trouble” written on his file in grade 9",
+     "He says, “They think I’m bad anyway”"
+    ]
+   ],
+   [
+    "Discrimination",
+    [
+     "Others skipped as often with no letter",
+     "Only students from his street got fined"
+    ]
+   ]
+  ],
+  "v": [
+   "A new record shows every student who missed ten days got the same letter. Which explanation just got weaker?",
+   "Strain",
+   "Discrimination",
+   "B"
+  ],
+  "w": "Discrimination means unequal treatment. If everyone got the same letter, that clue no longer supports it. Strain is untouched.",
+  "mis": "Finding one good explanation does not rule out the others. Keep testing until the evidence separates them.",
+  "pu": "What clue would weaken the strain explanation?",
+  "pat": "I trust one explanation over another when…",
+  "x": "Name one clue that would change your conclusion. Say why.",
+  "ob": "Weigh several sociological explanations for one case.",
+  "sx": "If he had no job and lots of help, strain would explain much less."
+ }
+]

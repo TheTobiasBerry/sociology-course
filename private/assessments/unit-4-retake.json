@@ -1,0 +1,629 @@
+{
+ "Unit 4 retake · Unequal Ground": [
+  {
+   "stem": "Which act is deviant but not a crime?",
+   "options": [
+    "Robbing a store late at night",
+    "Shouting during a silent ceremony",
+    "Painting a city bus without permission",
+    "Stealing a bike from a school rack"
+   ],
+   "key": "Shouting during a silent ceremony",
+   "rationale": "Shouting breaks a norm but no written law. The others break the law.",
+   "teks": [
+    "9A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 2,
+     "text": "Behavior that breaks a significant norm. It may be legal or illegal."
+    },
+    {
+     "deck": 6,
+     "page": 2,
+     "text": "An act that breaks a written law and can bring a government penalty."
+    }
+   ]
+  },
+  {
+   "stem": "What is internal control?",
+   "options": [
+    "Following a norm to win a prize or an award",
+    "Breaking a norm to reach an important goal",
+    "Following a norm because an officer is nearby",
+    "Following a norm because you believe in it"
+   ],
+   "key": "Following a norm because you believe in it",
+   "rationale": "Internal control works even when nobody is watching.",
+   "teks": [
+    "9A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 6,
+     "text": "You follow a norm because you believe in it, even when nobody is watching."
+    }
+   ]
+  },
+  {
+   "stem": "A nurse breaks her office’s habit of silence and reports a machine that is hurting patients. Which idea does this show?",
+   "options": [
+    "Retreatism",
+    "Positive deviance",
+    "A formal sanction",
+    "A property crime"
+   ],
+   "key": "Positive deviance",
+   "rationale": "She broke a norm in a way that helped people.",
+   "teks": [
+    "9A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 2,
+     "text": "Breaking a norm in a way that helps, such as protesting an unjust law."
+    }
+   ]
+  },
+  {
+   "stem": "A student stops caring about graduating and stops coming to school. Which response to strain is this?",
+   "options": [
+    "Retreatism",
+    "Innovation",
+    "Ritualism",
+    "Conformity"
+   ],
+   "key": "Retreatism",
+   "rationale": "He gave up on both the goal and the rules.",
+   "teks": [
+    "9A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 10,
+     "text": "Give up on both the goal and the rules."
+    }
+   ]
+  },
+  {
+   "stem": "A mayor gives a lifeguard a medal for saving a swimmer. Which kind of sanction is this?",
+   "options": [
+    "Informal and positive",
+    "Informal and negative",
+    "Formal and negative",
+    "Formal and positive"
+   ],
+   "key": "Formal and positive",
+   "rationale": "An official gave a reward.",
+   "teks": [
+    "9A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 6,
+     "text": "A formal sanction comes from an official. An informal one comes from people around you."
+    },
+    {
+     "deck": 6,
+     "page": 6,
+     "text": "A positive sanction rewards. A negative sanction penalizes."
+    }
+   ]
+  },
+  {
+   "stem": "Someone paints over a town mural. People argue, and soon everyone agrees that murals should be protected. How would a functionalist explain this?",
+   "options": [
+    "The painter had a goal but no accepted way to reach it",
+    "The reaction made a shared limit clearer",
+    "The painter accepted a bad label",
+    "People with power used the rule to gain money"
+   ],
+   "key": "The reaction made a shared limit clearer",
+   "rationale": "Functionalists say the reaction to deviance shows where the limits are.",
+   "teks": [
+    "9A",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 10,
+     "text": "Deviance can serve society. The reaction to it shows everyone where the limits are."
+    }
+   ]
+  },
+  {
+   "stem": "Two people walk out of a store without paying. Which evidence would best support labeling theory over the conflict view?",
+   "options": [
+    "Store owners wrote the rule to protect their profit from poor customers",
+    "The rule is enforced only against people with little money or power",
+    "The two people wanted items that they had no honest way to buy",
+    "Staff called one “forgetful” and the other “a thief” for the same act"
+   ],
+   "key": "Staff called one “forgetful” and the other “a thief” for the same act",
+   "rationale": "Labeling theory looks at how people react to an act.",
+   "teks": [
+    "9A",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 14,
+     "text": "Labeling asks who reacts. Conflict asks who benefits from the rule."
+    },
+    {
+     "deck": 6,
+     "page": 14,
+     "text": "An interactionist idea. An act becomes deviant when others react and label it that way."
+    }
+   ]
+  },
+  {
+   "stem": "How is recidivism often measured?",
+   "options": [
+    "By the number of police officers in each town",
+    "By rearrest after an earlier arrest or sentence",
+    "By the total cost of a trial and a sentence",
+    "By the number of people who answer a survey"
+   ],
+   "key": "By rearrest after an earlier arrest or sentence",
+   "rationale": "Recidivism is repeat offending, often counted as rearrest.",
+   "teks": [
+    "9C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 35,
+     "text": "Offending again after an earlier arrest or sentence. It is often measured by rearrest."
+    }
+   ]
+  },
+  {
+   "stem": "Which part of the justice system carries out a sentence?",
+   "options": [
+    "Police",
+    "Corrections",
+    "Victim surveys",
+    "Courts"
+   ],
+   "key": "Corrections",
+   "rationale": "Courts set the sentence. Corrections carries it out.",
+   "teks": [
+    "9C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 31,
+     "text": "Police investigate and arrest. Courts decide guilt and sentences. Corrections carries out the sentence."
+    }
+   ]
+  },
+  {
+   "stem": "Bell has 2,000 people and 50 arrests. Cross has 10,000 people and 100 arrests. Which statement is correct?",
+   "options": [
+    "Bell has the higher rate, with 25 per 1,000",
+    "Cross has the higher rate, with 100 per 1,000",
+    "Both towns have the same rate, 10 per 1,000",
+    "Cross has the higher rate, with 10 per 1,000"
+   ],
+   "key": "Bell has the higher rate, with 25 per 1,000",
+   "rationale": "Bell: 50 ÷ 2,000 × 1,000 = 25. Cross: 100 ÷ 10,000 × 1,000 = 10.",
+   "teks": [
+    "9B",
+    "19C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 19,
+     "text": "Arrests divided by population, times 1,000. Pine: 20 ÷ 1,000 × 1,000 = 20."
+    }
+   ]
+  },
+  {
+   "stem": "A shop owner calls police about a break-in at her store. Where could this crime appear?",
+   "options": [
+    "In police records only",
+    "In both sources",
+    "In neither source",
+    "In the NCVS only"
+   ],
+   "key": "In police records only",
+   "rationale": "Police know about it. The survey does not count crimes against businesses.",
+   "teks": [
+    "9B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 23,
+     "text": "Murder, because victims cannot answer. It also misses crimes against businesses."
+    },
+    {
+     "deck": 6,
+     "page": 23,
+     "text": "Crimes police know about, plus arrests. A crime nobody reports is missing."
+    }
+   ]
+  },
+  {
+   "stem": "A judge says, “While he is in prison, he cannot rob another store in this city.” Which goal is this?",
+   "options": [
+    "Deterrence",
+    "Retribution",
+    "Rehabilitation",
+    "Incapacitation"
+   ],
+   "key": "Incapacitation",
+   "rationale": "The sentence removes the person so he cannot offend in the community.",
+   "teks": [
+    "9C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 31,
+     "text": "Removing the person so they cannot offend in the community."
+    }
+   ]
+  },
+  {
+   "stem": "A new app makes it easy to report theft. Police numbers rise, but the victim survey stays flat. What most likely changed?",
+   "options": [
+    "Punishment",
+    "Population",
+    "Reporting",
+    "Theft"
+   ],
+   "key": "Reporting",
+   "rationale": "People were victims just as often. More of them reported it.",
+   "teks": [
+    "9B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 23,
+     "text": "Crimes police know about, plus arrests. A crime nobody reports is missing."
+    },
+    {
+     "deck": 6,
+     "page": 27,
+     "text": "Some communities call the police more often than others do."
+    }
+   ]
+  },
+  {
+   "stem": "Program G counts only new convictions. Program H counts every rearrest. Program G reports the lower number. What is the best conclusion?",
+   "options": [
+    "The measures differ, so the numbers do not settle it",
+    "Program H works better because it counts more events",
+    "The follow-up times differ, so the test is unfair",
+    "Program G works better because its number is lower"
+   ],
+   "key": "The measures differ, so the numbers do not settle it",
+   "rationale": "Rearrest and reconviction are different counts, so the numbers cannot be compared directly.",
+   "teks": [
+    "9C",
+    "19C"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 35,
+     "text": "Rearrest, reconviction and return to prison are three different counts."
+    }
+   ]
+  },
+  {
+   "stem": "A blogger writes, “Men have higher arrest rates than women, so this man must be guilty.” Which reply uses the evidence best?",
+   "options": [
+    "Higher rates mean that most men are arrested",
+    "Men and women have the same arrest rates",
+    "Arrest rates count every crime in the country",
+    "A group rate cannot show what one man did"
+   ],
+   "key": "A group rate cannot show what one man did",
+   "rationale": "A group rate says nothing certain about one person.",
+   "teks": [
+    "9B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 27,
+     "text": "A group rate cannot tell you what any one person did or will do."
+    },
+    {
+     "deck": 6,
+     "page": 27,
+     "text": "U.S. arrest rates are higher for men than women, and higher for young adults than for older adults."
+    }
+   ]
+  },
+  {
+   "stem": "What is a class system?",
+   "options": [
+    "A closed system where rank lasts for life",
+    "A rule that bans marriage outside your rank",
+    "A more open system where rank can change",
+    "A list of jobs ranked by hours worked each week"
+   ],
+   "key": "A more open system where rank can change",
+   "rationale": "Rank in a class system depends partly on birth and partly on what people do.",
+   "teks": [
+    "10A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 44,
+     "text": "A more open system. Rank depends partly on birth and partly on what people do."
+    }
+   ]
+  },
+  {
+   "stem": "What does ethnicity describe?",
+   "options": [
+    "Physical traits",
+    "Total savings",
+    "Shared culture",
+    "Legal power"
+   ],
+   "key": "Shared culture",
+   "rationale": "Race sorts people by physical traits. Ethnicity is shared culture.",
+   "teks": [
+    "11A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 52,
+     "text": "Race sorts people by physical traits a society treats as important. Ethnicity is shared culture."
+    }
+   ]
+  },
+  {
+   "stem": "A volunteer firefighter earns nothing for his work, but the whole town admires him. What has the work given him?",
+   "options": [
+    "Prestige",
+    "Income",
+    "A caste",
+    "Wealth"
+   ],
+   "key": "Prestige",
+   "rationale": "Prestige is respect and honor from others.",
+   "teks": [
+    "10A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 40,
+     "text": "Respect and honor from other people."
+    }
+   ]
+  },
+  {
+   "stem": "After a flood, children in a village have no shelter and very little food. Which term fits best?",
+   "options": [
+    "Absolute poverty",
+    "Social mobility",
+    "Relative poverty",
+    "Glass ceiling"
+   ],
+   "key": "Absolute poverty",
+   "rationale": "They lack the basics they need to live.",
+   "teks": [
+    "10B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 48,
+     "text": "Lacking the basics to live, such as food, clean water or shelter."
+    }
+   ]
+  },
+  {
+   "stem": "A coach thinks, “Kids from the hill can’t run.” She still times everyone fairly and picks the fastest runners, including two from the hill. What is present?",
+   "options": [
+    "Discrimination without a stereotype",
+    "Both a stereotype and discrimination",
+    "A stereotype without discrimination",
+    "Neither a stereotype nor discrimination"
+   ],
+   "key": "A stereotype without discrimination",
+   "rationale": "She holds a fixed belief about a group, but she treated everyone fairly.",
+   "teks": [
+    "11B",
+    "11C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 52,
+     "text": "A fixed belief about a whole group. It can limit jobs, grades and friendships."
+    },
+    {
+     "deck": 6,
+     "page": 52,
+     "text": "An action. Treating people unfairly because of their group."
+    }
+   ]
+  },
+  {
+   "stem": "A law once separated two beaches by race. The law ended, but custom still keeps the groups apart. What is this today?",
+   "options": [
+    "De jure segregation",
+    "A formal sanction",
+    "De facto segregation",
+    "A plea bargain"
+   ],
+   "key": "De facto segregation",
+   "rationale": "No law requires it now. Custom keeps it going.",
+   "teks": [
+    "11D",
+    "11E"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 56,
+     "text": "De jure is set by law. De facto happens by custom or practice, with no law behind it."
+    }
+   ]
+  },
+  {
+   "stem": "A girl is good at fixing engines, but adults keep telling her that the job is for boys. What is limiting her?",
+   "options": [
+    "The poverty line",
+    "Gender roles",
+    "A caste system",
+    "A follow-up period"
+   ],
+   "key": "Gender roles",
+   "rationale": "Expectations about men and women can steer people away from jobs.",
+   "teks": [
+    "12A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 60,
+     "text": "What a society expects of men and women. They can steer people toward or away from certain jobs."
+    }
+   ]
+  },
+  {
+   "stem": "A child born in a wealthy nation is likely to get more schooling and better care than a child born in a very poor one. What does this show?",
+   "options": [
+    "De jure segregation",
+    "Positive deviance",
+    "Global inequality",
+    "Internal control"
+   ],
+   "key": "Global inequality",
+   "rationale": "Nations differ in income, and birthplace shapes health and schooling.",
+   "teks": [
+    "12C",
+    "10D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 48,
+     "text": "Nations differ widely in income, so birthplace shapes health and schooling."
+    }
+   ]
+  },
+  {
+   "stem": "A city would be in trouble without its trash collectors, but it pays them very little. Which view does this fact challenge, and why?",
+   "options": [
+    "Functionalist, because an important job has a low reward",
+    "Conflict, because an important job has a low reward",
+    "Functionalist, because low pay draws the most skilled people",
+    "Conflict, because trash collectors hold most of the power"
+   ],
+   "key": "Functionalist, because an important job has a low reward",
+   "rationale": "The functionalist view expects important jobs to have higher rewards.",
+   "teks": [
+    "10C",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 44,
+     "text": "Unequal rewards draw skilled people to the most important jobs."
+    }
+   ]
+  },
+  {
+   "stem": "A hiring test covers topics the job never uses. Applicants of one race pass less often because their schools never taught those topics. Nobody at the company is prejudiced. Which conclusion is best supported?",
+   "options": [
+    "The applicants did not want the job",
+    "A law must require the unequal results",
+    "Without prejudice, the results must be fair",
+    "A routine can produce unequal results by race"
+   ],
+   "key": "A routine can produce unequal results by race",
+   "rationale": "Institutional racism is about rules and routines, not one person’s attitude.",
+   "teks": [
+    "11E",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 6,
+     "page": 56,
+     "text": "Rules or routines in schools, banks or courts that produce unequal results by race."
+    },
+    {
+     "deck": 6,
+     "page": 60,
+     "text": "A process can be unequal even when nobody meant it to be. Check who hears about the chance."
+    }
+   ]
+  }
+ ]
+}
