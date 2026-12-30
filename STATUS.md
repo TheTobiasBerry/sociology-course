@@ -6,8 +6,8 @@ All five units are built. Nothing has been imported into Canvas, tested in a stu
 
 | Work | Built | Locally checked | Canvas or Canva tested | Teacher approved |
 |---|---|---|---|---|
-| Teacher decks for Units 1–5 with teacher notes | Yes | Saved text read back, slides reviewed as images | Click path and presentation mode not tested | No |
-| Student copies for Units 1–5, page numbers match, no answers, links or notes | Yes | Notes confirmed empty. Nearly all slides reviewed as images | Dragging and student access not tested | No |
+| Teacher decks for Units 1–5 with teacher notes | Yes | All pages read and viewed on December 30. Corrections staged, not saved | Click path and presentation mode not tested | No |
+| Student copies for Units 1–5, page numbers match, no answers, links or notes | Yes | All pages read and viewed on December 30. Notes confirmed empty | Dragging and student access not tested | No |
 | Drag, sort, match and order activities in every unit | Yes | Cards sit above the drop boxes | Not tested in a student account | No |
 | 20 graded quizzes and exams, 275 questions | Yes | Keys, scoring, TEKS and slide coverage checked | Not imported | No |
 | 5 retakes, 125 questions | Yes | Keys, scoring, TEKS and slide coverage checked | Not imported | No |
@@ -23,8 +23,18 @@ All decks are new copies in the teacher's Canva account. The three original Unit
 - Unit 3 Check 3 separates legitimacy (14B) from changes in voting participation (14C). Unit 4 exam and retake Q23 both compare health coverage. Unit 5 exam Q24 distinguishes a sales change from an unknown posting trend.
 - 64 of 73 standards carry item tags. Unit 5 Day 14 uses a chart, written limitation and spoken defense as ungraded practice for 19A and 20D. Count tags as coverage evidence only.
 - Student tests are key-free. Teacher guides contain the keys, exam plans and talking points. Use the current PDFs. Earlier packages remain for recovery.
-- Teacher notes for 55 debriefs and the revised slides for Unit 4 page 23 and Unit 5 page 48 were checked in Canva draft content. Verify the saved originals before distribution. The repository snapshots contain the target wording.
+- Canva corrections are staged as drafts in 12 of the 14 presentations and are **not saved**. They cover the 55 debrief page numbers, 66 other teacher-note changes, the Unit 4 and Unit 5 slide corrections and Unit 1 readability. Teacher approval comes first. See private/canva/canva-review.md. The repository snapshots already hold the target wording for Unit 4 page 23 and Unit 5 page 48. The live slides do not until the drafts are saved.
 - The full cartridge uses neutral numbered titles and keeps TEKS in item metadata, teacher keys and JSON. All 25 assessments are marked unpublished. The five retakes request exclusion. No district integration has been tested.
+
+## Remaining tasks
+
+1. Teacher approves the Canva drafts. Save them, read the saved originals again and update the affected snapshots and Canvas page listed in the review.
+2. Teacher tests the five Unit 1 Day 1 buttons in presentation mode. Page 2 to 3, page 3 A to 2 and B to 4, page 4 Back to 3 and Day 2 to 5.
+3. Lock background art and fixed labels in Canva. Then test dragging, typing and separate copies with two student accounts and check text size on the smallest device.
+4. Keep page 18 of Unit 1 teacher deck 2 off the projector. It is the founders key.
+5. Set the GitHub repository to private. It was still public on December 30, 2026 and holds the tests and keys.
+6. Import the full package into an empty Canvas sandbox. Test one retake and Skyward transfer with an authorized test record.
+7. Confirm campus dates before setting deadlines.
 
 ## Remaining verification
 
