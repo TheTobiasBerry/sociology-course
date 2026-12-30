@@ -4,7 +4,7 @@
    "stem": "Which is an example of nonmaterial culture?",
    "options": [
     "A pair of running shoes with a logo",
-    "A city library building",
+    "A large city library building with a stone roof",
     "A kitchen table",
     "A belief that hard work is rewarded"
    ],
@@ -28,7 +28,7 @@
    "options": [
     "An everyday custom that seems odd or rude to break",
     "A written rule that officers of the government enforce",
-    "A behavior most people find unthinkable",
+    "A behavior so forbidden that most find it unthinkable",
     "A reward given for following a rule"
    ],
    "key": "An everyday custom that seems odd or rude to break",
@@ -52,7 +52,7 @@
     "Laws are stronger than customs",
     "The language we use shapes what we notice and think",
     "All languages have the same number of words and sounds",
-    "People cannot think without written words"
+    "People cannot think at all unless they use written words"
    ],
    "key": "The language we use shapes what we notice and think",
    "rationale": "The hypothesis links language to attention and thought.",
@@ -73,9 +73,9 @@
    "stem": "A headline calls a school meeting a “showdown.” Another calls it a “discussion.” What makes “showdown” a loaded word?",
    "options": [
     "It carries a judgment about the meeting",
-    "It describes the event without judging",
+    "It describes the event without judging it",
     "It is used only by reporters",
-    "It is longer than the other word"
+    "It has more letters than the other word does"
    ],
    "key": "It carries a judgment about the meeting",
    "rationale": "A loaded word brings a judgment along with its meaning.",
@@ -165,7 +165,7 @@
   {
    "stem": "A museum posts a picture of a finger pressed to lips. Visitors lower their voices. What does the picture do?",
    "options": [
-    "It is a law that police enforce",
+    "It is a written law that police officers enforce",
     "It is a symbol that shows which norm applies",
     "It is a penalty for being loud",
     "It is a value that every visitor already holds"
@@ -213,8 +213,8 @@
    "options": [
     "Every folkway is also a law",
     "Anger shows a norm matters, not that a law exists",
-    "Anger shows that nobody cares about the norm",
-    "Laws are never enforced by the government"
+    "Anger shows that nobody in the town cares about the norm",
+    "Laws are never written down or enforced by the government"
    ],
    "key": "Anger shows a norm matters, not that a law exists",
    "rationale": "Strong reactions tell us a norm matters. Only a written, enforced rule is a law.",
@@ -237,9 +237,9 @@
   {
    "stem": "What is a subculture?",
    "options": [
-    "A culture that existed before written records",
+    "A culture that existed long ago, before people kept any written records",
     "A group with its own practices that still belongs to the larger culture",
-    "A belief that all members of a group are alike",
+    "A belief that every member of a group acts and thinks in just the same way",
     "A group that rejects the major values of a society and lives apart from it"
    ],
    "key": "A group with its own practices that still belongs to the larger culture",
@@ -260,10 +260,10 @@
   {
    "stem": "What is cultural diffusion?",
    "options": [
-    "A group’s refusal to accept outsiders",
+    "A group’s refusal to accept outsiders or any of their new ideas",
     "The spread of ideas or practices from one culture to another",
     "A tradition that never changes",
-    "A gap between new technology and the older rules about it"
+    "A gap between a new technology and the older rules that cover it"
    ],
    "key": "The spread of ideas or practices from one culture to another",
    "rationale": "Diffusion is the spread of ideas, objects or practices.",
@@ -285,7 +285,7 @@
    "options": [
     "A claim about a group that uses data and allows for exceptions",
     "A word that only group members understand",
-    "A repeated action with a shared meaning",
+    "A repeated action that has a shared meaning for members of a group",
     "An oversimplified belief that all members of a group are alike"
    ],
    "key": "An oversimplified belief that all members of a group are alike",
@@ -356,7 +356,7 @@
     "A subculture, because it fits inside the larger culture",
     "A counterculture, because its slang is unusual to outsiders",
     "A counterculture, because it meets often",
-    "A dominant culture, because it has rules"
+    "A dominant culture, because its members follow many rules"
    ],
    "key": "A subculture, because it fits inside the larger culture",
    "rationale": "The club is distinctive, but it does not oppose major values.",
@@ -401,7 +401,7 @@
   {
    "stem": "A reporter wants to know whether threats are a problem in online chess rooms. Which question can evidence answer?",
    "options": [
-    "Shouldn’t chess rooms be banned?",
+    "Shouldn’t all of the online chess rooms be banned?",
     "How many players reported threats last month?",
     "Is chess a bad hobby?",
     "Why are all online chess players so mean to others?"
@@ -426,7 +426,7 @@
    "options": [
     "A comment from the viewer’s friend",
     "The number of times the first video was shared online",
-    "A second video of the same cyclist",
+    "A second and longer video of the very same rude cyclist",
     "Counts of behavior from many cyclists in many places"
    ],
    "key": "Counts of behavior from many cyclists in many places",
@@ -450,7 +450,7 @@
    "options": [
     "The festival shows both change and continuity",
     "The festival shows change and no continuity",
-    "One festival represents the whole country",
+    "One town festival represents the whole country’s culture",
     "The festival shows continuity and no change"
    ],
    "key": "The festival shows both change and continuity",
@@ -473,7 +473,7 @@
   {
    "stem": "What is a cultural universal?",
    "options": [
-    "A custom found in only one place",
+    "A custom found in only one place or country",
     "A rule written by world leaders",
     "A practice found in every known culture",
     "A practice done exactly the same way everywhere"
@@ -498,7 +498,7 @@
    "options": [
     "Studying what religion does in social life",
     "Judging another culture by the standards of your own",
-    "Spreading ideas from one culture to another",
+    "Spreading new ideas and foods from one culture to another",
     "Trying to understand a practice within its own culture"
    ],
    "key": "Judging another culture by the standards of your own",
@@ -519,10 +519,10 @@
   {
    "stem": "What does a sociologist study about religion?",
    "options": [
-    "Whether prayers are answered",
+    "Whether people’s prayers are answered",
     "What religion does in social life",
     "Which religion is correct",
-    "How to become a religious leader"
+    "How to become a respected religious leader"
    ],
    "key": "What religion does in social life",
    "rationale": "Sociologists study social life. They do not decide which beliefs are true.",
@@ -643,7 +643,7 @@
     "Check the result",
     "Act before thinking about results",
     "Gather information about the customs",
-    "Decide that the customs are strange"
+    "Decide that the customs are too strange"
    ],
    "key": "Gather information about the customs",
    "rationale": "After naming the choice, gather information. Then list options and predict consequences.",
@@ -690,7 +690,7 @@
     "The evidence shows shared social support, not shared beliefs",
     "The evidence shows that neither group has beliefs",
     "The evidence shows that both groups reject the larger society",
-    "The evidence shows that one group copied the other"
+    "The evidence shows that one group copied its beliefs from the other"
    ],
    "key": "The evidence shows shared social support, not shared beliefs",
    "rationale": "Groups with different beliefs can meet the same need.",
@@ -735,12 +735,12 @@
   {
    "stem": "Which statement best defines a taboo?",
    "options": [
-    "A reward for following a rule",
+    "A reward that people receive for following an important rule",
     "An everyday custom that seems a little odd or rude to break",
     "An idea about what is important",
-    "A behavior so forbidden that most people find it unthinkable"
+    "A behavior so forbidden that most find it unthinkable"
    ],
-   "key": "A behavior so forbidden that most people find it unthinkable",
+   "key": "A behavior so forbidden that most find it unthinkable",
    "rationale": "A taboo is the most strongly forbidden behavior.",
    "teks": [
     "3A"
@@ -761,7 +761,7 @@
     "Ethnocentrism",
     "The Sapir-Whorf hypothesis",
     "The idea of cultural universals",
-    "Globalization"
+    "The process of globalization"
    ],
    "key": "The Sapir-Whorf hypothesis",
    "rationale": "The hypothesis says language shapes what we notice and how we think.",
@@ -783,8 +783,8 @@
    "options": [
     "A crowd gathered outside city hall.",
     "A mob invaded city hall.",
-    "A gang swarmed city hall.",
-    "A wild horde trashed city hall."
+    "A violent gang swarmed around city hall.",
+    "A wild horde trashed our poor city hall."
    ],
    "key": "A crowd gathered outside city hall.",
    "rationale": "A neutral word describes without judging, such as “crowd.”",
@@ -804,7 +804,7 @@
   {
    "stem": "A shopper steals a bicycle. Neighbors say it was wrong, and the shopper is charged by the police. Which statement fits?",
    "options": [
-    "The act broke only a folkway",
+    "The act broke a folkway and nothing else",
     "The act was only a positive sanction",
     "The act broke no norm",
     "The act broke both a more and a law"
@@ -830,8 +830,8 @@
    "options": [
     "The rule is a norm that puts a value into action",
     "The value is a law that creates the team",
-    "The value is a sanction for breaking the rule",
-    "The rule is a symbol that replaces the value"
+    "The value is a sanction for breaking the team’s rule",
+    "The rule is a symbol that takes the place of the value"
    ],
    "key": "The rule is a norm that puts a value into action",
    "rationale": "A norm turns a shared idea about what is good into a rule.",
@@ -875,9 +875,9 @@
    "stem": "A flag hangs at a stadium, on a uniform and at a funeral. People react differently each time. What explains the difference?",
    "options": [
     "The meaning comes from people, not from the object",
-    "Symbols work only in one country",
+    "Symbols can work only inside the country that made them",
     "Objects have only one meaning",
-    "The meaning is printed on the cloth by the maker"
+    "The meaning is printed on the cloth by the flag’s maker"
    ],
    "key": "The meaning comes from people, not from the object",
    "rationale": "The same object can carry different meanings in different settings.",
@@ -897,8 +897,8 @@
   {
    "stem": "A school wants students to pick up litter. It has a rule, but nobody knows why the rule exists or notices who follows it. Based on how culture works together, what would help most?",
    "options": [
-    "Remove the rule and the trash cans",
-    "Keep the rule secret so that new students can discover it alone",
+    "Remove the rule and take away all of the trash cans at the school",
+    "Keep the rule secret so that new students can discover it on their own",
     "Use a loaded word to describe students",
     "Explain the value behind the rule and praise people who follow it"
    ],
@@ -923,7 +923,7 @@
     "The culture with the most influence in a society",
     "The culture that rejects a society’s major values",
     "The smallest group in a city",
-    "The oldest culture in a region"
+    "The oldest culture still found in a region or a country"
    ],
    "key": "The culture with the most influence in a society",
    "rationale": "Its values and norms have the most influence.",
@@ -946,7 +946,7 @@
     "A rule that applies to one town",
     "A tradition in one place that stays the same for many centuries",
     "Growing connections among people and cultures around the world",
-    "A rejection of all outside ideas"
+    "A decision by one group to reject all ideas that come from outside"
    ],
    "key": "Growing connections among people and cultures around the world",
    "rationale": "Globalization is the growing set of worldwide connections.",
@@ -967,9 +967,9 @@
    "stem": "Which evidence best shows that a skateboarding crew is a subculture?",
    "options": [
     "Members share tricks, slang and a rule about taking turns",
-    "Members bought the same brand of shoes at the same store",
+    "Members bought the same brand of shoes at the same local store",
     "Members live in the same state",
-    "Members are about the same height"
+    "Members are all about the same height and the same age as well"
    ],
    "key": "Members share tricks, slang and a rule about taking turns",
    "rationale": "Shared practices, norms and jargon are strong evidence. Clothing alone is weak.",
@@ -1013,9 +1013,9 @@
   {
    "stem": "The back-to-the-land movement grew food and shared property. How did it affect the wider society?",
    "options": [
-    "Most Americans gave up private property and moved to farms",
+    "Most Americans gave up their private property and moved to farms",
     "Food co-ops and organic food became familiar to many people",
-    "All stores stopped selling clothes",
+    "Most stores stopped selling clothes, tools and packaged food",
     "Cities across the country emptied"
    ],
    "key": "Food co-ops and organic food became familiar to many people",
@@ -1037,7 +1037,7 @@
    "stem": "Tacos from Mexico become a common lunch in Korea, where cooks add local flavors. What does this show?",
    "options": [
     "A taboo",
-    "A counterculture",
+    "Cultural relativism",
     "Cultural diffusion",
     "Cultural lag"
    ],
@@ -1064,10 +1064,10 @@
   {
    "stem": "A city studies fights at a skate park. Which report treats the problem fairly?",
    "options": [
-    "“One video proves that the whole park is dangerous.”",
+    "“One video proves that the whole skate park is dangerous.”",
     "“Skaters are violent.”",
     "“Fights happened on 3 of 90 days, mostly after dark.”",
-    "“Everyone knows skaters cause trouble.”"
+    "“Everyone in town already knows that skaters cause trouble.”"
    ],
    "key": "“Fights happened on 3 of 90 days, mostly after dark.”",
    "rationale": "An evidence-based pattern uses data and leaves room for exceptions.",
@@ -1089,9 +1089,9 @@
    "stem": "A student reads about one family in Brazil that eats dinner at 9 p.m. The student writes, “Brazilians eat at 9 p.m.” How could the student fix the claim?",
    "options": [
     "Limit it to one family or study many families",
-    "Write it in stronger words",
+    "Write the same claim again in much stronger words",
     "Ask a friend to agree",
-    "Add a clear photo of the same family dinner"
+    "Add a clear photo of the same family eating dinner"
    ],
    "key": "Limit it to one family or study many families",
    "rationale": "One family cannot represent a whole country.",
@@ -1111,7 +1111,7 @@
   {
    "stem": "What is cultural relativism?",
    "options": [
-    "Agreeing with every practice",
+    "Agreeing with every practice that any culture has ever had",
     "Refusing to study other cultures",
     "Judging a practice by the standards of your own culture",
     "Trying to understand a practice within its own culture"
@@ -1135,7 +1135,7 @@
    "stem": "What does “sacred” mean?",
    "options": [
     "Owned by the government",
-    "Popular with young people",
+    "Popular with young people in many different places",
     "Set apart and treated with special respect",
     "Used every day without any special thought"
    ],
@@ -1159,7 +1159,7 @@
    "options": [
     "Both methods are taboos.",
     "Schools are the universal. Education is a variation of them.",
-    "Neither method is part of culture.",
+    "Neither method is part of culture. Only written rules count.",
     "Education is the universal. The two methods are variations."
    ],
    "key": "Education is the universal. The two methods are variations.",
@@ -1212,7 +1212,7 @@
     "Cultural diffusion",
     "Material wealth",
     "Meaning in hard times",
-    "A national law"
+    "Enforcement of a state law"
    ],
    "key": "Meaning in hard times",
    "rationale": "The gathering helps people find meaning after a loss.",
@@ -1256,7 +1256,7 @@
    "stem": "A visitor sees students bow to a teacher and is about to laugh. Which step best follows a careful decision?",
    "options": [
     "Laugh and explain later",
-    "Tell the students to stop",
+    "Tell the students to stop bowing at school",
     "Decide that the bow is silly and move on",
     "Ask what the bow means before reacting"
    ],
@@ -1286,7 +1286,7 @@
    "options": [
     "Culture is made only of objects",
     "The parts of culture connect, so changing one can shift others",
-    "A folkway always becomes a law",
+    "A folkway always becomes a law after enough years have gone by",
     "Symbols and rituals never affect how people feel about a group"
    ],
    "key": "The parts of culture connect, so changing one can shift others",

@@ -180,6 +180,12 @@ def pdf(jobs):
 if __name__ == "__main__":
     teks = load("course/teks.json")["expectations"]
     for u in map(int, sys.argv[1:]):
+        if u == 1:   # Lessons and pages for Unit 1 are fixed files. Only the tests are rebuilt.
+            jobs = []
+            for source, name in (("items", "unit-1"), ("unit-1-retake", "unit-1-retake")):
+                banks = load("private/assessments/%s.json" % source)
+                quiz_files(banks, root/("private/assessments/%s-QTI.zip" % name)); jobs.append((print_html(banks), root/("private/assessments/%s.pdf" % name)))
+            pdf(jobs); print("Built unit 1 tests"); continue
         unit, lessons, pages = load("course/semester.json")[u-1], load("private/lessons/unit-%d.json" % u), load("course/pages.json")
         for k in [k for k in pages if k.startswith("wiki_content/u%d-day-" % u)]: del pages[k]
         canvas_pages(u, unit, lessons, pages)

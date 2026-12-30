@@ -25,7 +25,7 @@ page_title = {k:html.unescape(re.search(r"<title>(.*?)</title>",v,re.S).group(1)
 assert len(set(page_id.values())) == len(pages)
 
 def quizzes(name):
-    """Return [(id, title, qti xml, meta xml)] in ZIP order. Unit 1 holds one ZIP per quiz."""
+    """Return [(id, title, qti xml, meta xml)] in ZIP order."""
     found = []
     def scan(z):
         for n in z.namelist():
@@ -44,13 +44,7 @@ for n in old.namelist():
     if n.startswith(("web_resources/","course_settings/")) and not n.endswith("module_meta.xml"): files[n] = old.read(n)
 
 def unit_quizzes(u):
-    if u > 1: main = quizzes("unit-%d-QTI.zip"%u)
-    else:
-        main = []
-        for n in old.namelist():
-            if n.endswith("assessment_qti.xml"):
-                x = old.read(n).decode(); m = re.search(r'<assessment ident="(\w+)" title="([^"]*)"',x)
-                main.append((m.group(1),html.unescape(m.group(2)),x,old.read(n.replace("_qti","_meta")).decode()))
+    main = quizzes("unit-%d-QTI.zip"%u)
     main.sort(key=lambda q: ("exam" in q[1], q[1]))
     extra = quizzes("unit-%d-retake-QTI.zip"%u)
     assert len(main) == 4 and len(extra) == 1, (u,[q[1] for q in main],[q[1] for q in extra])

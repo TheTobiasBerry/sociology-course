@@ -26,12 +26,12 @@
     {
       "stem": "What does urbanization describe?",
       "options": [
-        "A shift from farming to raising livestock",
-        "A growing share of people living in towns and cities",
-        "A growing share of workers using machinery",
+        "A shift from farming to raising herds of livestock",
+        "A growing share of people in towns and cities",
+        "A growing share of workers who use machinery",
         "A shift from wages to barter"
       ],
-      "key": "A growing share of people living in towns and cities",
+      "key": "A growing share of people in towns and cities",
       "rationale": "Urbanization concerns where people live.",
       "teks": [
         "2C",
@@ -50,9 +50,9 @@
       "stem": "What does the sociological imagination connect?",
       "options": [
         "Personal experience and wider social conditions",
-        "A personal goal and a private reward",
-        "An observer and a measuring tool",
-        "One feeling and the next feeling"
+        "A personal goal and a private reward for meeting it",
+        "An observer and a tool for measuring things",
+        "One private feeling and the next private feeling"
       ],
       "key": "Personal experience and wider social conditions",
       "rationale": "Mills linked biography and history.",
@@ -72,10 +72,10 @@
     {
       "stem": "Which study focuses most directly on a social pattern?",
       "options": [
-        "Track a rider’s heart rate during a trip.",
+        "Track one rider’s heart rate during a whole bus trip.",
         "Compare seating choices across friendship groups.",
-        "Ask a rider to recall a childhood trip.",
-        "Measure one rider’s response to noise."
+        "Ask one rider to recall a favorite childhood trip.",
+        "Measure one rider’s response to loud noise."
       ],
       "key": "Compare seating choices across friendship groups.",
       "rationale": "The comparison makes group relationships central.",
@@ -117,10 +117,10 @@
     {
       "stem": "A town replaces home weaving with mills. Which change shows an effect on another institution?",
       "options": [
-        "A foreman inspects more fabric.",
-        "A mill buys a faster loom.",
+        "A foreman inspects more fabric before each sale.",
+        "A mill buys a faster loom for its main floor.",
         "Schools adjust opening hours to mill shifts.",
-        "A weaver learns a new stitch."
+        "A weaver learns a new stitch from a coworker."
       ],
       "key": "Schools adjust opening hours to mill shifts.",
       "rationale": "Work schedules have changed education.",
@@ -163,10 +163,10 @@
     {
       "stem": "A student wonders whether a missed shift reflects a wider issue. Which step uses sociological imagination?",
       "options": [
-        "Record which alarm tone the worker chose.",
-        "Measure the worker’s morning alertness.",
+        "Record which alarm tone the worker chose that morning.",
+        "Measure how alert the worker feels early in the day.",
         "Compare missed shifts across workers after a bus cut.",
-        "Ask how embarrassed the worker felt."
+        "Ask the worker how embarrassing the missed shift felt."
       ],
       "key": "Compare missed shifts across workers after a bus cut.",
       "rationale": "The bus cut links individual problems to shared conditions.",
@@ -186,9 +186,9 @@
     {
       "stem": "Late arrivals rise from 5 to 15 among 50 riders on a changed route and stay at 5 among 50 on another. Which conclusion is strongest?",
       "options": [
-        "The numbers show that motivation declined.",
-        "The route change explains every late arrival.",
-        "The unchanged route also became less reliable.",
+        "The numbers show that riders became less motivated.",
+        "The route change fully explains every single late arrival.",
+        "The unchanged route also became much less reliable.",
         "The change deserves investigation as a possible factor."
       ],
       "key": "The change deserves investigation as a possible factor.",
@@ -209,12 +209,12 @@
     {
       "stem": "A claim says factory schedules changed household routines. Which evidence best tests it?",
       "options": [
-        "An interview with the factory owner about preferred working hours",
-        "Household time logs before and after shifts changed, alongside logs from a similar unaffected town",
-        "Current household incomes from a different region that has no factories",
+        "An interview with the factory owner about the working hours the owner would most prefer",
+        "Household logs before and after the change, plus logs from a similar town without it",
+        "Current household incomes from a different region that has never had any factories",
         "A list of machine types in the factory before and after the change"
       ],
-      "key": "Household time logs before and after shifts changed, alongside logs from a similar unaffected town",
+      "key": "Household logs before and after the change, plus logs from a similar town without it",
       "rationale": "Compare the relevant behavior across time and a comparison group.",
       "teks": [
         "2C",
@@ -236,7 +236,7 @@
       "options": [
         "Social integration",
         "Rationalization",
-        "Urbanization",
+        "Sociological imagination",
         "Positivism"
       ],
       "key": "Social integration",
@@ -279,7 +279,7 @@
     {
       "stem": "In Marx’s account, who are the proletariat?",
       "options": [
-        "Officials who administer regulations",
+        "Officials who carry out government rules",
         "Workers who sell their labor for wages",
         "Owners of productive capital",
         "Scholars who compare institutions"
@@ -302,12 +302,12 @@
     {
       "stem": "A researcher compares a city’s promise of equality with whom its clubs actually admit. Whose approach is most directly illustrated?",
       "options": [
-        "Harriet Martineau",
-        "Herbert Spencer",
-        "Émile Durkheim",
-        "Max Weber"
+        "Martineau",
+        "Spencer",
+        "Durkheim",
+        "Weber"
       ],
-      "key": "Harriet Martineau",
+      "key": "Martineau",
       "rationale": "Martineau examined gaps between ideals and practices.",
       "teks": [
         "1C"
@@ -346,12 +346,12 @@
     {
       "stem": "Which inquiry most closely follows Du Bois’s neighborhood research?",
       "options": [
-        "Combine housing maps and interviews to investigate racial barriers.",
-        "Trace how a ceremony builds team loyalty.",
-        "Describe how a factory resembles an organism.",
-        "Compare scoring rules used by sports officials."
+        "Use housing maps and interviews to study racial barriers.",
+        "Trace how one pregame ceremony builds loyalty within a team.",
+        "Describe how a factory resembles a living organism.",
+        "Compare the scoring rules that different officials use."
       ],
-      "key": "Combine housing maps and interviews to investigate racial barriers.",
+      "key": "Use housing maps and interviews to study racial barriers.",
       "rationale": "Du Bois investigated racial inequality with local evidence.",
       "teks": [
         "1C"
@@ -434,7 +434,7 @@
     {
       "stem": "A team adds a bonding dinner and a formal ranking system. Which evidence best separates the purposes of the two changes?",
       "options": [
-        "Count the athletes who attend practice and the athletes who wear uniforms.",
+        "Count the athletes who attend practice and the athletes who wear full team uniforms.",
         "Compare the full cost of dinners with the full cost of printing forms.",
         "Compare belonging after dinners and agreement among judges using the rankings.",
         "Record the final win total and the number of competitions entered."
@@ -511,7 +511,7 @@
       "stem": "Which condition makes a survey anonymous to the researcher?",
       "options": [
         "Names are removed from public reports.",
-        "Names are stored separately with a matching code.",
+        "Names are stored separately with a private matching code.",
         "Answers cannot be linked to individual participants.",
         "Only the research team sees the name list."
       ],
@@ -534,9 +534,9 @@
       "stem": "A dance brings new students into friendship groups. Which question best fits functionalism?",
       "options": [
         "How does the dance strengthen school ties?",
-        "Who controls the ticket revenue?",
-        "Who has the power to set prices?",
-        "What does a wristband mean to students?"
+        "Who controls the revenue from the dance tickets?",
+        "Who has the power to set the ticket price?",
+        "What does a wristband mean to the students?"
       ],
       "key": "How does the dance strengthen school ties?",
       "rationale": "Functionalism examines consequences for cohesion.",
@@ -634,7 +634,7 @@
       "options": [
         "Require public explanations for declining.",
         "Offer an equivalent activity without loss of credit.",
-        "Allow only participants to earn the day’s credit.",
+        "Allow only participants to earn the day’s class credit.",
         "Send the coach a list of students who decline."
       ],
       "key": "Offer an equivalent activity without loss of credit.",
@@ -657,7 +657,7 @@
       "options": [
         "Ask more club members the same question.",
         "Use neutral wording but ask only club officers.",
-        "Sample the school randomly and keep the praise.",
+        "Sample the full school randomly but keep the words of praise.",
         "Sample the full school randomly and use neutral wording."
       ],
       "key": "Sample the full school randomly and use neutral wording.",
@@ -684,7 +684,7 @@
       "stem": "Volunteers who attend tutoring earn higher grades. Why is a causal claim premature?",
       "options": [
         "Prior motivation could affect attendance and grades.",
-        "The grades must have been recorded incorrectly.",
+        "The grades must have been recorded incorrectly by teachers.",
         "The two measures cannot be compared at all.",
         "The pattern rules out any effect of tutoring."
       ],
@@ -730,12 +730,12 @@
     {
       "stem": "What is a social institution?",
       "options": [
-        "A temporary gathering of strangers in a public place",
-        "A single building designed to hold a group meeting",
-        "An enduring arrangement of roles and practices that organizes social life",
-        "A personal habit that develops through repeated practice"
+        "A temporary gathering of many strangers in the same public place",
+        "A single large building designed to hold a group’s meetings",
+        "A lasting set of roles and practices that organizes social life",
+        "A personal habit that develops through years of repeated practice"
       ],
-      "key": "An enduring arrangement of roles and practices that organizes social life",
+      "key": "A lasting set of roles and practices that organizes social life",
       "rationale": "Institutions organize recurring needs through rules and roles.",
       "teks": [
         "20A",
@@ -753,9 +753,9 @@
     {
       "stem": "A region relies mainly on software services and information work. Which type best fits?",
       "options": [
-        "Foraging",
-        "Pastoral",
-        "Agrarian",
+        "Foraging for wild food",
+        "Pastoral herding",
+        "Agrarian farming",
         "Postindustrial"
       ],
       "key": "Postindustrial",
@@ -775,12 +775,12 @@
     {
       "stem": "A worker loses a job after an industry relocates. Which finding best supports a structural explanation?",
       "options": [
-        "One friend happens to find a better position.",
-        "The worker dislikes completing applications.",
-        "Layoffs rise across occupations dependent on the closed plants.",
-        "A supervisor praises the worker’s punctuality."
+        "One friend happens to find a better position in the same week.",
+        "The worker dislikes completing long online job applications.",
+        "Layoffs rise across jobs that depended on the closed plants.",
+        "A supervisor praises the worker’s punctuality in a letter."
       ],
-      "key": "Layoffs rise across occupations dependent on the closed plants.",
+      "key": "Layoffs rise across jobs that depended on the closed plants.",
       "rationale": "Linked layoffs connect one loss to a broader change.",
       "teks": [
         "2C",
@@ -799,9 +799,9 @@
       "stem": "A new port opens and rents rise. Which evidence most weakens the claim that the port started the increase?",
       "options": [
         "Records show the same upward trend years before the opening.",
-        "Nearby employers hired more workers after opening.",
-        "Vacant apartments became scarce after opening.",
-        "More families moved in during the opening month."
+        "Nearby employers hired many more workers soon after the opening.",
+        "Vacant apartments became scarce soon after the opening.",
+        "More families moved into the area during the opening month."
       ],
       "key": "Records show the same upward trend years before the opening.",
       "rationale": "The timing challenges the proposed starting point.",
@@ -888,12 +888,12 @@
     {
       "stem": "A town wants a study grounded in observation. Which proposal best reflects Comte’s positivism?",
       "options": [
-        "Record housing conditions using consistent measures across districts.",
-        "Assume one family’s experience represents the town.",
-        "Rely on a council member’s favorite story.",
-        "Infer housing conditions from a popular proverb."
+        "Record housing conditions with the same measures in every district.",
+        "Assume one family’s experience represents the housing of the whole town.",
+        "Rely on a council member’s favorite story about an old house.",
+        "Infer the housing conditions from a popular town proverb."
       ],
-      "key": "Record housing conditions using consistent measures across districts.",
+      "key": "Record housing conditions with the same measures in every district.",
       "rationale": "Systematic measurements allow claims to be checked.",
       "teks": [
         "1B",
@@ -960,8 +960,8 @@
     {
       "stem": "A city invites everyone to meetings held only during work hours. Which comparison best follows Martineau?",
       "options": [
-        "The number of offices and the number of employees",
-        "The cost of microphones and the cost of room rental",
+        "The number of city offices and the number of city employees",
+        "The cost of buying microphones and the cost of renting a meeting room",
         "The city’s claim of inclusion and attendance by work schedule",
         "The average speech length and total meeting time"
       ],
@@ -982,12 +982,12 @@
     {
       "stem": "A researcher maps unequal access to loans by race. Which next step best extends the inquiry in the tradition of Du Bois?",
       "options": [
-        "Replace neighborhood data with a single account from a banker.",
-        "Use citywide loan totals to predict each person’s outcome.",
-        "Assume the nearest office explains every loan decision.",
-        "Combine local lending records with accounts from applicants across neighborhoods."
+        "Replace the neighborhood data with a single account from one local banker.",
+        "Use the citywide loan total to predict each person’s outcome.",
+        "Assume the nearest bank office explains every loan decision in the area.",
+        "Combine lending records with applicant interviews across neighborhoods."
       ],
-      "key": "Combine local lending records with accounts from applicants across neighborhoods.",
+      "key": "Combine lending records with applicant interviews across neighborhoods.",
       "rationale": "Multiple sources help examine mechanisms behind mapped differences.",
       "teks": [
         "1C",
@@ -1056,9 +1056,9 @@
     {
       "stem": "What is a latent function?",
       "options": [
-        "A stated purpose of a practice",
+        "A stated and intended purpose of a practice",
         "An unintended function of a practice",
-        "A rule for protecting identities",
+        "A rule for protecting people’s identities",
         "A conflict over scarce resources"
       ],
       "key": "An unintended function of a practice",
@@ -1135,9 +1135,9 @@
       "stem": "Which sample best estimates preferences across a district?",
       "options": [
         "Draw names randomly from the whole district student list.",
-        "Ask students in the closest classroom.",
-        "Post an open poll on a sports page.",
-        "Poll the first bus to reach each campus."
+        "Ask every student in the classroom closest to the main office.",
+        "Post an open poll on a popular local sports page.",
+        "Poll the riders on the first bus to reach each campus."
       ],
       "key": "Draw names randomly from the whole district student list.",
       "rationale": "A full sampling frame gives all listed students a chance.",
@@ -1203,9 +1203,9 @@
       "stem": "A study asks volunteers to choose between two imaginary schedules. What belongs in informed consent?",
       "options": [
         "A clear explanation of tasks, risks and the right to stop",
-        "A list of classmates who already agreed",
-        "A promise that the preferred schedule will win",
-        "An instruction to finish even if uncomfortable"
+        "A list of the classmates who have already agreed",
+        "A promise that the volunteer’s preferred schedule will be chosen",
+        "An instruction to finish even if the tasks feel uncomfortable"
       ],
       "key": "A clear explanation of tasks, risks and the right to stop",
       "rationale": "Consent requires information and a meaningful choice.",
@@ -1226,11 +1226,11 @@
       "stem": "A hallway study needs opinions about crowding without collecting identities. Which plan best fits?",
       "options": [
         "Collect signed interview transcripts in a locked cabinet.",
-        "Use an optional unlinked form with no identifying fields or login tracking.",
-        "Record names on a private roster linked to survey codes.",
-        "Use a class discussion with every comment attributed."
+        "Use an optional form with no names, codes or login tracking.",
+        "Record names on a private roster linked to the survey codes.",
+        "Hold a class discussion with every comment credited by name."
       ],
-      "key": "Use an optional unlinked form with no identifying fields or login tracking.",
+      "key": "Use an optional form with no names, codes or login tracking.",
       "rationale": "Unlinked responses protect anonymity when the form collects no identifying data.",
       "teks": [
         "16A",
@@ -1270,10 +1270,10 @@
     {
       "stem": "A committee says a new club fund benefits everyone equally. Four voting clubs get 80% of the money. What would best test whether decision power explains the result?",
       "options": [
-        "Measure overall attendance at the end-of-year celebration.",
+        "Measure overall attendance at the end-of-year celebration for all of the school’s clubs.",
         "Compare requests and awards for voting and nonvoting clubs with similar needs.",
-        "Count the posters displayed by the four voting clubs.",
-        "Ask how students interpret the fund’s logo."
+        "Count the posters displayed around the school by the four voting clubs.",
+        "Ask students across the school how they interpret the fund’s logo."
       ],
       "key": "Compare requests and awards for voting and nonvoting clubs with similar needs.",
       "rationale": "Comparable requests help distinguish influence from differences in need.",

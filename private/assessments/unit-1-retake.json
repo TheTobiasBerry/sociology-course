@@ -5,7 +5,7 @@
       "options": [
         "A shift from hand production to factory machines",
         "A shift from city living to farm living",
-        "A shift from written rules to personal favors",
+        "A shift from written rules to exchanging personal favors",
         "A shift from paid work to volunteer work"
       ],
       "key": "A shift from hand production to factory machines",
@@ -71,9 +71,9 @@
     {
       "stem": "A cashier’s hours are cut after a store chain moves sales online. Which finding best supports a structural explanation?",
       "options": [
-        "The cashier often forgets to check the schedule.",
-        "A coworker prefers to work weekends.",
-        "The manager writes the cashier a kind review.",
+        "The cashier often forgets to check the weekly schedule online.",
+        "One coworker prefers to work on the weekends.",
+        "The manager writes the cashier a kind performance review.",
         "Hours fall at the chain’s stores across the whole region."
       ],
       "key": "Hours fall at the chain’s stores across the whole region.",
@@ -184,10 +184,10 @@
     {
       "stem": "A principal wants a positivist study of hallway crowding. Which plan best reflects Comte’s approach?",
       "options": [
-        "Ask one hall monitor for a general impression.",
-        "Repeat a popular saying about teenagers.",
+        "Ask one experienced hall monitor for an overall impression.",
+        "Repeat a popular saying about teenagers in crowds.",
         "Count students at set points using the same steps each day.",
-        "Assume the busiest day represents every day."
+        "Assume that the busiest day of the year represents every day."
       ],
       "key": "Count students at set points using the same steps each day.",
       "rationale": "Consistent observation allows patterns to be checked.",
@@ -209,7 +209,7 @@
       "options": [
         "Durkheim’s integration",
         "Marx’s class conflict",
-        "Weber’s bureaucracy",
+        "Weber’s rationalization",
         "Comte’s positivism"
       ],
       "key": "Durkheim’s integration",
@@ -258,7 +258,7 @@
       "options": [
         "The number of books and the number of shelves",
         "The cost of printing and the cost of heating",
-        "The age of the building and the age of the staff",
+        "The age of the building and the average age of the staff",
         "The promise of service and who can actually get a card"
       ],
       "key": "The promise of service and who can actually get a card",
@@ -278,12 +278,12 @@
     {
       "stem": "A researcher maps unequal asthma rates by race and neighborhood. Which next step best extends the inquiry in the tradition of Du Bois?",
       "options": [
-        "Use the citywide rate to predict each resident’s health.",
-        "Combine housing inspection records with interviews across neighborhoods.",
-        "Replace the map with one doctor’s opinion.",
-        "Assume personal habits explain every difference."
+        "Use the citywide asthma rate to predict the health of each single resident.",
+        "Pair housing inspection records with interviews across neighborhoods.",
+        "Replace the neighborhood map with the opinion of one doctor.",
+        "Assume personal habits explain every difference between neighborhoods."
       ],
-      "key": "Combine housing inspection records with interviews across neighborhoods.",
+      "key": "Pair housing inspection records with interviews across neighborhoods.",
       "rationale": "Several local sources help examine the conditions behind the mapped pattern.",
       "teks": [
         "1C",
@@ -353,7 +353,7 @@
       "stem": "What is a dysfunction?",
       "options": [
         "An intended result of a practice",
-        "A promise to protect a person’s identity",
+        "A promise to protect a participant’s identity",
         "A shared meaning for a gesture",
         "A consequence that disrupts a social system"
       ],
@@ -403,9 +403,9 @@
       "stem": "At one school, sitting on the front steps signals that a student is a senior. Which question uses symbolic interactionism?",
       "options": [
         "Who paid to repair the steps?",
-        "How many students can the steps hold?",
+        "How many students can safely sit on the steps at once?",
         "How did students come to read the steps as a senior spot?",
-        "Which grade receives the largest activity budget?"
+        "Which grade receives the largest share of the activity budget?"
       ],
       "key": "How did students come to read the steps as a senior spot?",
       "rationale": "The question asks how people build a shared meaning.",
@@ -454,7 +454,7 @@
       "stem": "A district wants to compare how 800 families rate three possible start times. Which method best fits?",
       "options": [
         "A short survey with the same choices for all",
-        "A two-hour interview with one family",
+        "A two-hour interview with one randomly chosen family",
         "A tally of cars in one school parking lot",
         "A review of one student’s daily planner"
       ],
@@ -498,10 +498,10 @@
     {
       "stem": "A study asks volunteers to try a new homework app for a week. What should they learn before agreeing?",
       "options": [
-        "Which friends have already joined",
-        "Which result the researcher hopes to find",
+        "Which of their friends have already joined",
+        "Which of the two results the researcher hopes to find",
         "What they will do, what the risks are and how to stop",
-        "Why leaving early would disappoint the team"
+        "Why leaving the study early would disappoint the whole team"
       ],
       "key": "What they will do, what the risks are and how to stop",
       "rationale": "Informed consent requires clear information and a real way to say no.",
@@ -521,9 +521,9 @@
     {
       "stem": "A team wants opinions about cafeteria noise and must not be able to identify anyone. Which plan best fits?",
       "options": [
-        "Record a group interview and store the video safely.",
+        "Record a group interview and store the video in a safe place.",
         "Email a form that saves each student’s address.",
-        "Give each student a numbered form matched to a class list.",
+        "Give each student a numbered form that is matched to a private class list.",
         "Offer optional checkbox slips with no names and one shared drop box."
       ],
       "key": "Offer optional checkbox slips with no names and one shared drop box.",
@@ -546,8 +546,8 @@
       "options": [
         "Randomly assign students from both grades to each plan.",
         "Add more seniors to the phone-free group.",
-        "Ask the freshmen to guess which plan works.",
-        "Run the same comparison for another month."
+        "Ask the freshmen to guess which of the two plans works better.",
+        "Run the same comparison again for another full month."
       ],
       "key": "Randomly assign students from both grades to each plan.",
       "rationale": "Grade level is mixed with the study plan in the original comparison.",
@@ -569,7 +569,7 @@
         "Ask students across the district whether they enjoy tutoring.",
         "Compare slots at similar-need schools with and without a board tie.",
         "Count the tutoring posters hanging at each of the schools.",
-        "Measure the total number of slots across the whole district."
+        "Measure the total number of tutoring slots across the whole district."
       ],
       "key": "Compare slots at similar-need schools with and without a board tie.",
       "rationale": "Matching schools on need helps separate influence from need.",

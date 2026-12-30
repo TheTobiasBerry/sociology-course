@@ -181,7 +181,7 @@
   {
    "stem": "How is recidivism often measured?",
    "options": [
-    "By the number of police officers in each town",
+    "By the total number of police officers in each town",
     "By rearrest after an earlier arrest or sentence",
     "By the total cost of a trial and a sentence",
     "By the number of people who answer a survey"
@@ -254,7 +254,7 @@
     "In police records only",
     "In both sources",
     "In neither source",
-    "In the NCVS only"
+    "In the NCVS survey only"
    ],
    "key": "In police records only",
    "rationale": "Police know about it. The survey does not count crimes against businesses.",
@@ -432,7 +432,7 @@
     "Prestige",
     "Income",
     "A caste",
-    "Wealth"
+    "Great wealth"
    ],
    "key": "Prestige",
    "rationale": "Prestige is respect and honor from others.",
@@ -505,7 +505,7 @@
    "stem": "A law once separated two beaches by race. The law ended, but custom still keeps the groups apart. What is this today?",
    "options": [
     "De jure segregation",
-    "A formal sanction",
+    "A formal positive sanction",
     "De facto segregation",
     "A plea bargain"
    ],
@@ -600,8 +600,8 @@
    "stem": "A hiring test covers topics the job never uses. Applicants of one race pass less often because their schools never taught those topics. Nobody at the company is prejudiced. Which conclusion is best supported?",
    "options": [
     "The applicants did not want the job",
-    "A law must require the unequal results",
-    "Without prejudice, the results must be fair",
+    "A current law must require the unequal results",
+    "Without prejudice, the results must always be fair",
     "A routine can produce unequal results by race"
    ],
    "key": "A routine can produce unequal results by race",

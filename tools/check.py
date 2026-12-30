@@ -93,6 +93,10 @@ for u in built:
                     right = item.find(".//{*}varequal").text
                     label = next(l for l in item.findall(".//{*}response_label") if l.get("ident") == right)
                     assert label.find(".//{*}mattext").text == q["key"]
+# The longest choice must not give the answer away.
+for name,items in tested.items():
+    longest = sum(len(i["key"]) > max(len(o) for o in i["options"] if o != i["key"]) for i in items)
+    assert longest <= len(items)//5, "%s: the correct answer is the longest choice in %d questions" % (name,longest)
 print("Every tested idea is on an earlier slide for",sum(map(len,tested.values())),"questions")
 print("Verified 91 slots, 20 grade plans, %d page sources and units %s" % (len(pages),", ".join(map(str,[1]+built))))
 for f in sorted((root/"private/canvas").glob("*.imscc")):
@@ -110,6 +114,10 @@ for f in sorted((root/"private/canvas").glob("*.imscc")):
                     for item in items:
                         labels=item.findall(".//{*}response_label")
                         key=item.findall(".//{*}varequal")
+                        if "Full_Course" in f.name:
+                            q=tested[tree.find(".//{*}assessment").get("title")][items.index(item)]
+                            texts={a.get("ident"):a.find(".//{*}mattext").text for a in labels}
+                            assert list(texts.values()) == q["options"] and texts[key[0].text] == q["key"], q["stem"]
                         if "TEKS" in f.name or "Full_Course" in f.name:
                             q=tested[tree.find(".//{*}assessment").get("title")][items.index(item)]
                             assert item.get("title").startswith("TEKS "+", ".join(q["teks"])+" ·")

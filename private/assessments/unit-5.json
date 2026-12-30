@@ -6,7 +6,7 @@
     "The study of crowds",
     "The study of population",
     "The study of crime",
-    "The study of old maps"
+    "The study of old city maps"
    ],
    "key": "The study of population",
    "rationale": "Demography looks at the size and makeup of a population and how it changes.",
@@ -188,7 +188,7 @@
    "options": [
     "Families cannot afford the food",
     "Farms are producing less food",
-    "Trucks cannot reach the stores",
+    "Trucks cannot reach the city’s stores",
     "The city grew too fast"
    ],
    "key": "Families cannot afford the food",
@@ -212,7 +212,7 @@
     "It held here, because the population grew very fast",
     "It cannot be tested, because the nation grows food",
     "It did not hold here, though limits could still matter",
-    "It is proved false for every nation and for all time"
+    "It is proved false for every nation and for all future time"
    ],
    "key": "It did not hold here, though limits could still matter",
    "rationale": "The case is a counterexample. One case does not prove food can never run short.",
@@ -272,7 +272,7 @@
     "A burst of sudden fear that makes a situation worse",
     "A group of people who gather in one place for a short time",
     "An organized effort that lasts over time to cause or stop a change",
-    "A style that many people accept until a new one replaces it"
+    "A style that many people accept until a newer one comes to replace it"
    ],
    "key": "An organized effort that lasts over time to cause or stop a change",
    "rationale": "A movement is organized and lasts.",
@@ -482,7 +482,7 @@
   {
    "stem": "Two unions have the same complaint. Only one has a paid organizer and a large hall, and only that one goes on strike. Why is relative deprivation not enough to explain this?",
    "options": [
-    "Neither felt that anything was unfair, so the strike had no cause",
+    "Neither union felt that anything was unfair, so the strike had no cause",
     "Relative deprivation is about how movements spend their money",
     "The union that went on strike must have had the larger complaint",
     "Both felt the same unfairness, so something else made the difference"
@@ -510,7 +510,7 @@
    "options": [
     "The delay before rules catch up with a new tool",
     "The spread of an idea or object from one group to others",
-    "The act of finding something that already existed",
+    "The act of finding something that already existed in nature",
     "The making of something new from what people know"
    ],
    "key": "The spread of an idea or object from one group to others",
@@ -629,9 +629,9 @@
   {
    "stem": "Ten years without rain pushes farm families into cities, where they take new kinds of jobs. What caused this social change?",
    "options": [
-    "A revolution",
+    "A violent political revolution",
     "The natural environment",
-    "A new technology",
+    "A new farming technology",
     "A fashion"
    ],
    "key": "The natural environment",
@@ -706,7 +706,7 @@
    "options": [
     "More students post photos on the last day of the challenge",
     "A famous athlete shares the name of the challenge online",
-    "A news site calls the challenge the best idea of the year",
+    "A news site calls the challenge the best school idea of the year",
     "More students still walk one year after the challenge ended"
    ],
    "key": "More students still walk one year after the challenge ended",
@@ -729,7 +729,7 @@
    "stem": "Trash at a school fell 3% in the month after a recycling hashtag. A student says, “The hashtag did it.” What is the best response?",
    "options": [
     "Something else that changed that month could explain the drop",
-    "The hashtag must be the cause because it came first",
+    "The hashtag must be the only cause because it came before the drop",
     "A drop of only 3% means that trash did not change",
     "Trash cannot be used as evidence about what people do"
    ],
@@ -877,8 +877,8 @@
    "options": [
     "What differs in their harvests, roads and prices?",
     "Which region has the older city hall?",
-    "Do people in both regions need to eat?",
-    "How fast does each region’s population grow?"
+    "Do the people in both of the regions need to eat food?",
+    "How fast does each region’s population grow each year?"
    ],
    "key": "What differs in their harvests, roads and prices?",
    "rationale": "Growth is the same in both, so it cannot explain the difference.",
@@ -1044,7 +1044,7 @@
    "stem": "A group is angry about unsafe crossings. It starts to act only after a church lends a room and donors pay for signs. Which theory explains the start?",
    "options": [
     "Resource mobilization",
-    "Contagion",
+    "Contagion theory of crowds",
     "Relative deprivation",
     "Convergence"
    ],
@@ -1066,8 +1066,8 @@
   {
    "stem": "A clean-air movement now has an office, a paid staff and weekly routines. Which stage has it reached?",
    "options": [
-    "Decline",
-    "Coalescence",
+    "Decline after success",
+    "Coalescence of a crowd",
     "Emergence",
     "Bureaucratization"
    ],
@@ -1184,11 +1184,11 @@
    "stem": "What is an invention?",
    "options": [
     "An idea that travels from one place to other places",
-    "Something new made by combining what people already have or know",
+    "Something new made by combining what people already know",
     "Something that already existed and was found by explorers",
     "A rule that arrives years after a new tool"
    ],
-   "key": "Something new made by combining what people already have or know",
+   "key": "Something new made by combining what people already know",
    "rationale": "Invention makes something new.",
    "teks": [
     "18C"
@@ -1206,7 +1206,7 @@
   {
    "stem": "Which part of culture often changes more slowly?",
    "options": [
-    "Phones, cars and apps",
+    "Phones, cars and computers",
     "Rules, values and beliefs",
     "Tools used at work",
     "Clothes sold in stores"

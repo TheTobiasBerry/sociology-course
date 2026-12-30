@@ -80,7 +80,7 @@
    "options": [
     "Yes, because the whole nation grew",
     "Yes, because the cities grew by 10%",
-    "No, because the countryside lost people",
+    "No, because the countryside lost many people",
     "No, because the urban share did not rise"
    ],
    "key": "No, because the urban share did not rise",
@@ -127,7 +127,7 @@
     "Families lost pay, so they cannot afford food",
     "The population grew faster than the harvest",
     "Trucks cannot carry the harvest into town",
-    "Farms grew less food than they did last year"
+    "Farms grew much less food than they did last year"
    ],
    "key": "Families lost pay, so they cannot afford food",
    "rationale": "Supply, transport and population are ruled out, which leaves price and wages.",
@@ -175,7 +175,7 @@
     "A fashion is always more violent than a fad",
     "A fashion lasts longer before it is replaced",
     "A fashion starts from a sudden fear",
-    "A fashion has leaders, meetings and a plan"
+    "A fashion has leaders, meetings and a long-term plan"
    ],
    "key": "A fashion lasts longer before it is replaced",
    "rationale": "A fad fades soon. A fashion lasts for a longer time.",
@@ -292,7 +292,7 @@
   {
    "stem": "Students feel cheated when they see that a nearby school has a new gym and theirs is falling apart. Which idea explains why they are upset?",
    "options": [
-    "Contagion",
+    "Contagion theory of crowds",
     "Coalescence",
     "Resource mobilization",
     "Relative deprivation"
@@ -437,7 +437,7 @@
   {
    "stem": "What is a discovery?",
    "options": [
-    "Building a new tool from old parts",
+    "Building a new tool from several old parts",
     "Spreading an idea to other groups",
     "Finding something that already existed",
     "Writing a rule for a new tool"
@@ -533,7 +533,7 @@
     "A war",
     "A change in population",
     "A natural disaster",
-    "A new invention"
+    "A new kind of technology"
    ],
    "key": "A change in population",
    "rationale": "Migration and aging change what a society needs.",

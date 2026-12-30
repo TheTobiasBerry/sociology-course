@@ -26,19 +26,19 @@ All decks are new copies in the teacher's Canva account. The three original Unit
 6. Choose how students receive copies. A Canva assignment inside Canvas is the suggested route.
 7. Confirm campus dates. Protect Unit 3 checks near March 10 and Unit 4 checks near April 13 and 20. In May, combine Unit 5 Day 4 with Day 3, treat Days 16 and 17 as optional and keep the exam on Day 18.
 8. Quantitative data, qualitative data and empirical study are not tested. Put them on a slide before writing any question about them.
-9. The correct answer is the longest option in 120 of 400 questions. Chance would give about 100. Shorten long keys when questions are next revised, starting with the Unit 1 and Unit 2 exams.
-10. Mobile and student view tests, New Quizzes compatibility, grade passback and campus signoff.
+9. Mobile and student view tests, New Quizzes compatibility, grade passback and campus signoff.
 
 ## Audit · December 30, 2026
 
 - 400 questions. Every tested idea is on an earlier teacher slide. No repeated question wording. Every quiz totals 100 points.
 - Every one of the 73 standards is taught or practiced, and 65 have at least one question. private/assessments/course-standards-map.md lists the lessons and question counts. TEKS 20B, grammar and punctuation, is practiced in typed exit responses.
+- The correct answer was the longest option in 120 of 400 questions. All 120 were reworded, and 74 more edits kept the correct answer from standing out as second longest. One remains, a list of four last names. No stem, answer letter or TEKS tag changed. tools/check.py now fails if the longest option is correct in more than one fifth of a quiz.
 - One Unit 3 question was tagged 8B but covers late adulthood. It is now tagged 8C.
 - All links between Canvas pages work inside the package. Every image has a description. No student page carries a Canva link, an answer key or a TEKS code.
 
 ## Rebuilding
 
-Run in this order after an edit: tools/build_unit.py with the unit number, tools/standards_map.py, tools/build_full.py, then tools/check.py. Unit 1 questions also need tools/tag_quizzes.py.
+Run in this order after an edit: tools/build_unit.py with the unit number, tools/standards_map.py, tools/build_full.py, then tools/check.py. For Unit 1 edit private/assessments/items.json, then run tools/build_unit.py 1.
 
 ## Standards tagging
 
@@ -54,7 +54,7 @@ course/teks.json holds the 73 student expectations of 19 TAC §113.46(c) from th
 
 ## Release choices
 
-Import private/canvas/Sociology_Full_Course.imscc. It is the only package with all five units and the retakes. The four older packages cover Unit 1 and stay for recovery. Import only one package into a course. The unit QTI ZIPs in private/assessments are for adding single quizzes. Do not add a quiz that the package already holds. Check release settings, attempts, result visibility, accommodations and grade categories before publishing.
+Import private/canvas/Sociology_Full_Course.imscc. It is the only package with all five units and the retakes. The four older packages cover Unit 1 with its first question wording and stay for recovery. So do the Social_Lab_QTI ZIPs. Import only one package into a course. The unit QTI ZIPs in private/assessments are for adding single quizzes. Do not add a quiz that the package already holds. Check release settings, attempts, result visibility, accommodations and grade categories before publishing.
 
 The full package has no Canva links. The older Phase 3 packages link to the original Canva decks.
 

@@ -4,7 +4,7 @@
    "stem": "What is socialization?",
    "options": [
     "The enjoyable experience of spending free time with friends after school ends",
-    "The set of physical traits a person inherits at birth",
+    "The full set of physical traits that a person inherits from both parents at birth",
     "A ceremony that marks a move to a new status",
     "The lifelong process of learning the norms, values and skills of a culture"
    ],
@@ -72,10 +72,10 @@
   {
    "stem": "A student gives a speech, pictures the class laughing at him and feels ashamed. Nobody laughed. Which idea explains his shame?",
    "options": [
-    "A family ritual",
+    "A family ritual at dinner",
     "The looking-glass self",
     "Resocialization",
-    "New learning"
+    "Anticipatory socialization"
    ],
    "key": "The looking-glass self",
    "rationale": "He imagined a judgment and formed a feeling about himself. The imagined judgment was wrong.",
@@ -103,7 +103,7 @@
     "The generalized other",
     "A nuclear family",
     "The “I”",
-    "An inherited trait"
+    "A trait inherited at birth"
    ],
    "key": "The generalized other",
    "rationale": "She is thinking about what the whole league expects.",
@@ -202,7 +202,7 @@
     "The joke was a failure",
     "Two people checked their phones",
     "The audience thinks she is awful",
-    "The two people were bored"
+    "The two people were bored by the joke"
    ],
    "key": "Two people checked their phones",
    "rationale": "Anyone in the room could see the phones. The rest is what she decided it means.",
@@ -224,7 +224,7 @@
    "options": [
     "People need social contact to develop basic skills",
     "Socialization ends when childhood is over",
-    "Biology decides everything that people become",
+    "Biology alone decides everything that people become",
     "People are born knowing the norms of their culture"
    ],
    "key": "People need social contact to develop basic skills",
@@ -249,7 +249,7 @@
    "options": [
     "Lessons taught by routines, such as being on time",
     "Lessons students teach themselves at home",
-    "A list of rules that teachers keep secret",
+    "A list of written rules that teachers keep secret from students",
     "The subjects a school openly teaches, such as algebra"
    ],
    "key": "Lessons taught by routines, such as being on time",
@@ -270,10 +270,10 @@
   {
    "stem": "What is a role?",
    "options": [
-    "A position that a person is given at birth",
+    "A position in society that a person is given at birth",
     "A group a person compares himself to",
     "The behavior expected of someone who holds a status",
-    "The rules that a court uses for teenagers"
+    "The set of rules that a court uses for teenage offenders"
    ],
    "key": "The behavior expected of someone who holds a status",
    "rationale": "A status is the position. A role is the behavior expected with it.",
@@ -294,7 +294,7 @@
    "stem": "What does the undefined status of teens mean?",
    "options": [
     "Having no friends in the same age group",
-    "Being expected to follow no rules at all",
+    "Being expected to follow no rules at all until age eighteen",
     "Having a part-time job that pays less than an adult job",
     "Being too old for some rules and too young for others"
    ],
@@ -319,7 +319,7 @@
     "The functionalist view, because the story informs people",
     "The conflict view, because the channel protects its profit",
     "The formal curriculum, because viewers are being taught",
-    "The functionalist view, because viewers share a story"
+    "The functionalist view, because viewers share one common story"
    ],
    "key": "The conflict view, because the channel protects its profit",
    "rationale": "The conflict view looks at how owners and advertisers use media to protect power and profit.",
@@ -432,7 +432,7 @@
   {
    "stem": "Teens at one school copy a dance from a video feed. At another school the same video appears, but nobody copies it because friends there call it silly. What does this comparison suggest?",
    "options": [
-    "The feed showed a different video at each school",
+    "The video feed showed a different video at each school",
     "Peers have no influence when a video is popular",
     "A platform always has more power than peers",
     "Peers can change how much influence a platform has"
@@ -516,8 +516,8 @@
    "options": [
     "A ceremony for new citizens",
     "Power that people accept as rightful",
-    "Power that rests only on fear",
-    "Private ownership of a business"
+    "Power that rests only on fear and force",
+    "Private ownership of a large business"
    ],
    "key": "Power that people accept as rightful",
    "rationale": "Legitimate power is accepted. It may rest on law, tradition or a leader’s appeal.",
@@ -617,7 +617,7 @@
    "stem": "Marcus, 48, drives his son to practice and takes his mother to her doctor each week. Which term describes Marcus?",
    "options": [
     "A member of the sandwich generation",
-    "A person with one ascribed status",
+    "A person with only one ascribed status",
     "A resident of a total institution",
     "An adult in late adulthood"
    ],
@@ -694,7 +694,7 @@
    "stem": "School starts two hours later. Teens cannot work at 4 p.m., so a diner hires adults. Which chain shows the effect moving across two institutions?",
    "options": [
     "The economy changes, then education closes",
-    "Religion changes, then government adjusts",
+    "Religion changes, then the government adjusts",
     "Family changes, then religion adjusts",
     "Education changes, then the economy adjusts"
    ],
@@ -776,7 +776,7 @@
   {
    "stem": "What is a total institution?",
    "options": [
-    "A family with many relatives in one home",
+    "A family with many relatives who share one home and most of their meals",
     "A public place where large groups of strangers meet for one afternoon",
     "A group that meets only online",
     "A place cut off from outside life that controls nearly the whole day"
@@ -802,7 +802,7 @@
     "A group of neighbors chats at a bus stop",
     "Three friends share a large pizza and tell jokes after a long game",
     "A new worker learns by watching that people knock before entering",
-    "Two cousins play a video game all afternoon"
+    "Two cousins play a new video game together all afternoon on Saturday"
    ],
    "key": "A new worker learns by watching that people knock before entering",
    "rationale": "The worker is learning a rule of social life.",
@@ -824,7 +824,7 @@
    "options": [
     "One role at a time",
     "Games with many roles",
-    "Resocialization",
+    "Anticipatory socialization",
     "The imitation stage"
    ],
    "key": "Games with many roles",
@@ -875,7 +875,7 @@
    "options": [
     "He lives in an extended family that can care for him and teach norms",
     "He cannot learn norms until he goes to school",
-    "He lives in a nuclear family because he has relatives",
+    "He lives in a nuclear family because he shares the home with relatives",
     "He does not have a real family because his parents live somewhere else"
    ],
    "key": "He lives in an extended family that can care for him and teach norms",
@@ -902,9 +902,9 @@
   {
    "stem": "A singer says, “They hated me.” A friend says, “They were quiet for three seconds, then they clapped.” Why is the friend’s statement stronger evidence?",
    "options": [
-    "It agrees with how the singer felt",
+    "It agrees with how the singer felt on stage",
     "It reports what anyone could see and hear",
-    "It explains what the crowd was thinking",
+    "It explains what the whole crowd was thinking",
     "It is kinder to the singer"
    ],
    "key": "It reports what anyone could see and hear",
@@ -971,7 +971,7 @@
   {
    "stem": "What is a master status?",
    "options": [
-    "The leader of a formal group",
+    "The status held by the leader of a formal group",
     "The status that shapes how others see you most",
     "The status that a person receives from a parent at birth",
     "The highest-paid job in a town"
@@ -1042,7 +1042,7 @@
    "options": [
     "Late adulthood",
     "Undefined status",
-    "Biological growth",
+    "Biological growth and change",
     "Increased decision making"
    ],
    "key": "Increased decision making",
@@ -1150,7 +1150,7 @@
    "stem": "A teammate says, “Our team can’t be a primary group because it has written rules.” What is wrong with this reasoning?",
    "options": [
     "A close, lasting group can also have written rules",
-    "Written rules make every group a reference group",
+    "Having written rules makes any group a reference group",
     "Primary groups must be made up of relatives",
     "A team can never have any written rules"
    ],
@@ -1181,7 +1181,7 @@
     "Family, education, religion, government and the economy",
     "Status, role, group, norm and value",
     "Family, friends, sports teams, social clubs and the workplace",
-    "Schools, stores, churches, parks and hospitals"
+    "Schools, stores, churches, city parks and public hospitals"
    ],
    "key": "Family, education, religion, government and the economy",
    "rationale": "These five lasting systems meet basic needs of society.",
@@ -1204,7 +1204,7 @@
     "An economic system where government owns industries",
     "A political system where one person holds power",
     "An economic system where private owners sell for profit",
-    "A political system where citizens elect their leaders"
+    "A political system where citizens elect their own leaders"
    ],
    "key": "An economic system where private owners sell for profit",
    "rationale": "In free enterprise, private owners make and sell goods for profit.",
@@ -1281,7 +1281,7 @@
   {
    "stem": "A factory closes and both parents in a home lose their jobs. Which term best fits what this family faces?",
    "options": [
-    "Role-taking",
+    "The generalized other",
     "Family ritual",
     "Family disruption",
     "Rite of passage"
@@ -1304,10 +1304,10 @@
   {
    "stem": "Citizens vote for a city council. The council then writes the bus rules. Which political idea does this show?",
    "options": [
-    "Autocracy",
+    "Autocracy under one ruler",
     "Socialism",
     "Representative democracy",
-    "Free enterprise"
+    "A free enterprise economy"
    ],
    "key": "Representative democracy",
    "rationale": "Citizens elect leaders who make decisions for them.",
@@ -1329,7 +1329,7 @@
    "options": [
     "The town’s clinics caused people to retire",
     "A change in population reached two institutions",
-    "A change in schools reached the population",
+    "A change in schools reached the whole population",
     "Two people had different opinions about aging"
    ],
    "key": "A change in population reached two institutions",
@@ -1358,7 +1358,7 @@
    "options": [
     "A country with private companies and one ruler nobody elected",
     "A country with no companies and an elected council",
-    "A country with private companies and an elected council",
+    "A country with private companies and an elected national council",
     "A country with elected leaders and public buses"
    ],
    "key": "A country with private companies and one ruler nobody elected",

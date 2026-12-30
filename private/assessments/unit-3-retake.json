@@ -27,8 +27,8 @@
    "stem": "Which is a total institution?",
    "options": [
     "A club that meets twice a month",
-    "A bakery that opens early each morning",
-    "A high school that ends at four o’clock",
+    "A bakery that opens early each morning of the week",
+    "A high school that ends at four o’clock each day",
     "A boot camp that controls nearly the whole day"
    ],
    "key": "A boot camp that controls nearly the whole day",
@@ -119,7 +119,7 @@
    "stem": "A girl lives with one parent and one brother. A classmate says that is “not a real family.” What would a sociologist say?",
    "options": [
     "A home needs grandparents to count as a family",
-    "Only a family with two parents can teach norms",
+    "Only a family with two parents at home can teach children norms",
     "A home must have a shared weekly dinner to count as a family",
     "Single-parent families are common and can care for children"
    ],
@@ -173,7 +173,7 @@
     "Both cases show a person adding a new skill to old habits",
     "Both cases show a person acting only on impulse",
     "The first prepares for a role and the second replaces an old life",
-    "The first replaces an old life and the second adds a small skill"
+    "The first replaces an old life and the second adds one small skill"
    ],
    "key": "The first prepares for a role and the second replaces an old life",
    "rationale": "Anticipatory socialization prepares. Resocialization replaces.",
@@ -195,7 +195,7 @@
    "options": [
     "Social media",
     "Television",
-    "Newspapers",
+    "Printed newspapers",
     "Radio"
    ],
    "key": "Social media",
@@ -217,8 +217,8 @@
    "stem": "Which is an achieved status?",
    "options": [
     "Winning an election as team captain",
-    "Being born in a certain country",
-    "Being someone’s granddaughter",
+    "Being born in a certain country or city",
+    "Being someone’s youngest granddaughter",
     "Being born the youngest child"
    ],
    "key": "Winning an election as team captain",
@@ -288,7 +288,7 @@
     "Undefined status",
     "Biological growth",
     "The search for self",
-    "Increased pressure"
+    "Increased pressure at school"
    ],
    "key": "The search for self",
    "rationale": "Trying out styles and groups is part of finding an identity.",
@@ -419,7 +419,7 @@
    "stem": "Which phrase best defines a social institution?",
    "options": [
     "A short meeting where people vote on one problem",
-    "A single person who leads a group for many years",
+    "A single person who leads a large group of people for many years",
     "A large public building where many people work or study each day",
     "A lasting system of roles and rules that meets a basic need"
    ],
@@ -443,7 +443,7 @@
    "options": [
     "A system where one person holds all political power",
     "A system where citizens elect leaders to make laws",
-    "A system where private owners compete to earn profit",
+    "A system where private owners compete with each other to earn profit",
     "A system where the public or government owns major industries"
    ],
    "key": "A system where the public or government owns major industries",
@@ -465,7 +465,7 @@
    "stem": "A coach has practice at the same time as her night class. Which is a way to resolve this role conflict?",
    "options": [
     "Ask an assistant to run practice on class nights",
-    "Keep both at the same time and hope it works",
+    "Keep both at the same time and hope that it works out",
     "Tell the players that she has no other statuses",
     "Add a second practice on the same night"
    ],

@@ -29,7 +29,7 @@
     "A private opinion about good manners at home",
     "A written rule that the government enforces",
     "A symbol that a team shares",
-    "A custom that friends follow"
+    "A custom that friends follow when they eat together"
    ],
    "key": "A written rule that the government enforces",
    "rationale": "A law is written and enforced by the government.",
@@ -50,7 +50,7 @@
    "stem": "A ski town has many words for snow. A new resident learns them and starts to see differences they had missed. Which idea fits?",
    "options": [
     "Symbols have no real meaning",
-    "Language traps thought",
+    "Language makes new thought impossible",
     "Language can shape attention",
     "Laws create language"
    ],
@@ -101,7 +101,7 @@
    "stem": "At a formal dinner, a guest talks with a full mouth. People think it is rude but not evil. Which kind of norm did the guest break?",
    "options": [
     "A taboo",
-    "A law",
+    "A written law",
     "A more",
     "A folkway"
    ],
@@ -124,8 +124,8 @@
   {
    "stem": "A coach says, “We put safety first.” The team rule is to wear a helmet at every practice. Which part is the value?",
    "options": [
-    "The practice schedule",
-    "The rule about wearing helmets",
+    "The schedule that lists every practice",
+    "The rule about wearing helmets at practice",
     "The idea that safety is important",
     "The helmet"
    ],
@@ -170,9 +170,9 @@
   {
    "stem": "A plain wooden spoon hangs framed on a kitchen wall because a grandparent carved it. A guest sees only a spoon. Why do they see it differently?",
    "options": [
-    "Wooden objects always have only one real meaning",
+    "Objects made of wood always have only one true meaning",
     "The guest is breaking a law",
-    "The spoon is no longer an object",
+    "The spoon stopped being an object when it was framed",
     "The family shares a meaning that the guest does not"
    ],
    "key": "The family shares a meaning that the guest does not",
@@ -195,8 +195,8 @@
    "options": [
     "A counterculture",
     "A clear symbol that signals the norm",
-    "A positive sanction",
-    "A core value about showing respect"
+    "A positive sanction for people who comply",
+    "A core value about showing respect to others"
    ],
    "key": "A clear symbol that signals the norm",
    "rationale": "The value and the sanction are present. Nothing signals the norm.",
@@ -240,8 +240,8 @@
    "stem": "What is continuity?",
    "options": [
     "Something that stays the same over time",
-    "The spread of goods between countries",
-    "A group that opposes major values",
+    "The spread of goods between two countries",
+    "A group that opposes a society’s major values",
     "A sudden shift in technology"
    ],
    "key": "Something that stays the same over time",
@@ -286,7 +286,7 @@
   {
    "stem": "Two running clubs meet in one city. In one, new immigrants greet with a kiss on the cheek. In the other, most members shake hands. What does this comparison show?",
    "options": [
-    "Subcultures have no norms",
+    "Subcultures have no norms of their own",
     "Norms can differ by national origin",
     "One of the clubs is a counterculture",
     "Greetings are written laws"
@@ -335,7 +335,7 @@
     "A stereotype",
     "Cultural diffusion",
     "Cultural lag",
-    "Ethnocentrism"
+    "Cultural relativism"
    ],
    "key": "Cultural diffusion",
    "rationale": "The game spread to another culture, where people changed it.",
@@ -362,7 +362,7 @@
    "options": [
     "“Real fans never complain.”",
     "“Every single fan of that team is cruel to visitors.”",
-    "“That group ruins every game.”",
+    "“That group always ruins every single game for everyone.”",
     "“About 1 in 20 fans reported an insult last season.”"
    ],
    "key": "“About 1 in 20 fans reported an insult last season.”",
@@ -385,7 +385,7 @@
    "stem": "A blogger visits one school in Kenya and writes, “Kenyan students wear green.” Which evidence would test the claim best?",
    "options": [
     "Observations from many schools across Kenya",
-    "Votes from the blogger’s readers",
+    "Votes from the many readers who follow the blogger",
     "A second and longer visit to the same school",
     "A longer post with more photos"
    ],
@@ -410,7 +410,7 @@
     "One who calls another culture’s music “just wrong”",
     "One who listens to two different versions of a song",
     "One who asks when a song is played",
-    "One who learns the history of a song"
+    "One who learns the history of a song from another place"
    ],
    "key": "One who calls another culture’s music “just wrong”",
    "rationale": "Ethnocentrism judges another culture by your own standards.",
@@ -432,7 +432,7 @@
    "options": [
     "A contest to find the one true belief",
     "A set of written laws about holy days that every government in the world must pass",
-    "A private hobby with no social effects",
+    "A private hobby that people do alone and that has no effect on the rest of society",
     "Shared beliefs and practices about sacred things that bring people together"
    ],
    "key": "Shared beliefs and practices about sacred things that bring people together",
@@ -478,9 +478,9 @@
    "stem": "A new student is confused because classmates stand when a guest enters. What would a good decoder tell the student?",
    "options": [
     "Why the class stands and what to expect next",
-    "That there is no reason for the rule",
+    "That there is no reason at all for the rule about standing",
     "That the rule is strange",
-    "That the new student should already know"
+    "That the new student should already know the rule"
    ],
    "key": "Why the class stands and what to expect next",
    "rationale": "A good decoder explains the meaning so a visitor can predict what to do.",
@@ -523,8 +523,8 @@
   {
    "stem": "Which statement about religion in the United States is accurate?",
    "options": [
-    "There is one official national church",
-    "Only one faith is allowed",
+    "There is one official national church for all",
+    "Only one faith is allowed by national law",
     "There is no official national religion",
     "No one follows a religion"
    ],
@@ -546,9 +546,9 @@
   {
    "stem": "A student wants to skip a host family’s long tea ceremony. Which plan best fits a careful decision?",
    "options": [
-    "Leave quietly in the middle of the ceremony and hope that nobody notices",
+    "Leave quietly in the middle of the ceremony and hope that nobody there notices",
     "Learn what it means, list choices and predict how each will affect the host",
-    "Tell the family that tea is boring",
+    "Tell the host family that tea is boring and ask them to do something else instead",
     "Copy what a movie character did"
    ],
    "key": "Learn what it means, list choices and predict how each will affect the host",
@@ -573,7 +573,7 @@
     "Changing one part of culture can shift other parts",
     "The band has become the dominant culture of the town",
     "Handshakes are written laws",
-    "Rituals have no link to values"
+    "Rituals have no link at all to a group’s shared values"
    ],
    "key": "Changing one part of culture can shift other parts",
    "rationale": "A change in one part of the group’s culture affected the others.",

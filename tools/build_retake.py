@@ -11,6 +11,10 @@ from xml.sax.saxutils import escape
 def uid(*parts):
     return "g" + hashlib.md5("|".join(map(str, parts)).encode()).hexdigest()
 
+# Unit 1 keeps its first Canvas ids so a new import updates the same quiz.
+KEEP = {"Check 1 · Social patterns": "g246a6a5ceb01cb9bd9c617ed94fda2c8", "Check 2 · Theorists": "g77cead371728e4b7c9e84f248ba58f8e",
+        "Check 3 · Perspectives and methods": "gd3954ecce3ccf6b322b792e1d3e76608", "Unit 1 exam · The Social Lab": "gfb23d68a8f346279e839ecf1c6cc0bbb"}
+
 def field(label, entry):
     return "<qtimetadatafield><fieldlabel>%s</fieldlabel><fieldentry>%s</fieldentry></qtimetadatafield>" % (label, entry)
 
@@ -31,7 +35,7 @@ def item_xml(title, n, q, points):
 def quiz_xml(title, items):
     """Return (id, questions XML, settings XML) for one Canvas quiz."""
     points = 100 // len(items); assert points * len(items) == 100
-    quiz = uid(title, "quiz"); head = '<?xml version="1.0" encoding="UTF-8"?>\n'
+    quiz = KEEP.get(title) or uid(title, "quiz"); head = '<?xml version="1.0" encoding="UTF-8"?>\n'
     xsi = 'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"'
     qti = (head + '<questestinterop xmlns="http://www.imsglobal.org/xsd/ims_qtiasiv1p2" %s xsi:schemaLocation="http://www.imsglobal.org/xsd/ims_qtiasiv1p2 http://www.imsglobal.org/xsd/ims_qtiasiv1p2p1.xsd">' % xsi
         + '<assessment ident="%s" title="%s"><qtimetadata>%s</qtimetadata><section ident="root_section">' % (quiz, escape(title), field("cc_maxattempts", 1))

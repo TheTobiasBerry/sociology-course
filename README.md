@@ -22,7 +22,7 @@ Each unit has teacher slides, a student copy, daily Canvas pages, three checks, 
 - Each `unit-N` folder has the student activity PDF and the live lesson guide with open-ended questions. Teacher PDFs with keys are in `private/teacher`.
 - [Canva interaction plan](unit-1/canva-interactions.json) pairs each practice question with its exact slide, responses, reasoning and exit prompt.
 - [Drag-and-drop activities](private/canva/drag-activities.md) lists every hands-on slide and its key.
-- [TEKS list](course/teks.json) and the [course standards map](private/assessments/course-standards-map.md) show where each standard is taught and tested. Run `python3 tools/tag_quizzes.py` after editing Unit 1 questions.
+- [TEKS list](course/teks.json) and the [course standards map](private/assessments/course-standards-map.md) show where each standard is taught and tested. Run `python3 tools/build_unit.py` with the unit number after editing questions, then `python3 tools/build_full.py`.
 - Run `python3 tools/check.py` from the repository root. It also confirms that every quiz and test idea is on an earlier slide.
 
 Use only one cumulative Canvas import in an empty test course. The full package and teacher files contain keyed assessments. The private/ directory is publicly readable. This package contains answer keys. Teacher Canva edit links and district Google document destinations have been omitted. No password or extraction is required.
