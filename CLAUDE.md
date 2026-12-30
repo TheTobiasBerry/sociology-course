@@ -15,6 +15,9 @@ If Canva editing is unavailable, prepare precise changes from the JSON and recor
 - Include objectives, preparation, timed plan, concise talking points, explanations, examples, likely responses, misconceptions and exit prompts together in each private teacher lesson. Provide printable backups. Use large high-contrast Verdana or Open Sans, left alignment and strong headings.
 - Maintain distinct visual themes. Unit 1 uses teal investigation scenes. Unit 2 uses terracotta street culture. Unit 3 uses violet layered portraits. Unit 4 uses burgundy institutional imagery. Unit 5 uses green crowds and networks.
 - Three grades on recent learning per unit. Each includes 3 foundational, 5 application and 2 analysis questions. One unit-wide exam has 6 foundational, 13 application and 6 analysis. Single-answer multiple choice only. Checks are 10 × 10 points and exams 25 × 4. Across five units this means 20 grades and 275 items. Other practice stays ungraded. No assumed category weights or due dates.
+- Tag the standards on every quiz and item bank question. Put the codes in the item's teks list, primary first, using course/teks.json. Run tools/tag_quizzes.py so the codes reach the Canvas question names. tools/check.py fails on a missing or invalid tag.
+- Content may change freely as long as it stays aligned to the TEKS.
+- Teach from the teacher deck. Give students their own editable copy with matching page numbers and no answers, links or teacher notes. Ask open-ended questions throughout. See unit-1/live-lesson-guide.md.
 - Use Canvas to deliver assessments and support Skyward grade passback. School settings control category mapping and sync. Verify with a sandbox and one authorized test before claiming success. Do not publish, contact students or transfer live grades during development.
 
 ## Source priority and next milestones

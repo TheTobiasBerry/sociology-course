@@ -9,7 +9,12 @@
         "A shared expectation for conduct"
       ],
       "key": "A shared expectation for conduct",
-      "rationale": "Norms guide behavior through shared expectations."
+      "rationale": "Norms guide behavior through shared expectations.",
+      "teks": [
+        "3A",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "What does urbanization describe?",
@@ -20,7 +25,12 @@
         "A shift from wages to barter"
       ],
       "key": "A growing share of people living in towns and cities",
-      "rationale": "Urbanization concerns where people live."
+      "rationale": "Urbanization concerns where people live.",
+      "teks": [
+        "2C",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "What does the sociological imagination connect?",
@@ -31,7 +41,12 @@
         "One feeling and the next feeling"
       ],
       "key": "Personal experience and wider social conditions",
-      "rationale": "Mills linked biography and history."
+      "rationale": "Mills linked biography and history.",
+      "teks": [
+        "1A",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Which study focuses most directly on a social pattern?",
@@ -42,7 +57,12 @@
         "Measure one rider’s response to noise."
       ],
       "key": "Compare seating choices across friendship groups.",
-      "rationale": "The comparison makes group relationships central."
+      "rationale": "The comparison makes group relationships central.",
+      "teks": [
+        "19B",
+        "1A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A community earns most of its living moving herds to seasonal pasture. Which description fits?",
@@ -53,7 +73,11 @@
         "Industrial"
       ],
       "key": "Pastoral",
-      "rationale": "Herding is the main livelihood."
+      "rationale": "Herding is the main livelihood.",
+      "teks": [
+        "2A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A town replaces home weaving with mills. Which change shows an effect on another institution?",
@@ -64,7 +88,12 @@
         "A weaver learns a new stitch."
       ],
       "key": "Schools adjust opening hours to mill shifts.",
-      "rationale": "Work schedules have changed education."
+      "rationale": "Work schedules have changed education.",
+      "teks": [
+        "2C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Students lower their voices in the library without seeing a sign. What best explains their coordination?",
@@ -75,7 +104,12 @@
         "A population shift"
       ],
       "key": "An informal norm",
-      "rationale": "They follow a learned expectation."
+      "rationale": "They follow a learned expectation.",
+      "teks": [
+        "3A",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A student wonders whether a missed shift reflects a wider issue. Which step uses sociological imagination?",
@@ -86,7 +120,12 @@
         "Ask how embarrassed the worker felt."
       ],
       "key": "Compare missed shifts across workers after a bus cut.",
-      "rationale": "The bus cut links individual problems to shared conditions."
+      "rationale": "The bus cut links individual problems to shared conditions.",
+      "teks": [
+        "1A",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Late arrivals rise from 5 to 15 among 50 riders on a changed route and stay at 5 among 50 on another. Which conclusion is strongest?",
@@ -97,7 +136,12 @@
         "The change deserves investigation as a possible factor."
       ],
       "key": "The change deserves investigation as a possible factor.",
-      "rationale": "One route changed, but the counts do not rule out other causes."
+      "rationale": "One route changed, but the counts do not rule out other causes.",
+      "teks": [
+        "19C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A claim says factory schedules changed household routines. Which evidence best tests it?",
@@ -108,7 +152,12 @@
         "A list of machine types in the factory before and after the change"
       ],
       "key": "Household time logs before and after shifts changed, alongside logs from a similar unaffected town",
-      "rationale": "Compare the relevant behavior across time and a comparison group."
+      "rationale": "Compare the relevant behavior across time and a comparison group.",
+      "teks": [
+        "2C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     }
   ],
   "Check 2 · Theorists": [
@@ -121,7 +170,12 @@
         "Positivism"
       ],
       "key": "Social integration",
-      "rationale": "Integration concerns attachment to groups."
+      "rationale": "Integration concerns attachment to groups.",
+      "teks": [
+        "1B",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Who promoted positivism as an approach to society?",
@@ -132,7 +186,11 @@
         "Max Weber"
       ],
       "key": "Auguste Comte",
-      "rationale": "Comte championed systematic empirical study."
+      "rationale": "Comte championed systematic empirical study.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "In Marx’s account, who are the proletariat?",
@@ -143,7 +201,12 @@
         "Scholars who compare institutions"
       ],
       "key": "Workers who sell their labor for wages",
-      "rationale": "The distinction concerns the relation to production."
+      "rationale": "The distinction concerns the relation to production.",
+      "teks": [
+        "1B",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A researcher compares a city’s promise of equality with whom its clubs actually admit. Whose approach is most directly illustrated?",
@@ -154,7 +217,11 @@
         "Max Weber"
       ],
       "key": "Harriet Martineau",
-      "rationale": "Martineau examined gaps between ideals and practices."
+      "rationale": "Martineau examined gaps between ideals and practices.",
+      "teks": [
+        "1C"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A shipping strike stalls stores and restaurants. Which model emphasizes their dependence on specialized parts?",
@@ -165,7 +232,11 @@
         "Martineau’s comparison of ideals"
       ],
       "key": "Spencer’s organism analogy",
-      "rationale": "The disruption travels across interconnected parts."
+      "rationale": "The disruption travels across interconnected parts.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Which inquiry most closely follows Du Bois’s neighborhood research?",
@@ -176,7 +247,11 @@
         "Compare scoring rules used by sports officials."
       ],
       "key": "Combine housing maps and interviews to investigate racial barriers.",
-      "rationale": "Du Bois investigated racial inequality with local evidence."
+      "rationale": "Du Bois investigated racial inequality with local evidence.",
+      "teks": [
+        "1C"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A club replaces personal invitations with ranked application scores. Which process does this illustrate?",
@@ -187,7 +262,11 @@
         "Rationalization"
       ],
       "key": "Rationalization",
-      "rationale": "Selection becomes formal and calculable."
+      "rationale": "Selection becomes formal and calculable.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Owners increase dividends while refusing wage increases. Which question best follows Marx?",
@@ -198,7 +277,11 @@
         "Who controls the gains from production?"
       ],
       "key": "Who controls the gains from production?",
-      "rationale": "Control of rewards pits ownership and labor interests against one another."
+      "rationale": "Control of rewards pits ownership and labor interests against one another.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Two groups both average 12 minutes of travel. One has times of 12, 12, 12 and the other 4, 4, 28. What is lost by reporting only means?",
@@ -209,7 +292,11 @@
         "The first group has more commuters."
       ],
       "key": "The second group has a much wider range.",
-      "rationale": "The ranges are zero and 24 minutes."
+      "rationale": "The ranges are zero and 24 minutes.",
+      "teks": [
+        "19C"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A team adds a bonding dinner and a formal ranking system. Which evidence best separates the purposes of the two changes?",
@@ -220,7 +307,12 @@
         "Record the final win total and the number of competitions entered."
       ],
       "key": "Compare belonging after dinners and agreement among judges using the rankings.",
-      "rationale": "Belonging measures integration and agreement assesses consistency."
+      "rationale": "Belonging measures integration and agreement assesses consistency.",
+      "teks": [
+        "1B",
+        "19B"
+      ],
+      "teks_fit": "direct"
     }
   ],
   "Check 3 · Perspectives and methods": [
@@ -233,7 +325,12 @@
         "Positivism"
       ],
       "key": "Symbolic interactionism",
-      "rationale": "Meaning develops through interaction."
+      "rationale": "Meaning develops through interaction.",
+      "teks": [
+        "15A",
+        "20A"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "What is a manifest function?",
@@ -244,7 +341,12 @@
         "An intended consequence"
       ],
       "key": "An intended consequence",
-      "rationale": "Manifest functions are intended and recognized."
+      "rationale": "Manifest functions are intended and recognized.",
+      "teks": [
+        "15A",
+        "20A"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Which condition makes a survey anonymous to the researcher?",
@@ -255,7 +357,12 @@
         "Only the research team sees the name list."
       ],
       "key": "Answers cannot be linked to individual participants.",
-      "rationale": "Confidentiality can protect a link that still exists."
+      "rationale": "Confidentiality can protect a link that still exists.",
+      "teks": [
+        "16A",
+        "20A"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A dance brings new students into friendship groups. Which question best fits functionalism?",
@@ -266,7 +373,11 @@
         "What does a wristband mean to students?"
       ],
       "key": "How does the dance strengthen school ties?",
-      "rationale": "Functionalism examines consequences for cohesion."
+      "rationale": "Functionalism examines consequences for cohesion.",
+      "teks": [
+        "15A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Two clubs compete for one practice room. Which evidence best serves a conflict theorist?",
@@ -277,7 +388,12 @@
         "How members greet each other"
       ],
       "key": "Who votes on the room schedule",
-      "rationale": "Voting authority bears on resource allocation."
+      "rationale": "Voting authority bears on resource allocation.",
+      "teks": [
+        "15A",
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Which method best measures how many riders actually use the rear door?",
@@ -288,7 +404,11 @@
         "Interview drivers about preferences."
       ],
       "key": "Observe and tally exits.",
-      "rationale": "Observation captures the behavior itself."
+      "rationale": "Observation captures the behavior itself.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A coach wants to learn why players avoid optional practice. Which method best allows follow-up questions?",
@@ -299,7 +419,11 @@
         "A fixed yes-or-no poll"
       ],
       "key": "Individual interviews",
-      "rationale": "An interviewer can probe explanations."
+      "rationale": "An interviewer can probe explanations.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Which procedure best protects voluntary participation?",
@@ -310,7 +434,12 @@
         "Send the coach a list of students who decline."
       ],
       "key": "Offer an equivalent activity without loss of credit.",
-      "rationale": "Refusal should carry no penalty."
+      "rationale": "Refusal should carry no penalty.",
+      "teks": [
+        "16A",
+        "21B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A club polls only members using “Do you support our excellent program?” Which change addresses both main problems?",
@@ -321,7 +450,12 @@
         "Sample the full school randomly and use neutral wording."
       ],
       "key": "Sample the full school randomly and use neutral wording.",
-      "rationale": "Sampling and wording each introduce a distinct bias."
+      "rationale": "Sampling and wording each introduce a distinct bias.",
+      "teks": [
+        "19B",
+        "19C"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Volunteers who attend tutoring earn higher grades. Why is a causal claim premature?",
@@ -332,7 +466,11 @@
         "The pattern rules out any effect of tutoring."
       ],
       "key": "Prior motivation could affect attendance and grades.",
-      "rationale": "Self-selection leaves room for a rival explanation."
+      "rationale": "Self-selection leaves room for a rival explanation.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "direct"
     }
   ],
   "Unit 1 exam · The Social Lab": [
@@ -345,7 +483,12 @@
         "Social integration"
       ],
       "key": "Industrialization",
-      "rationale": "Industrialization changes how goods are produced."
+      "rationale": "Industrialization changes how goods are produced.",
+      "teks": [
+        "2C",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "What is a social institution?",
@@ -356,7 +499,12 @@
         "A personal habit that develops through repeated practice"
       ],
       "key": "An enduring arrangement of roles and practices that organizes social life",
-      "rationale": "Institutions organize recurring needs through rules and roles."
+      "rationale": "Institutions organize recurring needs through rules and roles.",
+      "teks": [
+        "20A",
+        "2C"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A region relies mainly on software services and information work. Which type best fits?",
@@ -367,7 +515,11 @@
         "Postindustrial"
       ],
       "key": "Postindustrial",
-      "rationale": "Information and services dominate."
+      "rationale": "Information and services dominate.",
+      "teks": [
+        "2A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A worker loses a job after an industry relocates. Which finding best supports a structural explanation?",
@@ -378,7 +530,12 @@
         "A supervisor praises the worker’s punctuality."
       ],
       "key": "Layoffs rise across occupations dependent on the closed plants.",
-      "rationale": "Linked layoffs connect one loss to a broader change."
+      "rationale": "Linked layoffs connect one loss to a broader change.",
+      "teks": [
+        "2C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A new port opens and rents rise. Which evidence most weakens the claim that the port started the increase?",
@@ -389,7 +546,11 @@
         "More families moved in during the opening month."
       ],
       "key": "Records show the same upward trend years before the opening.",
-      "rationale": "The timing challenges the proposed starting point."
+      "rationale": "The timing challenges the proposed starting point.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A school reports twice as many late students after enrollment doubles. What should be compared before claiming lateness became more common?",
@@ -400,7 +561,12 @@
         "The distance to the school office"
       ],
       "key": "The percentage late in each period",
-      "rationale": "The denominator may explain the higher count."
+      "rationale": "The denominator may explain the higher count.",
+      "teks": [
+        "19C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Which term did Marx use for owners of productive capital?",
@@ -411,7 +577,12 @@
         "Bourgeoisie"
       ],
       "key": "Bourgeoisie",
-      "rationale": "Ownership defines this class."
+      "rationale": "Ownership defines this class.",
+      "teks": [
+        "1B",
+        "20A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Which thinker used an organism analogy to describe society?",
@@ -422,7 +593,11 @@
         "W. E. B. Du Bois"
       ],
       "key": "Herbert Spencer",
-      "rationale": "Spencer compared specialized social parts to organs."
+      "rationale": "Spencer compared specialized social parts to organs.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A town wants a study grounded in observation. Which proposal best reflects Comte’s positivism?",
@@ -433,7 +608,12 @@
         "Infer housing conditions from a popular proverb."
       ],
       "key": "Record housing conditions using consistent measures across districts.",
-      "rationale": "Systematic measurements allow claims to be checked."
+      "rationale": "Systematic measurements allow claims to be checked.",
+      "teks": [
+        "1B",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A researcher studies how a memorial ceremony builds bonds among strangers. Which concept leads the inquiry?",
@@ -444,7 +624,11 @@
         "Durkheim’s integration"
       ],
       "key": "Durkheim’s integration",
-      "rationale": "The question asks about shared attachment."
+      "rationale": "The question asks about shared attachment.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A city replaces personal favors with written permit rules and a chain of offices. Which theorist most directly explains this shift?",
@@ -455,7 +639,11 @@
         "Harriet Martineau"
       ],
       "key": "Max Weber",
-      "rationale": "Formal bureaucracy reflects rationalization."
+      "rationale": "Formal bureaucracy reflects rationalization.",
+      "teks": [
+        "1B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A city invites everyone to meetings held only during work hours. Which comparison best follows Martineau?",
@@ -466,7 +654,11 @@
         "The average speech length and total meeting time"
       ],
       "key": "The city’s claim of inclusion and attendance by work schedule",
-      "rationale": "The comparison tests an ideal against practical participation."
+      "rationale": "The comparison tests an ideal against practical participation.",
+      "teks": [
+        "1C"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A researcher maps unequal access to loans by race. Which next step best extends the inquiry in the tradition of Du Bois?",
@@ -477,7 +669,12 @@
         "Combine local lending records with accounts from applicants across neighborhoods."
       ],
       "key": "Combine local lending records with accounts from applicants across neighborhoods.",
-      "rationale": "Multiple sources help examine mechanisms behind mapped differences."
+      "rationale": "Multiple sources help examine mechanisms behind mapped differences.",
+      "teks": [
+        "1C",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A bakery dispute concerns pay, but a flour shortage also stops nearby restaurants. Which pairing best explains both observations?",
@@ -488,7 +685,12 @@
         "Durkheim for the dispute and Martineau for the shortage’s ripple effects"
       ],
       "key": "Marx for the dispute and Spencer for the shortage’s ripple effects",
-      "rationale": "Pay involves competing interests and a shared supply reveals interdependence."
+      "rationale": "Pay involves competing interests and a shared supply reveals interdependence.",
+      "teks": [
+        "1B",
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Which method deliberately changes a condition and compares outcomes?",
@@ -499,7 +701,12 @@
         "Experiment"
       ],
       "key": "Experiment",
-      "rationale": "Manipulation distinguishes an experiment."
+      "rationale": "Manipulation distinguishes an experiment.",
+      "teks": [
+        "20A",
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "What is a latent function?",
@@ -510,7 +717,12 @@
         "A conflict over scarce resources"
       ],
       "key": "An unintended function of a practice",
-      "rationale": "Latent functions are unintended."
+      "rationale": "Latent functions are unintended.",
+      "teks": [
+        "15A",
+        "20A"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A school breakfast program unexpectedly creates friendships across grades. Which lens asks how this helps school stability?",
@@ -521,7 +733,11 @@
         "Symbolic interactionism"
       ],
       "key": "Functionalism",
-      "rationale": "The question highlights a contribution to cohesion."
+      "rationale": "The question highlights a contribution to cohesion.",
+      "teks": [
+        "15A"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "Fans learn that three taps signal respect. Which question uses symbolic interactionism?",
@@ -532,7 +748,12 @@
         "Who owns the venue and receives ticket income?"
       ],
       "key": "How did fans agree on what the taps mean?",
-      "rationale": "A shared sign gains meaning through interaction."
+      "rationale": "A shared sign gains meaning through interaction.",
+      "teks": [
+        "15A",
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Which sample best estimates preferences across a district?",
@@ -543,7 +764,12 @@
         "Poll the first bus to reach each campus."
       ],
       "key": "Draw names randomly from the whole district student list.",
-      "rationale": "A full sampling frame gives all listed students a chance."
+      "rationale": "A full sampling frame gives all listed students a chance.",
+      "teks": [
+        "19B",
+        "19C"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Students want comparable answers from hundreds of riders about preferred routes. Which method best fits?",
@@ -554,7 +780,11 @@
         "A short standardized survey"
       ],
       "key": "A short standardized survey",
-      "rationale": "Standardized choices allow comparisons at scale."
+      "rationale": "Standardized choices allow comparisons at scale.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A research team keeps a secure code linking responses to names. Which description is accurate?",
@@ -565,7 +795,12 @@
         "Anonymous because names are stored separately"
       ],
       "key": "Confidential but identifiable to the team",
-      "rationale": "The key preserves a link to identity."
+      "rationale": "The key preserves a link to identity.",
+      "teks": [
+        "16A",
+        "20A"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A study asks volunteers to choose between two imaginary schedules. What belongs in informed consent?",
@@ -576,7 +811,12 @@
         "An instruction to finish even if uncomfortable"
       ],
       "key": "A clear explanation of tasks, risks and the right to stop",
-      "rationale": "Consent requires information and a meaningful choice."
+      "rationale": "Consent requires information and a meaningful choice.",
+      "teks": [
+        "16A",
+        "21B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "A hallway study needs opinions about crowding without collecting identities. Which plan best fits?",
@@ -587,7 +827,12 @@
         "Use a class discussion with every comment attributed."
       ],
       "key": "Use an optional unlinked form with no identifying fields or login tracking.",
-      "rationale": "Unlinked responses protect anonymity when the form collects no identifying data."
+      "rationale": "Unlinked responses protect anonymity when the form collects no identifying data.",
+      "teks": [
+        "16A",
+        "21B"
+      ],
+      "teks_fit": "supporting"
     },
     {
       "stem": "Two classes try different music while studying. One meets at dawn and one at noon. What most improves the test of music’s effect?",
@@ -598,7 +843,11 @@
         "Use a longer test while keeping different meeting times."
       ],
       "key": "Randomly assign students to music conditions at the same hour.",
-      "rationale": "Time of day is mixed with music condition in the original comparison."
+      "rationale": "Time of day is mixed with music condition in the original comparison.",
+      "teks": [
+        "19B"
+      ],
+      "teks_fit": "direct"
     },
     {
       "stem": "A committee says a new club fund benefits everyone equally. Four voting clubs get 80% of the money. What would best test whether decision power explains the result?",
@@ -609,7 +858,12 @@
         "Ask how students interpret the fund’s logo."
       ],
       "key": "Compare requests and awards for voting and nonvoting clubs with similar needs.",
-      "rationale": "Comparable requests help distinguish influence from differences in need."
+      "rationale": "Comparable requests help distinguish influence from differences in need.",
+      "teks": [
+        "15A",
+        "19B"
+      ],
+      "teks_fit": "supporting"
     }
   ]
 }

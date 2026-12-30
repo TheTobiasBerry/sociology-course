@@ -4,7 +4,7 @@ This historical folder name does not restrict public access. Do not enable Pages
 
 | Folder | Use |
 |---|---|
-| canvas | Phase 3 is the primary Canva-linked Canvas course. Canvas Only is a fallback. Both include answers. Import only one. |
+| canvas | Files ending in _TEKS carry standards in the question names. Phase 3 is the primary Canva-linked Canvas course. Canvas Only is a fallback. Both include answers. Import only one. |
 | canva | Student viewing links with saved text snapshots of the three live Canva presentations, plus the original six-frame artwork. Canva holds the editable presentations. Links may require prior account access. |
 | district | 2026–27 pacing screenshot and five Word overviews with internal Google document links removed. |
 | assessments | All 55 questions in editable JSON, private paper assessments and individual quiz imports inside the QTI ZIP. |

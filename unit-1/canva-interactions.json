@@ -10,7 +10,12 @@
     ],
     "correct": "B",
     "feedback": "The comparison measures a repeated choice across relationships. Anxiety is relevant, but one feeling cannot establish that pattern.",
-    "exit": "Turn “I like quiet” into a question about riders."
+    "exit": "Turn “I like quiet” into a question about riders.",
+    "teks": [
+      "1A",
+      "3A",
+      "19B"
+    ]
   },
   {
     "day": 2,
@@ -23,7 +28,12 @@
     ],
     "correct": "A",
     "feedback": "Coordinated changes across households show work routines reaching into family life. One reaction could start an interview.",
-    "exit": "What two records could test whether factory work changed school attendance?"
+    "exit": "What two records could test whether factory work changed school attendance?",
+    "teks": [
+      "1A",
+      "2C",
+      "19B"
+    ]
   },
   {
     "day": 3,
@@ -36,7 +46,13 @@
     ],
     "correct": "B",
     "feedback": "The increase is concentrated on the changed route. Check actual arrival times before concluding the schedule caused lateness.",
-    "exit": "What result would weaken the route explanation?"
+    "exit": "What result would weaken the route explanation?",
+    "teks": [
+      "2A",
+      "2B",
+      "19B",
+      "19C"
+    ]
   },
   {
     "day": 5,
@@ -49,7 +65,12 @@
     ],
     "correct": "A",
     "feedback": "The first question directly compares a public promise with lived conditions. Counting days alone leaves the promise untested.",
-    "exit": "What would you observe next?"
+    "exit": "What would you observe next?",
+    "teks": [
+      "1B",
+      "1C",
+      "19C"
+    ]
   },
   {
     "day": 6,
@@ -62,7 +83,10 @@
     ],
     "correct": "B",
     "feedback": "Control over the surplus shows an ownership relationship. A broken supply chain better illustrates interdependence.",
-    "exit": "Give one observation for each theorist."
+    "exit": "Give one observation for each theorist.",
+    "teks": [
+      "1B"
+    ]
   },
   {
     "day": 7,
@@ -75,7 +99,11 @@
     ],
     "correct": "A",
     "feedback": "A formula makes selection more calculable. A shared song can build integration by expressing membership.",
-    "exit": "How could a ritual weaken integration for some members?"
+    "exit": "How could a ritual weaken integration for some members?",
+    "teks": [
+      "1B",
+      "19C"
+    ]
   },
   {
     "day": 8,
@@ -88,7 +116,11 @@
     ],
     "correct": "B",
     "feedback": "Both means are 20. Only North contains a 40-minute trip. Interviews can investigate the bus clue without assuming the answer.",
-    "exit": "What is one respectful interview question?"
+    "exit": "What is one respectful interview question?",
+    "teks": [
+      "1C",
+      "19C"
+    ]
   },
   {
     "day": 10,
@@ -101,7 +133,11 @@
     ],
     "correct": "A",
     "feedback": "Shared meanings emerge through interaction. Access to money points more directly to a conflict question.",
-    "exit": "Give two lenses for the same mascot."
+    "exit": "Give two lenses for the same mascot.",
+    "teks": [
+      "15A",
+      "20A"
+    ]
   },
   {
     "day": 11,
@@ -114,7 +150,12 @@
     ],
     "correct": "B",
     "feedback": "Decision power and access show which interests shape the result. Wait time would help test an efficiency claim.",
-    "exit": "What result would challenge the claim that one club controls lunch access?"
+    "exit": "What result would challenge the claim that one club controls lunch access?",
+    "teks": [
+      "15A",
+      "15B",
+      "21C"
+    ]
   },
   {
     "day": 12,
@@ -127,7 +168,11 @@
     ],
     "correct": "A",
     "feedback": "More replies from the same narrow pool can preserve bias. A random invitation gives others a chance, though nonresponse can still distort results.",
-    "exit": "Write a neutral poll with balanced options."
+    "exit": "Write a neutral poll with balanced options.",
+    "teks": [
+      "19B",
+      "19C"
+    ]
   },
   {
     "day": 13,
@@ -140,7 +185,11 @@
     ],
     "correct": "B",
     "feedback": "A meaningful alternative reduces pressure. A reward tied only to participation can make refusal costly.",
-    "exit": "What privacy risk remains after removing names?"
+    "exit": "What privacy risk remains after removing names?",
+    "teks": [
+      "16A",
+      "21B"
+    ]
   },
   {
     "day": 15,
@@ -153,6 +202,10 @@
     ],
     "correct": "A",
     "feedback": "Random assignment and otherwise identical maps isolate the sign more effectively. Hypothetical choices still may differ from behavior on a real bus.",
-    "exit": "Give a theory, method and limit."
+    "exit": "Give a theory, method and limit.",
+    "teks": [
+      "19B",
+      "21A"
+    ]
   }
 ]
