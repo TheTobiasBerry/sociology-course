@@ -1,0 +1,1094 @@
+[
+ {
+  "n": 1,
+  "k": "17A · 19C",
+  "img": "MAHfKRCRqM0",
+  "t": "Why did a town grow while births fell?",
+  "s": "Maple Fork had 1,000 people. In one year it had 12 births and 15 deaths. That year 50 people moved in and 20 moved out. The mayor says, “More people died than were born, so we must be shrinking.”",
+  "q1": "IS THE MAYOR RIGHT?",
+  "q2": "WHAT WOULD YOU COUNT TO CHECK?",
+  "st": "Ask, “Which people did the mayor leave out?”",
+  "h": "Count four things, not two.",
+  "c": [
+   [
+    "DEMOGRAPHY",
+    "The study of population: its size, its makeup and how it changes."
+   ],
+   [
+    "FERTILITY",
+    "How many births a population has."
+   ],
+   [
+    "MORTALITY",
+    "How many deaths a population has."
+   ],
+   [
+    "MIGRATION",
+    "People moving into or out of a place."
+   ],
+   [
+    "NATURAL CHANGE",
+    "Births minus deaths. Maple Fork: 12 − 15 = −3."
+   ],
+   [
+    "NET MIGRATION",
+    "Arrivals minus departures. Maple Fork: 50 − 20 = +30."
+   ]
+  ],
+  "r": "Natural change plus net migration is the total change. Maple Fork: −3 + 30 = +27, so 1,027 people.",
+  "tk": "What could make 50 people move to one small town in a single year?",
+  "lk": "A new employer, cheaper homes, family ties or leaving danger somewhere else.",
+  "ah": "Sort the town records.",
+  "ai": "Drag each record into the box that names what it measures.",
+  "b": [
+   [
+    "FERTILITY",
+    [
+     "A hospital counts 40 newborns",
+     "Birth certificates drop this year",
+     "Couples choose to have fewer children"
+    ]
+   ],
+   [
+    "MORTALITY",
+    [
+     "A flu season raises the death count",
+     "New medicine helps people live longer",
+     "The county records 60 deaths"
+    ]
+   ],
+   [
+    "MIGRATION",
+    [
+     "Families arrive for factory jobs",
+     "A storm drives residents to another state",
+     "Graduates leave for the city"
+    ]
+   ]
+  ],
+  "v": [
+   "Birch has 2,000 people. In one year it has 30 births, 20 deaths, 15 arrivals and 45 departures. How many people live there now?",
+   "1,980",
+   "2,010",
+   "A"
+  ],
+  "w": "Natural change is 30 − 20 = +10. Net migration is 15 − 45 = −30. The total change is −20, so Birch has 1,980 people. The answer 2,010 leaves out migration.",
+  "mis": "More births than deaths does not always mean growth. Migration can cancel natural change or outweigh it.",
+  "pu": "A town’s population stays exactly 5,000 for ten years. Does that prove that nobody came or left?",
+  "pat": "Which part changed Maple Fork the most: births, deaths or migration?",
+  "x": "A town has more births than deaths but still shrinks. Explain how.",
+  "ob": "I can calculate population change from births, deaths and migration.",
+  "sx": "More people moved out than moved in, and that loss was larger than the gain from births over deaths."
+ },
+ {
+  "n": 2,
+  "k": "17A · 20C",
+  "img": "MAHfKQvlx-U",
+  "t": "Where should a town add a bus route?",
+  "s": "A town can afford one new bus route. The hill side has 9,000 people spread over 30 square miles. The river side has 6,000 people packed into 2 square miles. A council member says, “More people live on the hill side. Easy choice.”",
+  "q1": "WHICH SIDE WOULD YOU CHOOSE?",
+  "q2": "WHAT ELSE WOULD YOU ASK FIRST?",
+  "st": "Ask, “How many people could walk to one bus stop on each side?”",
+  "h": "Look at how people are spread out.",
+  "c": [
+   [
+    "POPULATION DENSITY",
+    "People divided by land area. River side: 6,000 ÷ 2 = 3,000 per square mile."
+   ],
+   [
+    "URBAN",
+    "A city area with many people living close together."
+   ],
+   [
+    "RURAL",
+    "The countryside, with few people spread over a lot of land."
+   ],
+   [
+    "SUBURBAN",
+    "Communities at the edge of a city. Many residents travel into the city."
+   ],
+   [
+    "URBANIZATION",
+    "A growing share of all people living in cities."
+   ],
+   [
+    "SETTLEMENT PATTERN",
+    "Where people live and how they are spread across the land."
+   ]
+  ],
+  "r": "Urbanization is about share. If cities and countryside grow equally fast, the urban share does not rise.",
+  "tk": "What changes for schools, traffic and neighbors when a farm area becomes a suburb?",
+  "lk": "Crowded schools, longer drives, higher land prices, more services and fewer neighbors who know each other.",
+  "ah": "Match the town map.",
+  "ai": "Drag one term beside each clue. Every term is used once.",
+  "m": [
+   [
+    "URBAN",
+    "Apartment towers, subway stops and shops on every corner"
+   ],
+   [
+    "RURAL",
+    "Three farms along ten miles of road"
+   ],
+   [
+    "SUBURBAN",
+    "New houses at the city’s edge, where most adults drive to jobs downtown"
+   ],
+   [
+    "URBANIZATION",
+    "City residents rise from 40% to 60% of a nation"
+   ],
+   [
+    "POPULATION DENSITY",
+    "A planner divides 6,000 people by 2 square miles"
+   ]
+  ],
+  "v": [
+   "A nation’s cities add 1 million people. Its rural areas also grow, and the urban share stays at 55%. Is this urbanization?",
+   "Yes, because the cities added people",
+   "No, because the urban share did not rise",
+   "B"
+  ],
+  "w": "Urbanization means a growing share of people live in cities. Here cities grew, but the rest of the nation grew just as fast. The share stayed at 55%.",
+  "mis": "A big total is not the same as high density. The hill side has more people, but only 300 per square mile. The river side has 3,000.",
+  "pu": "Hill-side residents have no cars and the nearest clinic is ten miles away. Does that change your bus route?",
+  "pat": "Turn the numbers into a picture. Sketch a two-bar chart or a quick map of the two sides.",
+  "x": "Use density to defend one bus route. Include one number.",
+  "ob": "I can use density and urban share to describe where people live.",
+  "sx": "I choose the river side because 3,000 people per square mile means many riders can walk to one stop."
+ },
+ {
+  "n": 3,
+  "k": "17B",
+  "img": "MAHfKZpas1I",
+  "t": "Must population outgrow food supply?",
+  "s": "In 1798 Thomas Malthus warned that people multiply faster than food can be added. He expected hunger to follow. Since then the world has grown from about 1 billion people to more than 8 billion.",
+  "q1": "WAS MALTHUS RIGHT?",
+  "q2": "WHAT COULD HE HAVE MISSED?",
+  "st": "Ask, “What do farms have now that they did not have in 1798?”",
+  "h": "Two theories about growth.",
+  "c": [
+   [
+    "MALTHUSIAN THEORY",
+    "Population multiplies: 2, 4, 8, 16. Food only adds: 2, 3, 4, 5. So people outgrow food."
+   ],
+   [
+    "DEMOGRAPHIC TRANSITION",
+    "As a society industrializes, death rates fall first. Birth rates fall later, so growth slows."
+   ],
+   [
+    "COUNTEREXAMPLE",
+    "A real case that does not fit a prediction. It shows where a theory needs to change."
+   ],
+   [
+    "FOOD ACCESS",
+    "Being able to reach and afford food. People can go hungry even when enough food exists."
+   ]
+  ],
+  "r": "Malthus did not foresee better farming or falling birth rates. Limits on land and water still matter.",
+  "tk": "Why might families have fewer children when a country moves from farms to cities?",
+  "lk": "Children cost more in cities, more schooling for women, more children survive, and less need for farm labor.",
+  "ah": "Put the transition in order.",
+  "ai": "Drag the cards into order, from a farming society to an industrial one.",
+  "o": [
+   "Birth and death rates are both high",
+   "Medicine and clean water lower death rates",
+   "Births stay high, so population booms",
+   "City life and schooling lower birth rates",
+   "Both rates are low and growth slows"
+  ],
+  "v": [
+   "A nation doubles its population in 50 years. Its farms triple the food they grow. What does this case do to the Malthusian prediction?",
+   "It is a counterexample",
+   "It supports the prediction",
+   "A"
+  ],
+  "w": "Malthus predicted that people would outgrow food. Here food grew faster than people, so the case is a counterexample. One case does not prove that food can never run short.",
+  "mis": "The population boom does not come from more births. Birth rates stay high while death rates fall, so more people survive.",
+  "pu": "If better farming solved the problem for 200 years, is it safe to expect the same for the next 200?",
+  "pat": "What makes population boom in the middle of the transition?",
+  "x": "Give one reason the Malthusian prediction did not come true, and one limit that still matters.",
+  "ob": "I can explain and test two theories of population growth.",
+  "sx": "Farms grew far more food than Malthus expected, but water and good land are still limited."
+ },
+ {
+  "n": 4,
+  "k": "17B · 19B",
+  "img": "MAHfKUHOpqA",
+  "t": "Can a food shortage be explained by population alone?",
+  "s": "Shelves are empty in the town of Kettle. Its population has not changed in five years. Farms nearby had a record harvest. Last week a bridge washed out on the only road into town.",
+  "q1": "WHY ARE THE SHELVES EMPTY?",
+  "q2": "WHICH CLUE MATTERS MOST?",
+  "st": "Ask, “Where is the food right now?”",
+  "h": "Follow the food, step by step.",
+  "c": [
+   [
+    "SUPPLY",
+    "How much food is grown or made. Drought, pests and war can shrink it."
+   ],
+   [
+    "TRANSPORT",
+    "Moving food from farms to people. Roads, fuel and storage all matter."
+   ],
+   [
+    "PRICE",
+    "What food costs. Full shelves do not help a family that cannot pay."
+   ],
+   [
+    "POPULATION SIZE",
+    "How many people need food. It is one factor, not the whole answer."
+   ]
+  ],
+  "r": "Before blaming population growth, check supply, transport and price. More than one can be true.",
+  "tk": "Two towns grow at the same speed. Only one runs short of food. What would you want to compare?",
+  "lk": "Harvests, roads, storage, wages, prices, war and weather.",
+  "ah": "Find the weak link.",
+  "ai": "Drag each clue into the box it supports.",
+  "b": [
+   [
+    "SUPPLY",
+    [
+     "Insects destroy half of the wheat",
+     "A long drought ruins the corn",
+     "War keeps farmers off their land"
+    ]
+   ],
+   [
+    "TRANSPORT",
+    [
+     "A flood closes the only highway",
+     "Trucks sit still without fuel",
+     "Fruit rots with no cold storage"
+    ]
+   ],
+   [
+    "PRICE",
+    [
+     "Bread now costs a full day’s pay",
+     "Shelves are full, but wages fell",
+     "Families skip meals to pay rent"
+    ]
+   ]
+  ],
+  "v": [
+   "Rowan has plenty of food in its stores and a steady population. Hunger rose after the mill closed and wages fell. Which explanation fits best?",
+   "Population growth",
+   "Price and wages",
+   "B"
+  ],
+  "w": "The population is steady and the shelves are full, so growth and supply do not explain the hunger. Families lost pay, so they could not afford the food that was there.",
+  "mis": "Finding one true cause does not finish the job. A drought and a closed road can work together. Ask what else changed.",
+  "pu": "A leader says, “We have hunger because we have too many people.” What evidence would you ask to see first?",
+  "pat": "What was the weak link in Kettle: supply, transport, price or population size?",
+  "x": "Name one cause of hunger besides population growth and the evidence that would show it.",
+  "ob": "I can weigh several explanations for a food shortage.",
+  "sx": "Transport can cause hunger. Evidence would be a record harvest nearby and a closed road into town."
+ },
+ {
+  "n": 5,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "NET MIGRATION",
+    "70 people arrive and 90 leave"
+   ],
+   [
+    "NATURAL CHANGE",
+    "A county has 25 births and 10 deaths"
+   ],
+   [
+    "POPULATION DENSITY",
+    "A reporter divides 8,000 people by 4 square miles"
+   ],
+   [
+    "URBANIZATION",
+    "City residents go from 30% to 45% of a nation"
+   ],
+   [
+    "MALTHUSIAN THEORY",
+    "“People multiply, but food only adds.”"
+   ],
+   [
+    "DEMOGRAPHIC TRANSITION",
+    "Death rates fall first, and birth rates fall later"
+   ]
+  ],
+  "tk": "A town has 1,000 people, 10 births, 5 deaths, 20 arrivals and 40 departures. What is its new population? Show your steps."
+ },
+ {
+  "n": 6,
+  "k": "18A",
+  "img": "MAHfKVMKmGg",
+  "t": "Is a crowd already a movement?",
+  "s": "At noon 300 students fill the courtyard to protest a new phone rule. By 1:00 everyone is back in class. A reporter writes, “A movement was born today.” Nobody has planned a second meeting.",
+  "q1": "IS THIS A MOVEMENT YET?",
+  "q2": "WHAT WOULD CHANGE YOUR MIND?",
+  "st": "Ask, “What will be left of this event next week?”",
+  "h": "Six things people do together.",
+  "c": [
+   [
+    "CROWD",
+    "People gathered in one place for a short time, such as fans at a game."
+   ],
+   [
+    "FAD",
+    "Something that spreads fast, excites people and soon fades."
+   ],
+   [
+    "FASHION",
+    "A style many people accept for a longer time, until a new one replaces it."
+   ],
+   [
+    "PANIC",
+    "People act out of sudden fear, often in ways that make things worse."
+   ],
+   [
+    "RIOT",
+    "A crowd that turns violent and destroys property or hurts people."
+   ],
+   [
+    "SOCIAL MOVEMENT",
+    "An organized effort that lasts over time to cause or stop a change."
+   ]
+  ],
+  "r": "Collective behavior is short-lived and loosely organized. A social movement lasts and has a plan.",
+  "tk": "Which has changed your school more: a fad, a crowd or an organized group?",
+  "lk": "Fads come and go. Organized groups change rules, clubs, menus or schedules.",
+  "ah": "Match the scene to the type.",
+  "ai": "Drag one term beside each scene. Every term is used once.",
+  "m": [
+   [
+    "CROWD",
+    "Shoppers wait outside a store for its grand opening"
+   ],
+   [
+    "FAD",
+    "Everyone flips the same water bottle for three weeks, then stops"
+   ],
+   [
+    "FASHION",
+    "Wide jeans stay popular for several years, then slim ones return"
+   ],
+   [
+    "PANIC",
+    "People rush to pull money out after hearing that a bank may close"
+   ],
+   [
+    "RIOT",
+    "After a loss, people smash windows and burn cars downtown"
+   ],
+   [
+    "SOCIAL MOVEMENT",
+    "Volunteers hold meetings for six years to win safer streets"
+   ]
+  ],
+  "v": [
+   "Which change would do the most to turn the courtyard protest into a movement?",
+   "A crowd twice as big at noon tomorrow",
+   "A group that meets weekly with a goal and a plan",
+   "B"
+  ],
+  "w": "Size alone does not make a movement. A movement is organized and lasts over time. Weekly meetings, a goal and a plan give people a reason and a way to keep going.",
+  "mis": "Not all collective behavior is violent, and a fad is not a movement just because it is popular.",
+  "pu": "A hashtag about one cause is shared a million times in a day. What would you look for a month later?",
+  "pat": "What are two things a movement has that a crowd does not need?",
+  "x": "Write one sentence that separates a crowd from a social movement.",
+  "ob": "I can tell apart types of collective behavior and a social movement.",
+  "sx": "A crowd gathers for a short time, but a movement stays organized and works toward change for months or years."
+ },
+ {
+  "n": 7,
+  "k": "18B",
+  "img": "MAHfKYlKV9c",
+  "t": "Why did the crowd start chanting?",
+  "s": "A delayed concert leaves 2,000 fans waiting in the rain. One person starts a slow clap. Ten join in. Soon the whole crowd is clapping and singing the same song. No one planned it.",
+  "q1": "WHY DID THEY ALL JOIN IN?",
+  "q2": "DID THEY CHANGE, OR DID THE CROWD?",
+  "st": "Ask, “Would these fans do this alone at home?”",
+  "h": "Three theories of crowds.",
+  "c": [
+   [
+    "CONTAGION",
+    "Emotion spreads from person to person. In a crowd, people get swept up and copy others."
+   ],
+   [
+    "CONVERGENCE",
+    "People who already think alike come to the same place. The crowd shows what they brought."
+   ],
+   [
+    "EMERGENT NORM",
+    "A new rule forms on the spot. People look around to see what is now expected."
+   ],
+   [
+    "RUMOR",
+    "Unconfirmed information that spreads fast. It can shape what a crowd believes and does."
+   ]
+  ],
+  "r": "Contagion: feelings spread. Convergence: like minds gather. Emergent norm: a new rule forms.",
+  "tk": "Think of a stadium wave. What clue would show contagion, and what clue would show an emergent norm?",
+  "lk": "Contagion: excitement jumps from section to section. Emergent norm: people watch, learn the timing and expect others to stand.",
+  "ah": "Which theory fits the clue?",
+  "ai": "Drag each clue into the box it supports.",
+  "b": [
+   [
+    "CONTAGION",
+    [
+     "Screams spread row by row",
+     "Calm people get swept up in the fear",
+     "One angry shout sets off dozens"
+    ]
+   ],
+   [
+    "CONVERGENCE",
+    [
+     "Fans came because they love this band",
+     "Everyone there had already signed up online",
+     "Protesters shared one belief before they met"
+    ]
+   ],
+   [
+    "EMERGENT NORM",
+    [
+     "People watch, then copy the new line",
+     "Someone passes out water, and it becomes the rule",
+     "Strangers start to scold anyone who pushes"
+    ]
+   ]
+  ],
+  "v": [
+   "Before a march, most people had already joined the same club and made the same signs at home. Which theory does this clue support best?",
+   "Convergence",
+   "Contagion",
+   "A"
+  ],
+  "w": "These people shared a view before the event. They came together because they already thought alike. Contagion would need evidence that feelings spread after they arrived.",
+  "mis": "People in a crowd do not lose their minds. Most still think, watch and choose. Do not assume that crowds are irrational.",
+  "pu": "A crowd of people who already agree gets louder every minute. Could two theories be true at once?",
+  "pat": "What should you find out about people before the event to test convergence?",
+  "x": "Name one clue that would make you choose the emergent norm theory.",
+  "ob": "I can use evidence to choose among three theories of crowd behavior.",
+  "sx": "People looked around, saw others forming a line and began telling newcomers to join the end."
+ },
+ {
+  "n": 8,
+  "k": "18A",
+  "img": "MAHfKS2jEGU",
+  "t": "How much change does a movement seek?",
+  "s": "Four groups set up tables at a fair. One wants people to stop texting while driving. One helps people rebuild their whole lives. One wants a new bike-lane law. One wants to replace the entire government.",
+  "q1": "WHICH GROUP WANTS THE MOST CHANGE?",
+  "q2": "WHICH TWO SEEM MOST ALIKE? WHY?",
+  "st": "Ask, “Is each group trying to change people or the whole society?”",
+  "h": "Ask who changes, and how much.",
+  "c": [
+   [
+    "ALTERNATIVE",
+    "Seeks a small change in people, such as getting drivers to put their phones away."
+   ],
+   [
+    "REDEMPTIVE",
+    "Seeks a complete change in people, such as a new life through faith or recovery."
+   ],
+   [
+    "REFORM",
+    "Seeks to change part of society, such as one law or one policy."
+   ],
+   [
+    "REVOLUTIONARY",
+    "Seeks to replace the whole system with a new one."
+   ]
+  ],
+  "r": "Two questions sort them. Does it target people or society? Does it want some change or total change?",
+  "tk": "Could a movement start as reform and become revolutionary? What might push it there?",
+  "lk": "Leaders ignore smaller demands, repression grows, or members decide the whole system is broken.",
+  "ah": "Place it on the grid.",
+  "ai": "Top row: changes people. Bottom row: changes society. Left: some change. Right: total change.",
+  "gd": 1,
+  "b": [
+   [
+    "ALTERNATIVE",
+    [
+     "Get drivers to use seat belts",
+     "Teach teens to skip vaping"
+    ]
+   ],
+   [
+    "REDEMPTIVE",
+    [
+     "Start a new life through faith",
+     "Leave addiction, rebuild a life"
+    ]
+   ],
+   [
+    "REFORM",
+    [
+     "Win one law on equal pay",
+     "Lower the voting age"
+    ]
+   ],
+   [
+    "REVOLUTIONARY",
+    [
+     "Replace a king with a republic",
+     "Overthrow the whole system"
+    ]
+   ]
+  ],
+  "v": [
+   "A group wants Congress to pass one law that protects wetlands. It accepts the rest of the system. Which type is it?",
+   "Reform",
+   "Revolutionary",
+   "A"
+  ],
+  "w": "The group targets society, not personal habits. It wants to change one part, a wetlands law, and it leaves the rest of the system in place. That makes it a reform movement.",
+  "mis": "A loud or angry protest is not always revolutionary. Look at the goal, not the volume.",
+  "pu": "A group says, “First we change our own habits, and then the law.” Where does it belong on the grid?",
+  "pat": "Which two questions place any movement on the grid?",
+  "x": "Invent a movement in one sentence. Name its type and defend your choice.",
+  "ob": "I can classify a movement by its target and how much change it seeks.",
+  "sx": "Students for Quiet Trains wants one rule about noise, so it is reform: one change to part of society."
+ },
+ {
+  "n": 9,
+  "k": "18B",
+  "img": "MAHfKdC9sFg",
+  "t": "Why does one grievance lead to action?",
+  "s": "Two schools cut their late buses on the same day. Students at both are upset. At Lake High, the student council has a room, a group chat and a teacher who can print flyers. At Cove High, students complain in the hallway. Only Lake High wins its bus back.",
+  "q1": "WHY DID LAKE HIGH SUCCEED?",
+  "q2": "WERE COVE STUDENTS LESS UPSET?",
+  "st": "Ask, “What did Lake High already have on the first day?”",
+  "h": "Being upset is not enough.",
+  "c": [
+   [
+    "GRIEVANCE",
+    "A complaint about something people see as unfair. Many grievances never lead to action."
+   ],
+   [
+    "RELATIVE DEPRIVATION",
+    "People feel they have less than others, or less than they deserve. It explains why they are upset."
+   ],
+   [
+    "RESOURCE MOBILIZATION",
+    "Movements grow when people gather and use resources. It explains how anger becomes action."
+   ],
+   [
+    "RESOURCES",
+    "What a movement needs to act: people, money, time, space, skills and media attention."
+   ]
+  ],
+  "r": "Relative deprivation asks why people are upset. Resource mobilization asks what lets them act.",
+  "tk": "Which resource would a new student group at a school need first? Defend your choice.",
+  "lk": "Members, a place to meet, a leader with time, adult support or a way to spread the word.",
+  "ah": "Why upset, or able to act?",
+  "ai": "Drag each clue into the theory it supports.",
+  "b": [
+   [
+    "RELATIVE DEPRIVATION",
+    [
+     "Workers learn that others earn far more",
+     "“Their park has lights, and ours is dark”",
+     "Fans feel cheated by a promise",
+     "Our pay rose, but theirs rose much faster"
+    ]
+   ],
+   [
+    "RESOURCE MOBILIZATION",
+    [
+     "A church lends its hall for meetings",
+     "Donors pay for buses to the capital",
+     "A lawyer offers free help",
+     "An old group shares its mailing list"
+    ]
+   ]
+  ],
+  "v": [
+   "Two towns are equally angry about dirty water. Only the town with a trained leader, donations and a meeting hall starts a campaign. Which theory explains the difference?",
+   "Relative deprivation",
+   "Resource mobilization",
+   "B"
+  ],
+  "w": "Both towns feel the same grievance, so anger cannot explain the difference. Only one town had the leader, money and space to act. That is resource mobilization.",
+  "mis": "A group that stays quiet is not always content. It may lack time, money, safety or a place to meet.",
+  "pu": "A group has money, leaders and a great website, but nobody feels anything is unfair. Will a movement form?",
+  "pat": "What was the same at both schools, and what was different?",
+  "x": "The group’s free meeting space disappears. Predict one effect and one way to adapt.",
+  "ob": "I can use two theories to explain why some grievances become action.",
+  "sx": "Fewer people may come to meetings. The group could meet online or ask a library for a room."
+ },
+ {
+  "n": 10,
+  "k": "18A · 18B",
+  "img": "MAHfKVq6wNA",
+  "t": "What keeps a campaign going?",
+  "s": "In December 1955 Black residents of Montgomery, Alabama, stopped riding the city’s segregated buses. Leaders first planned a one-day protest. It lasted 381 days. People walked, shared rides and faced arrests and bombings.",
+  "q1": "WHAT KEPT PEOPLE GOING FOR 381 DAYS?",
+  "q2": "WHAT COULD HAVE STOPPED THEM?",
+  "st": "Ask, “How would you get to work every day without the bus?”",
+  "h": "The life of a movement.",
+  "c": [
+   [
+    "1. EMERGENCE",
+    "People notice a problem and begin to talk about it. Little is organized yet."
+   ],
+   [
+    "2. COALESCENCE",
+    "People join together. Leaders, meetings and a plan take shape."
+   ],
+   [
+    "3. BUREAUCRATIZATION",
+    "The movement becomes a lasting organization with offices, staff and routines."
+   ],
+   [
+    "4. DECLINE",
+    "The movement fades. It may have won, split, run out of support or been crushed."
+   ],
+   [
+    "COUNTERMOVEMENT",
+    "People organize to stop or undo the change another movement seeks."
+   ],
+   [
+    "BOYCOTT",
+    "People refuse to buy or use something in order to force a change."
+   ]
+  ],
+  "r": "Decline is not always failure. A movement can fade because it reached its goal.",
+  "tk": "Which stage is hardest for a new movement to get through? What helps it survive?",
+  "lk": "Coalescence needs leaders and money. Networks such as churches, clubs and unions help.",
+  "ah": "Put the campaign in order.",
+  "ai": "Drag the events of the Montgomery bus boycott into order.",
+  "o": [
+   "Rosa Parks is arrested for refusing to give up her seat",
+   "Flyers call for a one-day bus boycott",
+   "A mass meeting votes to keep the boycott going",
+   "Churches and drivers run a car pool for months",
+   "A court ruling ends segregation on the buses"
+  ],
+  "v": [
+   "Which clue best explains how the boycott could last more than a year?",
+   "People were angry about unfair treatment on the buses",
+   "Churches and drivers ran a car pool that got people to work",
+   "B"
+  ],
+  "w": "Anger explains why people began. The car pool explains how they kept going. It is a resource, so it fits resource mobilization. Without rides, many people would have lost their jobs.",
+  "mis": "The boycott was not one tired woman acting alone. Rosa Parks was a trained activist, and local groups were ready to organize.",
+  "pu": "White residents also organized to keep the buses segregated. What do sociologists call that, and does it count as a movement?",
+  "pat": "Which boycott event shows people moving from emergence to coalescence?",
+  "x": "Name one resource that kept the boycott alive and explain what would have happened without it.",
+  "ob": "I can trace the stages of a movement and explain what keeps it alive.",
+  "sx": "The car pool kept it alive. Without it, workers would have needed the bus or lost their jobs."
+ },
+ {
+  "n": 11,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "FAD",
+    "A dance fills every hallway for two weeks and then disappears"
+   ],
+   [
+    "CONTAGION",
+    "Fear jumps from person to person in a crowded lobby"
+   ],
+   [
+    "CONVERGENCE",
+    "People who already share a view travel to the same rally"
+   ],
+   [
+    "REFORM",
+    "A group wants one new law and accepts the rest"
+   ],
+   [
+    "RESOURCE MOBILIZATION",
+    "A club raises money, trains leaders and rents a room"
+   ],
+   [
+    "COUNTERMOVEMENT",
+    "A new group forms to undo what the first group won"
+   ]
+  ],
+  "tk": "Two groups have the same complaint. Only one acts. What would you check first, and why?"
+ },
+ {
+  "n": 12,
+  "k": "18C",
+  "img": "MAHfKTgRi6w",
+  "t": "When does a new idea change society?",
+  "s": "An inventor in Dell Creek builds a cheap machine that cleans river water. It works well. One year later, nobody outside her street has heard of it. The rest of the town still boils its water.",
+  "q1": "HAS SOCIETY CHANGED?",
+  "q2": "WHAT IS STILL MISSING?",
+  "st": "Ask, “Who would have to know, afford and want this machine?”",
+  "h": "Three processes and three outside forces.",
+  "c": [
+   [
+    "DISCOVERY",
+    "Finding something that already existed, such as oil under a farm."
+   ],
+   [
+    "INVENTION",
+    "Making something new by combining what people already have or know."
+   ],
+   [
+    "DIFFUSION",
+    "An idea, object or practice spreads from one group or place to others."
+   ],
+   [
+    "POPULATION",
+    "Growth, loss, aging or migration changes what a society needs."
+   ],
+   [
+    "NATURAL ENVIRONMENT",
+    "Drought, storms, disease and climate can force people to live differently."
+   ],
+   [
+    "REVOLUTION AND WAR",
+    "They can replace leaders, move people and change who does which jobs."
+   ]
+  ],
+  "r": "Discovery finds it. Invention makes it. Diffusion spreads it. An idea needs diffusion to change a whole society.",
+  "tk": "During World War II, millions of American women took factory jobs. How could a war change ideas about work?",
+  "lk": "Women showed they could do the jobs, families got used to it, and some wanted to stay after the war.",
+  "ah": "Find it, make it, spread it.",
+  "ai": "Drag each case into the process it shows.",
+  "b": [
+   [
+    "DISCOVERY",
+    [
+     "Scientists find a new planet",
+     "Miners find copper in a hill",
+     "A diver finds an unknown reef"
+    ]
+   ],
+   [
+    "INVENTION",
+    [
+     "Wheels are added to a suitcase",
+     "A coder builds a new app",
+     "A phone and a camera are combined"
+    ]
+   ],
+   [
+    "DIFFUSION",
+    [
+     "Tacos catch on in Korea",
+     "A sport spreads to new countries",
+     "A village starts using a nearby town’s plow"
+    ]
+   ]
+  ],
+  "v": [
+   "A farm town uses seeds that were developed in another country and brought by traders. Which process brought the seeds to the town?",
+   "Invention",
+   "Diffusion",
+   "B"
+  ],
+  "w": "Someone else developed the seeds. The town did not make or discover them. Traders carried them from one place to another, so this is diffusion.",
+  "mis": "Technology is not the only cause of social change. Population, the natural environment, revolution and war change societies too.",
+  "pu": "A group that owns a new medicine keeps it secret. Is this still social change?",
+  "pat": "Which process was missing in Dell Creek? What would have helped it happen?",
+  "x": "Name one cause of social change besides technology and one thing it could change.",
+  "ob": "I can explain three processes and several forces that change societies.",
+  "sx": "A long drought could push farm families into cities, which would change jobs and schools."
+ },
+ {
+  "n": 13,
+  "k": "18C · 16D",
+  "img": "MAHfKjPCYXk",
+  "t": "Why do school rules lag behind technology?",
+  "s": "A student uses a free app to make a fake video of a rival team’s captain saying something cruel. It spreads in an hour. The principal opens the handbook. The newest rule on technology is about pagers.",
+  "q1": "WHY IS THERE NO RULE YET?",
+  "q2": "WHO SHOULD WRITE ONE, AND HOW FAST?",
+  "st": "Ask, “How long did the app take to spread? How long does a rule take?”",
+  "h": "Things move fast. Rules move slowly.",
+  "c": [
+   [
+    "TECHNOLOGY",
+    "Tools and the knowledge of how to use them. It can change in months."
+   ],
+   [
+    "CULTURAL LAG",
+    "The delay between a change in technology and the change in rules or beliefs that follows."
+   ],
+   [
+    "MATERIAL CULTURE",
+    "The physical things people make and use, such as phones, cars and apps."
+   ],
+   [
+    "NONMATERIAL CULTURE",
+    "Rules, values and beliefs. It often changes more slowly than things do."
+   ]
+  ],
+  "r": "Cultural lag: the thing arrives first. The rules, manners and laws catch up later.",
+  "tk": "A fake video fools thousands of people. Who should be responsible: the maker, the app, or those who share it?",
+  "lk": "Strong answers weigh intent, harm, speed and what each group could have done to stop it.",
+  "ah": "Fast or slow to change?",
+  "ai": "Drag each card into the kind of culture it belongs to.",
+  "b": [
+   [
+    "MATERIAL CULTURE",
+    [
+     "Smart glasses that record video",
+     "A phone that unlocks with a face",
+     "A delivery robot on the sidewalk",
+     "An app that makes fake voices"
+    ]
+   ],
+   [
+    "NONMATERIAL CULTURE",
+    [
+     "A law about recording in private",
+     "Manners for phones at dinner",
+     "A belief that privacy matters",
+     "A school rule about fake videos"
+    ]
+   ]
+  ],
+  "v": [
+   "Which case is the best example of cultural lag?",
+   "A city uses e-scooters for two years before it writes any safety rules",
+   "A new phone sells out on the first day it goes on sale",
+   "A"
+  ],
+  "w": "The scooters arrived first, and the rules came two years later. That gap is cultural lag. Fast sales show that people want a product. They do not show rules falling behind.",
+  "mis": "Lag does not mean that people are lazy. Writing fair rules takes evidence, debate and votes, while a new app needs only a download.",
+  "pu": "Should a school ban every new technology until it has a rule? Who would gain, and who would lose?",
+  "pat": "Which changed first in the fake-video case: the tool or the rule?",
+  "x": "Give an example of cultural lag. Name the thing that changed and the rule that has not caught up.",
+  "ob": "I can explain cultural lag and use it to discuss a media issue.",
+  "sx": "Cars can now steer themselves, but many laws still do not say who is at fault in a crash."
+ },
+ {
+  "n": 14,
+  "k": "18C · 19A · 20D",
+  "img": "MAHfKfwZ-Q4",
+  "t": "Did a trend change behavior or just visibility?",
+  "s": "Students at Grove High post #NoStraws 900 times in March. A news site declares, “Teens end plastic straws!” The cafeteria used 400 straws a day before the trend. In April it used 390.",
+  "q1": "DID THE TREND WORK?",
+  "q2": "WHICH NUMBER CONVINCES YOU MORE?",
+  "st": "Ask, “What does each number actually count?”",
+  "h": "Seen is not the same as changed.",
+  "c": [
+   [
+    "VISIBILITY",
+    "How many people see or talk about something: posts, likes, views and headlines."
+   ],
+   [
+    "BEHAVIOR CHANGE",
+    "What people actually do differently. Compare counts from before and after."
+   ],
+   [
+    "LASTING CHANGE",
+    "The new behavior continues after the attention fades. Check again months later."
+   ],
+   [
+    "LIMITATION",
+    "What the evidence cannot show. Honest researchers name it."
+   ]
+  ],
+  "r": "Attention went up by 900 posts. Straw use fell from 400 to 390, or 2.5%. The two numbers count different things.",
+  "tk": "What evidence would convince you that a trend changed a school for good?",
+  "lk": "Counts from before and after, a check months later, a new rule or habit, and a similar school to compare.",
+  "ah": "Seen or done?",
+  "ai": "Drag each piece of evidence into the box it supports.",
+  "b": [
+   [
+    "VISIBILITY",
+    [
+     "A clip gets 2 million views",
+     "A hashtag trends for a day",
+     "A star shares the slogan",
+     "Students buy the T-shirt with the logo"
+    ]
+   ],
+   [
+    "BEHAVIOR CHANGE",
+    [
+     "Trash weight falls for six months",
+     "Seat-belt use rises 10%",
+     "Bike racks fill up each day",
+     "Lunch lines order fewer straws"
+    ]
+   ]
+  ],
+  "v": [
+   "A school’s kindness hashtag gets 5,000 posts. Which finding would best show lasting change?",
+   "Reports of bullying are still lower one year later",
+   "The hashtag gets 5,000 more posts the next week",
+   "A"
+  ],
+  "w": "A year of fewer reports is about what people do, and it lasts after the attention fades. More posts would show only more visibility. Even so, reports have limits, because some bullying is never reported.",
+  "mis": "A small change after a big trend does not prove the trend caused it. Fewer students may have bought lunch that month.",
+  "pu": "If a trend changes nobody’s behavior but thousands of people learn about a problem, was it a failure?",
+  "pat": "Draw a quick chart of straws before and after. What does it show that the hashtag does not?",
+  "x": "Write one complete sentence that names a limitation of the straw evidence.",
+  "ob": "I can judge whether evidence shows attention or real change.",
+  "sx": "We cannot tell whether the hashtag caused the drop, because fewer students may have eaten lunch in April."
+ },
+ {
+  "n": 15,
+  "wu": 1,
+  "ah": "Match the case to the term.",
+  "ai": "Drag one term beside each case. Every term is used once.",
+  "m": [
+   [
+    "DISCOVERY",
+    "Explorers find a cave that no one knew about"
+   ],
+   [
+    "INVENTION",
+    "A builder combines a bike and a small motor"
+   ],
+   [
+    "DIFFUSION",
+    "A recipe travels from one country to ten others"
+   ],
+   [
+    "CULTURAL LAG",
+    "Drones fly for years before a city writes rules for them"
+   ],
+   [
+    "VISIBILITY",
+    "A video about recycling gets a million views"
+   ],
+   [
+    "LASTING CHANGE",
+    "A year later, the town still sends less trash to the dump"
+   ]
+  ],
+  "tk": "A challenge to walk to school goes viral. What two numbers would you collect to see if it worked?"
+ },
+ {
+  "n": 16,
+  "k": "17A · 18C",
+  "img": "MAHfKrTV0NY",
+  "t": "How does a growing town adapt?",
+  "s": "A battery plant opens in Alder. In three years the town grows from 5,000 to 8,000 people. The school is full, rents double and Main Street jams at 5:00. The council has money for only one project this year.",
+  "q1": "WHAT SHOULD ALDER BUILD FIRST?",
+  "q2": "WHO WINS AND WHO LOSES?",
+  "st": "Ask, “Who was not asked before the plant opened?”",
+  "h": "One change sets off others.",
+  "c": [
+   [
+    "PULL FACTOR",
+    "A reason to move to a place, such as jobs, safety or family."
+   ],
+   [
+    "PUSH FACTOR",
+    "A reason to leave a place, such as danger, high rent or lost jobs."
+   ],
+   [
+    "INFRASTRUCTURE",
+    "The basic systems a place needs, such as roads, water, power and schools."
+   ],
+   [
+    "TRADE-OFF",
+    "Giving up one good thing to get another. Limited money forces trade-offs."
+   ]
+  ],
+  "r": "Most social change has more than one cause, and each change can start another.",
+  "tk": "You get one project: a new school wing, cheaper housing or a bus line. Which one, and what will you give up?",
+  "lk": "Strong answers name who benefits, who waits and what evidence supports the choice.",
+  "ah": "What is driving the change?",
+  "ai": "Drag each case into the main force that caused it.",
+  "gd": 1,
+  "b": [
+   [
+    "POPULATION",
+    [
+     "New families fill the schools",
+     "Retirees now outnumber teens"
+    ]
+   ],
+   [
+    "TECHNOLOGY",
+    [
+     "Online shops empty the mall",
+     "Robots replace packing jobs"
+    ]
+   ],
+   [
+    "NATURAL ENVIRONMENT",
+    [
+     "Farms move after a long drought",
+     "A flood forces homes uphill"
+    ]
+   ],
+   [
+    "WAR OR REVOLUTION",
+    [
+     "Refugees arrive after a battle",
+     "A new regime rewrites the laws"
+    ]
+   ]
+  ],
+  "v": [
+   "Alder’s old families say, “The plant ruined us.” New families say, “The plant saved us.” What is the best next step?",
+   "Decide which side is telling the truth",
+   "Compare who gained and who lost, with numbers",
+   "B"
+  ],
+  "w": "Both statements can be true for different groups. Rents doubled for one family while another found work. Comparing effects on each group shows more than picking a side.",
+  "mis": "Growth is not always good or always bad. Ask who benefits, who pays and what the town planned for.",
+  "pu": "The plant may close in ten years. Would that change what you build first?",
+  "pat": "Trace one chain: plant opens → people arrive → what happens next?",
+  "x": "Recommend one project for Alder. Give a reason and one trade-off.",
+  "ob": "I can trace how population and technology change a community.",
+  "sx": "I would build the school wing first because classes are full. The trade-off is that traffic stays bad for now."
+ },
+ {
+  "n": 17,
+  "k": "18A · 18B",
+  "img": "MAHfKuejiW0",
+  "t": "What would turn a crowd into a movement?",
+  "s": "On Friday 400 people gather to save a skate park. They chant, post videos and go home. The council votes in two months. On Monday three people meet at a library table and ask, “Now what?”",
+  "q1": "WHAT SHOULD THE THREE DO FIRST?",
+  "q2": "WHAT COULD MAKE THIS FADE AWAY?",
+  "st": "Ask, “What do they need by next Friday?”",
+  "h": "Use the whole unit.",
+  "c": [
+   [
+    "WHO CAME?",
+    "Convergence says like-minded people gathered. Contagion says the mood spread."
+   ],
+   [
+    "WHY ARE THEY UPSET?",
+    "Relative deprivation says they feel they have less than they deserve."
+   ],
+   [
+    "WHAT CAN THEY USE?",
+    "Resource mobilization looks for people, money, space, skills and media attention."
+   ],
+   [
+    "WHAT DO THEY WANT?",
+    "Saving one park is reform. It changes one part of the system."
+   ]
+  ],
+  "r": "A crowd becomes a movement when people organize, share a goal and keep going.",
+  "tk": "Who might organize against the skate park? What would they say, and how would you answer?",
+  "lk": "Neighbors worried about noise, taxpayers, or a builder who wants the land. That is a countermovement.",
+  "ah": "Build the campaign.",
+  "ai": "Drag the cards into a strong order. Be ready to defend it.",
+  "o": [
+   "Agree on one clear goal",
+   "Choose leaders and set a weekly meeting",
+   "Gather money, a room and a contact list",
+   "Speak at the council before the vote",
+   "Watch what the city does after the vote"
+  ],
+  "v": [
+   "The council votes to save the park and the group stops meeting. What stage is this, and did the movement fail?",
+   "Decline, but it reached its goal",
+   "Emergence, and it failed",
+   "A"
+  ],
+  "w": "The group is no longer active, so this is decline. It faded because it won. A movement can end through success, a split, lost support or force.",
+  "mis": "There is no single perfect order. What matters is a goal, organization and resources before the vote.",
+  "pu": "Would the movement be stronger with 400 people for one day or 12 people for a year?",
+  "pat": "Which step on your list is the turning point from crowd to movement?",
+  "x": "What is one idea from this course that you will notice outside of school? Where will you see it?",
+  "ob": "I can plan how a crowd could become a lasting movement.",
+  "sx": "I will notice cultural lag when a new app shows up before my school has a rule for it."
+ }
+]

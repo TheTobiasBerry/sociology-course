@@ -1,0 +1,1358 @@
+{
+ "Unit 5 Check 1 · Population and settlement": [
+  {
+   "stem": "What is demography?",
+   "options": [
+    "The study of crowds",
+    "The study of population",
+    "The study of crime",
+    "The study of old maps"
+   ],
+   "key": "The study of population",
+   "rationale": "Demography looks at the size and makeup of a population and how it changes.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "The study of population: its size, its makeup and how it changes."
+    }
+   ]
+  },
+  {
+   "stem": "What is urbanization?",
+   "options": [
+    "A rule about where new houses may be built",
+    "A growing number of farms at the edge of a city",
+    "A growing share of all people living in cities",
+    "A drop in the number of people who leave a city"
+   ],
+   "key": "A growing share of all people living in cities",
+   "rationale": "Urbanization is about the share of people who live in cities.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 6,
+     "text": "A growing share of all people living in cities."
+    }
+   ]
+  },
+  {
+   "stem": "What did Thomas Malthus predict?",
+   "options": [
+    "Population would outgrow the food supply",
+    "Migration would keep every town the same size",
+    "Birth rates would fall as cities grew",
+    "Food supply would outgrow the population"
+   ],
+   "key": "Population would outgrow the food supply",
+   "rationale": "Malthus said people multiply faster than food can be added.",
+   "teks": [
+    "17B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 10,
+     "text": "Population multiplies: 2, 4, 8, 16. Food only adds: 2, 3, 4, 5. So people outgrow food."
+    }
+   ]
+  },
+  {
+   "stem": "A town of 3,000 people has 40 births, 25 deaths, 10 arrivals and 35 departures in one year. What is its new population?",
+   "options": [
+    "3,010",
+    "2,990",
+    "2,975",
+    "3,015"
+   ],
+   "key": "2,990",
+   "rationale": "Natural change is +15. Net migration is −25. The total change is −10.",
+   "teks": [
+    "17A",
+    "19C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Natural change plus net migration is the total change. Maple Fork: −3 + 30 = +27, so 1,027 people."
+    },
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Births minus deaths. Maple Fork: 12 − 15 = −3."
+    },
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Arrivals minus departures. Maple Fork: 50 − 20 = +30."
+    }
+   ]
+  },
+  {
+   "stem": "A county has 90 deaths and 60 births, yet its population grows. What must be true?",
+   "options": [
+    "More people moved out than moved in",
+    "More people moved in than moved out",
+    "The county counted the births twice",
+    "The fertility rate was above the death rate"
+   ],
+   "key": "More people moved in than moved out",
+   "rationale": "Natural change is −30, so net migration must be larger than +30.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Natural change plus net migration is the total change. Maple Fork: −3 + 30 = +27, so 1,027 people."
+    }
+   ]
+  },
+  {
+   "stem": "East Side has 10,000 people on 5 square miles. West Side has 12,000 people on 40 square miles. Which statement is correct?",
+   "options": [
+    "East Side has the higher density",
+    "East Side has more people in total",
+    "West Side has the higher density",
+    "Both sides have the same density"
+   ],
+   "key": "East Side has the higher density",
+   "rationale": "East Side has 2,000 people per square mile. West Side has 300.",
+   "teks": [
+    "17A",
+    "19C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 6,
+     "text": "People divided by land area. River side: 6,000 ÷ 2 = 3,000 per square mile."
+    },
+    {
+     "deck": 7,
+     "page": 8,
+     "text": "A big total is not the same as high density. The hill side has more people, but only 300 per square mile. The river side has 3,000."
+    }
+   ]
+  },
+  {
+   "stem": "A country builds clean water systems. Its death rate drops, but families still have many children. What should happen next?",
+   "options": [
+    "The food supply should disappear",
+    "The population should shrink quickly",
+    "The birth rate should pass its old level",
+    "The population should grow quickly"
+   ],
+   "key": "The population should grow quickly",
+   "rationale": "When births stay high and deaths fall, population booms.",
+   "teks": [
+    "17B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 11,
+     "text": "Births stay high, so population booms"
+    },
+    {
+     "deck": 7,
+     "page": 12,
+     "text": "The population boom does not come from more births. Birth rates stay high while death rates fall, so more people survive."
+    }
+   ]
+  },
+  {
+   "stem": "A city has full grocery shelves and a steady population. Rent doubles, and hunger rises. What best explains the hunger?",
+   "options": [
+    "Families cannot afford the food",
+    "Farms are producing less food",
+    "Trucks cannot reach the stores",
+    "The city grew too fast"
+   ],
+   "key": "Families cannot afford the food",
+   "rationale": "Food is there, but the money left to buy it is not.",
+   "teks": [
+    "17B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 14,
+     "text": "What food costs. Full shelves do not help a family that cannot pay."
+    }
+   ]
+  },
+  {
+   "stem": "Over 60 years a nation’s population triples, and the food it grows rises five times. What does this case show about the Malthusian prediction?",
+   "options": [
+    "It held here, because the population grew very fast",
+    "It cannot be tested, because the nation grows food",
+    "It did not hold here, though limits could still matter",
+    "It is proved false for every nation and for all time"
+   ],
+   "key": "It did not hold here, though limits could still matter",
+   "rationale": "The case is a counterexample. One case does not prove food can never run short.",
+   "teks": [
+    "17B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 10,
+     "text": "A real case that does not fit a prediction. It shows where a theory needs to change."
+    },
+    {
+     "deck": 7,
+     "page": 12,
+     "text": "Malthus predicted that people would outgrow food. Here food grew faster than people, so the case is a counterexample. One case does not prove that food can never run short."
+    }
+   ]
+  },
+  {
+   "stem": "A mayor blames a food shortage on “too many people.” The population has not changed, but a storm closed the only road last week. What is the best reply?",
+   "options": [
+    "A closed road affects prices but never supply",
+    "The storm must have raised the birth rate",
+    "The timing points to growth, not to transport",
+    "The timing points to transport, not to growth"
+   ],
+   "key": "The timing points to transport, not to growth",
+   "rationale": "The road changed and the population did not, so growth cannot explain the shortage.",
+   "teks": [
+    "17B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 14,
+     "text": "Moving food from farms to people. Roads, fuel and storage all matter."
+    },
+    {
+     "deck": 7,
+     "page": 14,
+     "text": "Before blaming population growth, check supply, transport and price. More than one can be true."
+    }
+   ]
+  }
+ ],
+ "Unit 5 Check 2 · Crowds and movements": [
+  {
+   "stem": "What is a social movement?",
+   "options": [
+    "A burst of sudden fear that makes a situation worse",
+    "A group of people who gather in one place for a short time",
+    "An organized effort that lasts over time to cause or stop a change",
+    "A style that many people accept until a new one replaces it"
+   ],
+   "key": "An organized effort that lasts over time to cause or stop a change",
+   "rationale": "A movement is organized and lasts.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 19,
+     "text": "An organized effort that lasts over time to cause or stop a change."
+    }
+   ]
+  },
+  {
+   "stem": "What does the contagion theory say?",
+   "options": [
+    "People who think alike gather in one place",
+    "Emotion spreads from person to person",
+    "A new rule forms while people watch each other",
+    "People act when they have money and leaders"
+   ],
+   "key": "Emotion spreads from person to person",
+   "rationale": "Contagion explains how feelings spread through a crowd.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 23,
+     "text": "Emotion spreads from person to person. In a crowd, people get swept up and copy others."
+    }
+   ]
+  },
+  {
+   "stem": "What does a revolutionary movement seek?",
+   "options": [
+    "A whole new system",
+    "A small change in habits",
+    "A change in one law",
+    "A new life for one person"
+   ],
+   "key": "A whole new system",
+   "rationale": "It wants to replace the whole system.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 27,
+     "text": "Seeks to replace the whole system with a new one."
+    }
+   ]
+  },
+  {
+   "stem": "For a month, students trade tiny rubber ducks. Then everyone loses interest. What was this?",
+   "options": [
+    "A fashion",
+    "A reform movement",
+    "A fad",
+    "A panic"
+   ],
+   "key": "A fad",
+   "rationale": "It spread fast and soon faded.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 19,
+     "text": "Something that spreads fast, excites people and soon fades."
+    }
+   ]
+  },
+  {
+   "stem": "A group wants the state to pass one law that limits the use of plastic bags. It accepts the rest of the system. Which type of movement is it?",
+   "options": [
+    "Revolutionary",
+    "Reform",
+    "Redemptive",
+    "Alternative"
+   ],
+   "key": "Reform",
+   "rationale": "It seeks to change one part of society.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 27,
+     "text": "Seeks to change part of society, such as one law or one policy."
+    }
+   ]
+  },
+  {
+   "stem": "Passengers wait at a broken gate. People look around, see others forming a line and begin telling newcomers to join the end. Which theory fits best?",
+   "options": [
+    "Emergent norm",
+    "Convergence",
+    "Contagion",
+    "Relative deprivation"
+   ],
+   "key": "Emergent norm",
+   "rationale": "A new rule formed on the spot.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 23,
+     "text": "A new rule forms on the spot. People look around to see what is now expected."
+    }
+   ]
+  },
+  {
+   "stem": "Workers are upset when they learn that a nearby store pays far more for the same job. Which idea explains the feeling?",
+   "options": [
+    "Emergent norm",
+    "Resource mobilization",
+    "Bureaucratization",
+    "Relative deprivation"
+   ],
+   "key": "Relative deprivation",
+   "rationale": "They feel they have less than others.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 31,
+     "text": "People feel they have less than others, or less than they deserve. It explains why they are upset."
+    }
+   ]
+  },
+  {
+   "stem": "After a town wins a new bike path, a group forms to have the path removed. What is the new group?",
+   "options": [
+    "A redemptive movement",
+    "A countermovement",
+    "A fashion",
+    "A collective panic"
+   ],
+   "key": "A countermovement",
+   "rationale": "It organizes to undo a change that another group won.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 35,
+     "text": "People organize to stop or undo the change another movement seeks."
+    }
+   ]
+  },
+  {
+   "stem": "Which evidence would best show convergence instead of contagion at a rally?",
+   "options": [
+    "A survey shows people held the same view before they came",
+    "A witness says that calm people became angry in minutes",
+    "A photo shows people copying a hand sign from strangers",
+    "A video shows that shouting spread from the front row back"
+   ],
+   "key": "A survey shows people held the same view before they came",
+   "rationale": "Convergence says like-minded people come together, so the shared view must exist before the event.",
+   "teks": [
+    "18B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 23,
+     "text": "People who already think alike come to the same place. The crowd shows what they brought."
+    },
+    {
+     "deck": 7,
+     "page": 25,
+     "text": "These people shared a view before the event. They came together because they already thought alike. Contagion would need evidence that feelings spread after they arrived."
+    }
+   ]
+  },
+  {
+   "stem": "Two unions have the same complaint. Only one has a paid organizer and a large hall, and only that one goes on strike. Why is relative deprivation not enough to explain this?",
+   "options": [
+    "Neither felt that anything was unfair, so the strike had no cause",
+    "Relative deprivation is about how movements spend their money",
+    "The union that went on strike must have had the larger complaint",
+    "Both felt the same unfairness, so something else made the difference"
+   ],
+   "key": "Both felt the same unfairness, so something else made the difference",
+   "rationale": "The grievance is the same. Resources explain who could act.",
+   "teks": [
+    "18B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 33,
+     "text": "Both towns feel the same grievance, so anger cannot explain the difference. Only one town had the leader, money and space to act. That is resource mobilization."
+    }
+   ]
+  }
+ ],
+ "Unit 5 Check 3 · Technology and social change": [
+  {
+   "stem": "What is diffusion?",
+   "options": [
+    "The delay before rules catch up with a new tool",
+    "The spread of an idea or object from one group to others",
+    "The act of finding something that already existed",
+    "The making of something new from what people know"
+   ],
+   "key": "The spread of an idea or object from one group to others",
+   "rationale": "Diffusion spreads things between groups and places.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "An idea, object or practice spreads from one group or place to others."
+    }
+   ]
+  },
+  {
+   "stem": "What is cultural lag?",
+   "options": [
+    "Technology changes later than rules or beliefs",
+    "A society loses its old customs all at once",
+    "People refuse to buy any new technology",
+    "Rules or beliefs change later than technology"
+   ],
+   "key": "Rules or beliefs change later than technology",
+   "rationale": "The thing arrives first and the rules catch up.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 44,
+     "text": "The delay between a change in technology and the change in rules or beliefs that follows."
+    }
+   ]
+  },
+  {
+   "stem": "Which is an example of a discovery?",
+   "options": [
+    "A coder builds a new app",
+    "A city writes a rule for drones",
+    "A diver finds an unknown reef",
+    "A sport spreads to new countries"
+   ],
+   "key": "A diver finds an unknown reef",
+   "rationale": "The reef already existed before it was found.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "Finding something that already existed, such as oil under a farm."
+    },
+    {
+     "deck": 7,
+     "page": 41,
+     "text": "A diver finds an unknown reef"
+    }
+   ]
+  },
+  {
+   "stem": "A baker joins a doughnut maker and a robot arm into one new machine. Which process is this?",
+   "options": [
+    "Cultural lag",
+    "Invention",
+    "Diffusion",
+    "Discovery"
+   ],
+   "key": "Invention",
+   "rationale": "It is something new made from things people already have.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "Making something new by combining what people already have or know."
+    }
+   ]
+  },
+  {
+   "stem": "People use apps to copy famous voices for three years before their state writes a rule about it. What does this show?",
+   "options": [
+    "Cultural lag",
+    "Natural change",
+    "Discovery",
+    "A countermovement"
+   ],
+   "key": "Cultural lag",
+   "rationale": "The technology arrived long before the rule.",
+   "teks": [
+    "18C",
+    "16D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 44,
+     "text": "Cultural lag: the thing arrives first. The rules, manners and laws catch up later."
+    }
+   ]
+  },
+  {
+   "stem": "Ten years without rain pushes farm families into cities, where they take new kinds of jobs. What caused this social change?",
+   "options": [
+    "A revolution",
+    "The natural environment",
+    "A new technology",
+    "A fashion"
+   ],
+   "key": "The natural environment",
+   "rationale": "Drought is part of the natural environment.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "Drought, storms, disease and climate can force people to live differently."
+    }
+   ]
+  },
+  {
+   "stem": "A video about saving water gets 3 million views. The city’s water use stays the same. What changed?",
+   "options": [
+    "Visibility only",
+    "Behavior only",
+    "Visibility and behavior",
+    "Neither one"
+   ],
+   "key": "Visibility only",
+   "rationale": "People saw the video but did not use less water.",
+   "teks": [
+    "18C",
+    "19A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 48,
+     "text": "How many people see or talk about something: posts, likes, views and headlines."
+    },
+    {
+     "deck": 7,
+     "page": 48,
+     "text": "What people actually do differently. Compare counts from before and after."
+    }
+   ]
+  },
+  {
+   "stem": "During a long war, a country trains thousands of people from the countryside to run factories. Many stay in the city afterward. Which cause of change does this show?",
+   "options": [
+    "Natural environment",
+    "A fad",
+    "War",
+    "Discovery"
+   ],
+   "key": "War",
+   "rationale": "The war moved people and changed who did which jobs.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "They can replace leaders, move people and change who does which jobs."
+    }
+   ]
+  },
+  {
+   "stem": "A school starts a “walk to school” challenge. Which finding would best show lasting change?",
+   "options": [
+    "More students post photos on the last day of the challenge",
+    "A famous athlete shares the name of the challenge online",
+    "A news site calls the challenge the best idea of the year",
+    "More students still walk one year after the challenge ended"
+   ],
+   "key": "More students still walk one year after the challenge ended",
+   "rationale": "Lasting change means the behavior continues after the attention fades.",
+   "teks": [
+    "18C",
+    "19A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 48,
+     "text": "The new behavior continues after the attention fades. Check again months later."
+    }
+   ]
+  },
+  {
+   "stem": "Trash at a school fell 3% in the month after a recycling hashtag. A student says, “The hashtag did it.” What is the best response?",
+   "options": [
+    "Something else that changed that month could explain the drop",
+    "The hashtag must be the cause because it came first",
+    "A drop of only 3% means that trash did not change",
+    "Trash cannot be used as evidence about what people do"
+   ],
+   "key": "Something else that changed that month could explain the drop",
+   "rationale": "A change after a trend does not prove that the trend caused it.",
+   "teks": [
+    "18C",
+    "19A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 50,
+     "text": "A small change after a big trend does not prove the trend caused it. Fewer students may have bought lunch that month."
+    }
+   ]
+  }
+ ],
+ "Unit 5 exam · The Tipping Point": [
+  {
+   "stem": "What is net migration?",
+   "options": [
+    "Births minus deaths",
+    "Births plus arrivals",
+    "People divided by land area",
+    "Arrivals minus departures"
+   ],
+   "key": "Arrivals minus departures",
+   "rationale": "Net migration compares people moving in with people moving out.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Arrivals minus departures. Maple Fork: 50 − 20 = +30."
+    }
+   ]
+  },
+  {
+   "stem": "In the demographic transition, which rate falls first?",
+   "options": [
+    "The migration rate",
+    "The death rate",
+    "The birth rate",
+    "Both rates at once"
+   ],
+   "key": "The death rate",
+   "rationale": "Death rates fall first and birth rates fall later.",
+   "teks": [
+    "17B"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 10,
+     "text": "As a society industrializes, death rates fall first. Birth rates fall later, so growth slows."
+    }
+   ]
+  },
+  {
+   "stem": "A town of 4,000 people has 50 births, 30 deaths, 60 arrivals and 20 departures. What is its new population?",
+   "options": [
+    "4,020",
+    "4,060",
+    "4,040",
+    "3,980"
+   ],
+   "key": "4,060",
+   "rationale": "Natural change is +20. Net migration is +40. The total change is +60.",
+   "teks": [
+    "17A",
+    "19C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Natural change plus net migration is the total change. Maple Fork: −3 + 30 = +27, so 1,027 people."
+    },
+    {
+     "deck": 7,
+     "page": 2,
+     "text": "Births minus deaths. Maple Fork: 12 − 15 = −3."
+    }
+   ]
+  },
+  {
+   "stem": "A nation’s cities add 2 million people, and the urban share rises from 50% to 58%. Is this urbanization?",
+   "options": [
+    "Yes, because any city growth counts",
+    "No, because rural areas still exist",
+    "No, because the cities added people",
+    "Yes, because the urban share rose"
+   ],
+   "key": "Yes, because the urban share rose",
+   "rationale": "Urbanization means a growing share of people live in cities.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 6,
+     "text": "Urbanization is about share. If cities and countryside grow equally fast, the urban share does not rise."
+    }
+   ]
+  },
+  {
+   "stem": "A farm town at the edge of a city fills with new houses. Most new residents travel into the city to work. What has the town become?",
+   "options": [
+    "Less dense",
+    "A crowd",
+    "Suburban",
+    "Rural"
+   ],
+   "key": "Suburban",
+   "rationale": "Suburban communities sit at the edge of a city.",
+   "teks": [
+    "17A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 6,
+     "text": "Communities at the edge of a city. Many residents travel into the city."
+    }
+   ]
+  },
+  {
+   "stem": "Region A and Region B both grow by 5% a year. Only Region A has a food shortage. Which question would help most?",
+   "options": [
+    "What differs in their harvests, roads and prices?",
+    "Which region has the older city hall?",
+    "Do people in both regions need to eat?",
+    "How fast does each region’s population grow?"
+   ],
+   "key": "What differs in their harvests, roads and prices?",
+   "rationale": "Growth is the same in both, so it cannot explain the difference.",
+   "teks": [
+    "17B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 14,
+     "text": "Before blaming population growth, check supply, transport and price. More than one can be true."
+    }
+   ]
+  },
+  {
+   "stem": "As countries industrialize, many families choose to have fewer children. Which theory does this pattern support?",
+   "options": [
+    "Demographic transition, because birth rates fall later",
+    "Malthusian, because the food supply starts to shrink",
+    "Malthusian, because people multiply faster than food",
+    "Demographic transition, because birth rates keep rising"
+   ],
+   "key": "Demographic transition, because birth rates fall later",
+   "rationale": "The demographic transition says birth rates fall as a society industrializes.",
+   "teks": [
+    "17B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 10,
+     "text": "As a society industrializes, death rates fall first. Birth rates fall later, so growth slows."
+    },
+    {
+     "deck": 7,
+     "page": 11,
+     "text": "City life and schooling lower birth rates"
+    }
+   ]
+  },
+  {
+   "stem": "How is a crowd different from a social movement?",
+   "options": [
+    "A crowd has a plan that lasts for many years",
+    "A crowd always destroys property or hurts people",
+    "A crowd is short-lived and loosely organized",
+    "A crowd tries to change one law at a time"
+   ],
+   "key": "A crowd is short-lived and loosely organized",
+   "rationale": "Collective behavior is short-lived. A movement lasts and has a plan.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 19,
+     "text": "Collective behavior is short-lived and loosely organized. A social movement lasts and has a plan."
+    }
+   ]
+  },
+  {
+   "stem": "In which stage does a movement gain leaders, meetings and a plan?",
+   "options": [
+    "Emergence",
+    "Coalescence",
+    "Decline",
+    "Bureaucratization"
+   ],
+   "key": "Coalescence",
+   "rationale": "People join together and organize during coalescence.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 35,
+     "text": "People join together. Leaders, meetings and a plan take shape."
+    }
+   ]
+  },
+  {
+   "stem": "Someone yells “Fire!” in a theater. People shove toward one door and block it. What is this?",
+   "options": [
+    "A fad",
+    "A boycott",
+    "A fashion",
+    "A panic"
+   ],
+   "key": "A panic",
+   "rationale": "Sudden fear made the situation worse.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 19,
+     "text": "People act out of sudden fear, often in ways that make things worse."
+    }
+   ]
+  },
+  {
+   "stem": "A group helps people leave addiction and build completely new lives. Which type of movement is it?",
+   "options": [
+    "Alternative",
+    "Revolutionary",
+    "Redemptive",
+    "Reform"
+   ],
+   "key": "Redemptive",
+   "rationale": "It seeks a complete change in people.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 27,
+     "text": "Seeks a complete change in people, such as a new life through faith or recovery."
+    }
+   ]
+  },
+  {
+   "stem": "At a game, one fan’s excited yelling spreads seat by seat until quiet fans are yelling too. Which theory fits best?",
+   "options": [
+    "Contagion",
+    "Convergence",
+    "Emergent norm",
+    "Resource mobilization"
+   ],
+   "key": "Contagion",
+   "rationale": "Emotion passed from person to person.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 23,
+     "text": "Emotion spreads from person to person. In a crowd, people get swept up and copy others."
+    }
+   ]
+  },
+  {
+   "stem": "A group is angry about unsafe crossings. It starts to act only after a church lends a room and donors pay for signs. Which theory explains the start?",
+   "options": [
+    "Resource mobilization",
+    "Contagion",
+    "Relative deprivation",
+    "Convergence"
+   ],
+   "key": "Resource mobilization",
+   "rationale": "The resources turned anger into action.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 31,
+     "text": "Movements grow when people gather and use resources. It explains how anger becomes action."
+    }
+   ]
+  },
+  {
+   "stem": "A clean-air movement now has an office, a paid staff and weekly routines. Which stage has it reached?",
+   "options": [
+    "Decline",
+    "Coalescence",
+    "Emergence",
+    "Bureaucratization"
+   ],
+   "key": "Bureaucratization",
+   "rationale": "It has become a lasting organization.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 35,
+     "text": "The movement becomes a lasting organization with offices, staff and routines."
+    }
+   ]
+  },
+  {
+   "stem": "Shoppers refuse to buy from a store until it raises pay. What tactic is this?",
+   "options": [
+    "A riot",
+    "A countermovement",
+    "A boycott",
+    "A fad"
+   ],
+   "key": "A boycott",
+   "rationale": "They refuse to buy in order to force a change.",
+   "teks": [
+    "18A"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 35,
+     "text": "People refuse to buy or use something in order to force a change."
+    }
+   ]
+  },
+  {
+   "stem": "A false story that a store is giving away shoes brings 500 people to its doors. What shaped the crowd?",
+   "options": [
+    "A discovery",
+    "A rumor",
+    "A trade-off",
+    "A reform"
+   ],
+   "key": "A rumor",
+   "rationale": "Unconfirmed information spread fast and people acted on it.",
+   "teks": [
+    "18B"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 23,
+     "text": "Unconfirmed information that spreads fast. It can shape what a crowd believes and does."
+    }
+   ]
+  },
+  {
+   "stem": "In Montgomery, riders were angry about segregated buses for years. In December 1955 leaders, churches and a car pool were ready. How does resource mobilization explain the timing?",
+   "options": [
+    "Riders saw a new rule form while they waited for the bus",
+    "People suddenly felt anger for the first time that month",
+    "The mood of one crowd spread without any planning",
+    "Organization and rides let people turn anger into action"
+   ],
+   "key": "Organization and rides let people turn anger into action",
+   "rationale": "The anger was already there. The resources made a long boycott possible.",
+   "teks": [
+    "18B",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 37,
+     "text": "Anger explains why people began. The car pool explains how they kept going. It is a resource, so it fits resource mobilization. Without rides, many people would have lost their jobs."
+    }
+   ]
+  },
+  {
+   "stem": "A movement wins the law it wanted, and its members stop meeting. A writer says, “The movement failed because it is gone.” What is the best reply?",
+   "options": [
+    "It must still be in the emergence stage",
+    "It never was a movement because it ended",
+    "It became a countermovement when it stopped",
+    "It declined because it reached its goal"
+   ],
+   "key": "It declined because it reached its goal",
+   "rationale": "A movement can fade because it won.",
+   "teks": [
+    "18A",
+    "19B"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 35,
+     "text": "Decline is not always failure. A movement can fade because it reached its goal."
+    }
+   ]
+  },
+  {
+   "stem": "What is an invention?",
+   "options": [
+    "An idea that travels from one place to other places",
+    "Something new made by combining what people already have or know",
+    "Something that already existed and was found by explorers",
+    "A rule that arrives years after a new tool"
+   ],
+   "key": "Something new made by combining what people already have or know",
+   "rationale": "Invention makes something new.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "Making something new by combining what people already have or know."
+    }
+   ]
+  },
+  {
+   "stem": "Which part of culture often changes more slowly?",
+   "options": [
+    "Phones, cars and apps",
+    "Rules, values and beliefs",
+    "Tools used at work",
+    "Clothes sold in stores"
+   ],
+   "key": "Rules, values and beliefs",
+   "rationale": "Nonmaterial culture often changes more slowly than things do.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "foundational",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 44,
+     "text": "Rules, values and beliefs. It often changes more slowly than things do."
+    }
+   ]
+  },
+  {
+   "stem": "A noodle dish from one country becomes a common lunch in ten others. Which process is this?",
+   "options": [
+    "Diffusion",
+    "Invention",
+    "Discovery",
+    "Cultural lag"
+   ],
+   "key": "Diffusion",
+   "rationale": "The food spread from one place to others.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "An idea, object or practice spreads from one group or place to others."
+    }
+   ]
+  },
+  {
+   "stem": "Fake videos spread on social media for years before a school adds a rule about them. Which part of this case is the lag?",
+   "options": [
+    "The time before the school had a rule",
+    "The time it took to make one fake video",
+    "The number of students who use the app",
+    "The number of people who saw the videos"
+   ],
+   "key": "The time before the school had a rule",
+   "rationale": "Lag is the delay between the technology and the rule.",
+   "teks": [
+    "18C",
+    "16D"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 44,
+     "text": "The delay between a change in technology and the change in rules or beliefs that follows."
+    }
+   ]
+  },
+  {
+   "stem": "A revolution removes a king. New leaders let women vote and own land. What does this show about social change?",
+   "options": [
+    "Only new technology can change a culture",
+    "Rules always change before leaders do",
+    "Political events can change a culture",
+    "Culture stays the same after a revolution"
+   ],
+   "key": "Political events can change a culture",
+   "rationale": "Revolution is one cause of social change besides technology.",
+   "teks": [
+    "18C"
+   ],
+   "teks_fit": "direct",
+   "level": "application",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 42,
+     "text": "Technology is not the only cause of social change. Population, the natural environment, revolution and war change societies too."
+    },
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "They can replace leaders, move people and change who does which jobs."
+    }
+   ]
+  },
+  {
+   "stem": "A town posts “Shop local!” 4,000 times. Sales at local shops go from $100,000 to $101,000 a month. Which conclusion is best supported?",
+   "options": [
+    "The posts had no viewers, so nothing could change",
+    "The posts are proved to be the cause of the extra sales",
+    "Attention rose a lot, and buying changed only a little",
+    "Attention rose a lot, and buying rose just as much"
+   ],
+   "key": "Attention rose a lot, and buying changed only a little",
+   "rationale": "Posts count visibility. Sales count behavior, and they rose only 1%.",
+   "teks": [
+    "18C",
+    "19A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 48,
+     "text": "Attention went up by 900 posts. Straw use fell from 400 to 390, or 2.5%. The two numbers count different things."
+    },
+    {
+     "deck": 7,
+     "page": 50,
+     "text": "A small change after a big trend does not prove the trend caused it. Fewer students may have bought lunch that month."
+    }
+   ]
+  },
+  {
+   "stem": "An inventor’s free tool helps blind readers, but few people have heard of it. Which step would most help it change society?",
+   "options": [
+    "Help the idea spread to other places",
+    "Discover who used the tool first",
+    "Invent the same tool a second time",
+    "Keep the design secret for ten years"
+   ],
+   "key": "Help the idea spread to other places",
+   "rationale": "The invention exists. It has not spread.",
+   "teks": [
+    "18C",
+    "19A"
+   ],
+   "teks_fit": "direct",
+   "level": "analysis",
+   "taught": [
+    {
+     "deck": 7,
+     "page": 40,
+     "text": "Discovery finds it. Invention makes it. Diffusion spreads it. An idea needs diffusion to change a whole society."
+    }
+   ]
+  }
+ ]
+}
