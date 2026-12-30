@@ -17,7 +17,12 @@ FONT = "'DejaVu Sans',Verdana,sans-serif"
 
 def load(name): return json.loads((root/name).read_text(encoding="utf-8"))
 
-def sentence(t): return re.sub(r"\bi\b", "I", t.capitalize())
+PROPER = ["I", "Malthus", "Lake High", "Cove", "Alder", "Jordan"]
+def sentence(t):
+    parts = [x[:1].upper() + x[1:] for x in re.split(r"(?<=[?.!]) ", t.lower())]
+    out = " ".join(parts)
+    for w in PROPER: out = re.sub(r"\b%s\b" % w.lower(), w, out)
+    return out
 
 def mix(a):
     """Same scramble as the Canva slides, so paper and screen match."""
