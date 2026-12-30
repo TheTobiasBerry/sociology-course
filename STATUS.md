@@ -1,34 +1,44 @@
 # Project record · December 30, 2026
 
+All five units are built. Nothing has been imported into Canvas, tested in a student account or used in class yet.
+
 ## Current state
 
 | Work | Built | Locally checked | Canvas or Canva tested | Teacher approved |
 |---|---|---|---|---|
-| Day 1 teacher deck, pages 1–4, with choice buttons, return buttons, open questions and notes | Yes | Slides reviewed as images | Click path not tested | No |
-| Days 1–3 student copy, 12 pages numbered like teacher deck 1, typing boxes and draggable pieces, no answers or notes. It replaces the separate Day 1 and Day 3 student files | Yes | All 12 slides reviewed as images, saved text and notes read back | Student account not tested | No |
-| TEKS tags on all 55 Unit 1 questions | Yes | Yes, tools/check.py | Not imported | No |
-| TEKS-tagged cartridges and quiz ZIP | Yes | Yes, only question names differ from the originals | Not imported | No |
-| Unit 1 teacher decks 1–3, taught ideas added for every test question | Yes | Yes, saved text read back and matched to 80 questions | Not presented in class | No |
-| Five drag-and-drop slides, days 3, 9, 10, 13 and 14 | Yes | Slides reviewed as images | Dragging not tested | No |
-| Student copies of the Day 9, 10, 13 and 14 drag slides, no keys or notes | Yes | Notes confirmed empty | Student account not tested | No |
-| Unit 1 retake, 25 questions, Canvas quiz ZIP and printable PDF in private/assessments | Yes | Keys, format, TEKS and slide coverage checked | Not imported | No |
-| Unit 1 live lesson guide, 12 lessons | Yes | TEKS codes checked | Not applicable | No |
+| Teacher decks for Units 1–5 with teacher notes | Yes | Saved text read back, slides reviewed as images | Click path and presentation mode not tested | No |
+| Student copies for Units 1–5, page numbers match, no answers, links or notes | Yes | Notes confirmed empty. Nearly all slides reviewed as images | Dragging and student access not tested | No |
+| Drag, sort, match and order activities in every unit | Yes | Cards sit above the drop boxes | Not tested in a student account | No |
+| 20 graded quizzes and exams, 275 questions | Yes | Keys, scoring, TEKS and slide coverage checked | Not imported | No |
+| 5 retakes, 125 questions | Yes | Keys, scoring, TEKS and slide coverage checked | Not imported | No |
+| Full-course Canvas package, 5 modules, 270 pages, 25 unpublished quizzes | Yes | Structure, links, image descriptions and headings checked | Not imported | No |
+| Live lesson guides, student activity PDFs and teacher PDFs | Yes | Yes | Not applicable | No |
 
-All edited decks are new copies in the teacher's Canva account. The three original decks are unchanged. Edit links stay out of this repository.
+All decks are new copies in the teacher's Canva account. The three original Unit 1 decks are unchanged. Edit links stay out of this repository.
 
 ## Backlog
 
-1. Set five Day 1 button links by hand in the teacher deck. An exported PDF showed they may not be real page links. Page 2 goes to 3. On page 3, A goes to 2 and B to 4. On page 4, Back goes to 3 and Day 2 goes to 5. Then click-test in presentation mode. On page 3, A should open page 2 and B should open page 4. Both return buttons should open page 3. Fix the link format first if they do not.
-2. After that passes, build student copies for days 5, 6, 7, 8, 10, 11, 12, 13 and 15, and add teacher notes on deck 1 pages 5, 7, 8 and 9, from unit-1/live-lesson-guide.md.
-3. Choose how students receive copies. The Canva assignment inside Canvas is the suggested route. Test it with one student account.
-4. Import one TEKS-tagged cartridge into an empty test course. Confirm the codes show in the quiz editor and check whether students can see them.
-5. Quantitative data, qualitative data and empirical study appear in Day 12 notes only. Put them on a slide before writing any question about them.
-6. TEKS 20B, standard grammar and punctuation, is not assigned to any day in course/semester.json. Attach it to typed exit responses.
-7. Units 2–5. Build the drag-and-drop slides in private/canva/drag-activities.md. Tag each question and give it a slide reference. Build an exam and a retake for each unit.
-8. Test dragging in one student account and lock the fixed pieces by hand in the student originals.
-9. The teacher chose that a retake replaces the exam score. In Canvas, set the retake not to count toward the final grade, then enter its score over the exam score. Test this in the sandbox before using it with Skyward.
-   The teacher approved adding the retake files on December 30. GitHub still reported the repository as public at that time. The teacher wants it private and must change that in GitHub settings.
+1. Teacher: change the repository to private in GitHub settings. It was still public at the last check.
+2. Teacher: import private/canvas/Sociology_Full_Course.imscc into an empty test course. Confirm 5 modules, 25 unpublished quizzes and the TEKS codes in the quiz editor. Check whether students can see the codes. If they can, build a version without them.
+3. Teacher: confirm in the test course that each retake does not count toward the final grade. The package asks Canvas for this, but the setting has not been tested. A retake score is typed over the exam score by hand. Test this before Skyward passback.
+4. Teacher: set five Unit 1 Day 1 button links by hand in teacher deck 1. Page 2 goes to 3. On page 3, A goes to 2 and B to 4. On page 4, Back goes to 3 and Day 2 goes to 5. Then click-test in presentation mode.
+5. Teacher: open one student copy in a student account and move a card. Lock the fixed pieces in each student original before sharing it.
+6. Choose how students receive copies. A Canva assignment inside Canvas is the suggested route.
+7. Confirm campus dates. Protect Unit 3 checks near March 10 and Unit 4 checks near April 13 and 20. In May, combine Unit 5 Day 4 with Day 3, treat Days 16 and 17 as optional and keep the exam on Day 18.
+8. Quantitative data, qualitative data and empirical study are not tested. Put them on a slide before writing any question about them.
+9. The correct answer is the longest option in 120 of 400 questions. Chance would give about 100. Shorten long keys when questions are next revised, starting with the Unit 1 and Unit 2 exams.
 10. Mobile and student view tests, New Quizzes compatibility, grade passback and campus signoff.
+
+## Audit · December 30, 2026
+
+- 400 questions. Every tested idea is on an earlier teacher slide. No repeated question wording. Every quiz totals 100 points.
+- Every one of the 73 standards is taught or practiced, and 65 have at least one question. private/assessments/course-standards-map.md lists the lessons and question counts. TEKS 20B, grammar and punctuation, is practiced in typed exit responses.
+- One Unit 3 question was tagged 8B but covers late adulthood. It is now tagged 8C.
+- All links between Canvas pages work inside the package. Every image has a description. No student page carries a Canva link, an answer key or a TEKS code.
+
+## Rebuilding
+
+Run in this order after an edit: tools/build_unit.py with the unit number, tools/standards_map.py, tools/build_full.py, then tools/check.py. Unit 1 questions also need tools/tag_quizzes.py.
 
 ## Standards tagging
 
@@ -40,10 +50,12 @@ course/teks.json holds the 73 student expectations of 19 TAC §113.46(c) from th
 2. Homepage, orientation, 5 hubs and 15 practice cases with reasoning built. Phase 2 had 37 pages.
 3. Unit 1 adds 16 lesson pages and 24 response pages. The two Phase 3 variants have 77 pages and 4 graded quizzes with 55 items. Other units have introductory cases only.
 4. Canva has 48 saved slides. Deck 1 covers days 1–3, deck 2 covers 5–8, deck 3 covers 10–13 and 15. Checks fall on 4, 9, 14 and the exam on 16. Automated generation dropped choices. One draft answer link was tested on deck 1 page 3. That experiment is unsaved. Do not assume draft transactions persist. All 12 choice slides need review.
-5. Pending work is listed in the backlog above.
+5. Later work replaced much of this. See the current state above.
 
 ## Release choices
 
-When the private folder is present, use private/canvas/Sociology_Phase_3.imscc as the Canva-enabled baseline. Sociology_Canvas_Only.imscc is the fallback with external links removed. The two files ending in _TEKS are the same releases with standards in the question names. Prefer Sociology_Phase_3_TEKS.imscc for the sandbox test. Never import both. The private QTI ZIP contains four separate ZIPs for individual imports if needed. Do not duplicate quizzes already imported. Verify release settings, attempts, result visibility, accommodations and grade categories.
+Import private/canvas/Sociology_Full_Course.imscc. It is the only package with all five units and the retakes. The four older packages cover Unit 1 and stay for recovery. Import only one package into a course. The unit QTI ZIPs in private/assessments are for adding single quizzes. Do not add a quiz that the package already holds. Check release settings, attempts, result visibility, accommodations and grade categories before publishing.
 
-The latest user correction allows interactive Canva. Disregard the earlier teacher-only Canva restriction. Archived HTML previews are historical. No student needs to open one. Teacher PDFs include keys. Keep the original district documents, all assessment data and all teacher links private.
+The full package has no Canva links. The older Phase 3 packages link to the original Canva decks.
+
+Interactive Canva is allowed for students. Archived HTML previews are historical and no student needs one. Teacher PDFs include keys. Keep the district documents, assessment data and teacher links private.

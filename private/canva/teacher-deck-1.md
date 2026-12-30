@@ -135,7 +135,15 @@ FACTORY · 7 A.M.
 
 SCHOOL
 
-Trace one effect on transport and one on care at home. Trade maps. Challenge one link.
+TRANSPORT
+
+1ST
+
+2ND
+
+3RD
+
+Who feels the 7 a.m. whistle first, second and third? Trade maps and challenge one link. Then name one custom a newcomer might bring.
 
 ## Page 8 · Day 2 · Check your reasoning
 

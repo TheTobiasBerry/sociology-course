@@ -111,6 +111,6 @@ TEKS 19B, 21A
 - **If it stalls:** Is it the sign, the team, or that nobody else sat there?
 - **Student copy:** Build a case file with one theory, one method, one protection and one limit. Compare it with the Day 1 vote.
 
-## Building the rest
+## Notes
 
-Copy the Day 1 pattern only after both answer buttons pass a click test in presentation mode. Keep four pages per day so page references stay correct.
+All student copies for Unit 1 are built: Days 1–3, Days 5–9 and Days 10–15. Page numbers match the teacher decks within each lesson. Keep four pages per lesson so references stay correct. Units 2–5 have their own guides in their folders.
