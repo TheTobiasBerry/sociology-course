@@ -1,10 +1,10 @@
 # Canva review · December 30, 2026
 
-All 14 presentations were read in full, exported and viewed page by page. The corrections below are staged as Canva drafts. **Nothing is saved in Canva until the teacher approves.** Drafts can expire. If they do, apply the same changes again from this record.
+All 14 presentations were read in full, exported and viewed page by page. The teacher approved the corrections below and they were **saved to 12 presentations on December 30, 2026**. The Unit 2 and 3 student copies needed no changes.
 
 ## Slide text
 
-| Deck and page | Saved now | Proposed |
+| Deck and page | Before | Now saved |
 |---|---|---|
 | Unit 4 p. 23, teacher and student | Crimes police know about, plus arrests. A crime nobody reports is missing. | Police record known crimes and arrests. Incidents they never learn of are missing. |
 | Unit 4 p. 65, teacher and student | Police numbers miss crimes nobody reported. | Police numbers miss crimes that police never learn about. |
@@ -12,14 +12,14 @@ All 14 presentations were read in full, exported and viewed page by page. The co
 | Unit 5 p. 50, teacher and student, Before you go | Write one complete sentence that names a limitation of the straw evidence. | Use your two bars to describe the change. Write one limitation and defend it to a partner in 20 seconds. This practice is ungraded. |
 | Unit 5 p. 50, student, The pattern | Draw a quick chart of straws before and after. What does it show that the hashtag does not? | Sketch a two-bar chart starting at zero. Label daily straw use before the campaign (400) and in April (390). |
 
-Unit 4 page 65 was found in this review. It repeats the claim the audit corrected on page 23. No test question cites it. After it is saved, make the same change in private/canva/teacher-deck-6.md, private/lessons/unit-4.json and the Unit 4 Day 19 Canvas page, then rebuild the package. Update page 50 in private/canva/teacher-deck-7.md.
+Unit 4 page 65 was found in this review. It repeated the claim the audit corrected on page 23. No test question cites it. The deck snapshots, lesson file, Unit 4 Day 19 Canvas page, Unit 4 PDFs and full package now use the same wording.
 
 ## Unit 1 readability, six decks
 
-- 85 small teal labels become a slightly darker teal. Contrast rises from about 4.2 to 5.15. The usual minimum is 4.5.
-- Six gold labels on page 18 of deck 3, teacher and student, become white. Two of the three on each slide were hard to read on teal.
-- All 32 pictures get a written description for screen readers.
-- Fonts, layouts, pictures, crops and themes do not change.
+- 85 small teal labels are now a slightly darker teal. Contrast rises from about 4.2 to 5.15. The usual minimum is 4.5.
+- Six gold labels on page 18 of deck 3, teacher and student, are now white. Two of the three on each slide had been hard to read on teal.
+- All 32 pictures have a written description for screen readers.
+- Fonts, layouts, pictures, crops and themes did not change.
 
 ## Teacher notes
 
@@ -96,8 +96,9 @@ Unit 4 page 65 was found in this review. It repeats the claim the audit correcte
 | Contrast, Units 2 to 5 | Every measured label meets 4.5 to 1. |
 | Picture descriptions, Units 2 to 5 | Present. They are general. |
 | Visual identity | Teal, terracotta, violet, burgundy and green themes kept. |
-| Teacher scripts and slides | Answers, keys and page references agree once the corrections are saved. |
+| Teacher scripts and slides | Answers, keys and page references agree. |
 | Draft wording | All 115 notes and all Unit 1 labels, crops and descriptions read back from the drafts and matched. |
+| Saved versions | Read again after saving. All 115 note pages match, all page counts are unchanged and every changed Unit 4 and Unit 5 slide was viewed. Two sample pages from each Unit 1 deck were viewed. Unit 1 picture descriptions were checked in the drafts, not again after saving. |
 
 Units 2 and 3 student copies need no changes.
 

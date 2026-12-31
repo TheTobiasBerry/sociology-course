@@ -5,7 +5,7 @@ This historical folder name does not restrict public access. Do not enable Pages
 | Folder | Use |
 |---|---|
 | canvas | Sociology_Full_Course.imscc holds all five units and is the one to import. The four older files cover Unit 1. All include answers. Import only one. |
-| canva | canva-review.md records the December 30 review and proposed corrections. Teacher deck text in teacher-deck-1 to 7 and the drag-and-drop activities with keys. Also Student viewing links with saved text snapshots of the three live Canva presentations, plus the original six-frame artwork. Canva holds the editable presentations. Links may require prior account access. |
+| canva | canva-review.md records the December 30, 2026 review and the corrections saved that day. Teacher deck text in teacher-deck-1 to 7 and the drag-and-drop activities with keys. Also Student viewing links with saved text snapshots of the three live Canva presentations, plus the original six-frame artwork. Canva holds the editable presentations. Links may require prior account access. |
 | district | 2026–27 pacing screenshot and five Word overviews with internal Google document links removed. |
 | assessments | All 400 questions in editable JSON with TEKS and slide references, printable PDFs, quiz imports and the course standards map. The two Social_Lab_QTI ZIPs hold the first Unit 1 wording. Use unit-1-QTI.zip instead. |
 | lessons | Lesson content for Units 2–5 that tools/build_unit.py reads. |

@@ -788,7 +788,7 @@ A small change after a big trend does not prove the trend caused it. Fewer stude
 PUSH BACK
 If a trend changes nobody’s behavior but thousands of people learn about a problem, was it a failure?
 BEFORE YOU GO
-Write one complete sentence that names a limitation of the straw evidence.
+Use your two bars to describe the change. Write one limitation and defend it to a partner in 20 seconds. This practice is ungraded.
 
 ## Page 51 · Day 15 · Warm-up
 

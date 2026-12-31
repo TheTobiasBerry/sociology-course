@@ -983,7 +983,7 @@ Type here
 DAY 19 · INVESTIGATE
 Six questions before you print.
 COUNT OR RATE? Different sized places need a rate per 1,000.
-REPORTED OR REAL? Police numbers miss crimes nobody reported.
+REPORTED OR REAL? Police numbers miss crimes that police never learn about.
 SAME TIME? Compare equal periods, not six months with three years.
 SAME PEOPLE? Check who was picked before you credit a program.
 GROUP OR PERSON? A group rate says nothing sure about one person.
